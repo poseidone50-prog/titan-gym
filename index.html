@@ -317,7 +317,7 @@ body.dark-mode .delta-badge.down{background:#332209;color:#fcd34d}
 
  <section id="library" class="page"><div class="section-head" style="margin-top:0"><div><h2>I miei attrezzi ed esercizi</h2><p class="muted small">La tua raccolta personale, con foto e dettagli modificabili.</p></div><button onclick="newCustomExercise()">＋ Personalizzato</button></div><input id="libSearch" placeholder="Cerca nella tua libreria…" oninput="renderLibrary()"><div id="libraryList" style="margin-top:12px"></div></section>
  <section id="progress" class="page"><div class="grid grid-3"><div class="card"><div class="muted small">Allenamenti completati</div><strong style="font-size:28px" id="pCount">0</strong></div><div class="card"><div class="muted small">Tempo totale registrato</div><strong style="font-size:28px" id="pTime">0 min</strong></div><div class="card"><div class="muted small">Peso corporeo più recente</div><strong style="font-size:28px" id="pWeight">—</strong></div></div><div class="grid grid-2" style="margin-top:16px"><div class="card"><div class="section-head" style="margin-top:0"><h2>Andamento peso</h2><button class="btn-soft btn-small" onclick="addMeasurement()">＋ Registra</button></div><div id="weightChart"></div></div><div class="card"><div class="section-head" style="margin-top:0"><h2>Volume allenamento</h2></div><div id="volumeChart"></div></div></div><div class="section-head"><h2>Storico allenamenti</h2></div><div id="historyList"></div></section>
- <section id="settings" class="page"><div class="grid grid-2"><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-cronos"/></svg></span> Recupero, Unità & Tema Palestra</h3><p class="muted small">Personalizza il recupero, l'unità di misura e la Modalità Dark Palestra.</p><div class="field"><label>Tema interfaccia</label><select id="themeSelect" onchange="saveSettings()"><option value="light">☀️ Chiaro (Classico)</option><option value="dark">🌙 Dark Palestra (Olimpo Scuro)</option></select></div><div class="field"><label>Secondi di recupero</label><select id="defaultRest" onchange="saveSettings()"><option>30</option><option>45</option><option>60</option><option>75</option><option>90</option><option>120</option><option>150</option><option>180</option></select></div><div class="field"><label>Unità di peso</label><select id="weightUnit" onchange="saveSettings()"><option value="kg">Chilogrammi (kg)</option><option value="lb">Libbre (lb)</option></select></div></div><div class="card"><h3>☁️ Cloud Sync & Backup</h3><p class="muted small">I tuoi dati sono salvati automaticamente sul tuo Cloud Firebase (<code>titan_gym</code>) così non vanno mai persi e sono sempre aggiornati su PC e cellulare.</p><div class="row"><button class="btn-green" onclick="syncFromCloud(true)">🔄 Sincronizza ora con il Cloud</button><button class="btn-soft" onclick="openBackup()">Esporta JSON</button></div><div class="field"><label>Ripristina un backup JSON</label><input type="file" id="restoreFile" accept=".json,application/json" onchange="restoreBackup(event)"></div></div><div class="card"><h3>📲 Installazione su Smartphone e PC</h3><p class="muted small">Apri il link di TITAN GYM sul telefono o PC e premi "Installa app" (o "Aggiungi a schermata Home" dal menu del browser).</p><button class="btn-soft" id="installBtn" onclick="installApp()" disabled>Installa app</button><p class="small muted" id="installHelp">Disponibile quando il browser riconosce l'app installabile.</p></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-temple"/></svg></span> TITAN GYM Olimpo</h3><p class="muted small">TITAN GYM è collegata al Cloud esattamente come Apollo Events: ogni modifica fatta da qui o da qualsiasi dispositivo è salvata in tempo reale.</p><span class="pill green">TITAN GYM Cloud</span><span class="pill orange">1RM Forza · Ipertrofia · Resistenza</span></div></div></section>
+ <section id="settings" class="page"><div class="grid grid-2"><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-cronos"/></svg></span> Recupero, Unità & Tema Palestra</h3><p class="muted small">Personalizza il recupero, l'unità di misura e la Modalità Dark Palestra.</p><div class="field"><label>Tema interfaccia</label><select id="themeSelect" onchange="saveSettings()"><option value="light">☀️ Chiaro (Classico)</option><option value="dark">🌙 Dark Palestra (Olimpo Scuro)</option></select></div><div class="field"><label>Secondi di recupero</label><select id="defaultRest" onchange="saveSettings()"><option>30</option><option>45</option><option>60</option><option>75</option><option>90</option><option>120</option><option>150</option><option>180</option></select></div><div class="field"><label>Unità di peso</label><select id="weightUnit" onchange="saveSettings()"><option value="kg">Chilogrammi (kg)</option><option value="lb">Libbre (lb)</option></select></div><div class="row" style="margin-top:10px"><button class="btn-soft btn-small" onclick="toggleSound()">🔊 Attiva / Disattiva suono recupero</button><button class="btn-light btn-small" onclick="testRestSound()">🔔 Prova suono</button></div></div><div class="card"><h3>☁️ Cloud Sync & Backup</h3><p class="muted small">I tuoi dati sono salvati automaticamente sul tuo Cloud Firebase (<code>titan_gym</code>) così non vanno mai persi e sono sempre aggiornati su PC e cellulare.</p><div class="row"><button class="btn-green" onclick="syncFromCloud(true)">🔄 Sincronizza ora con il Cloud</button><button class="btn-soft" onclick="openBackup()">Esporta JSON</button></div><div class="field"><label>Ripristina un backup JSON</label><input type="file" id="restoreFile" accept=".json,application/json" onchange="restoreBackup(event)"></div></div><div class="card"><h3>📲 Installazione su Smartphone e PC</h3><p class="muted small">Apri il link di TITAN GYM sul telefono o PC e premi "Installa app" (o "Aggiungi a schermata Home" dal menu del browser).</p><button class="btn-soft" id="installBtn" onclick="installApp()" disabled>Installa app</button><p class="small muted" id="installHelp">Disponibile quando il browser riconosce l'app installabile.</p></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-temple"/></svg></span> TITAN GYM Olimpo</h3><p class="muted small">TITAN GYM è collegata al Cloud esattamente come Apollo Events: ogni modifica fatta da qui o da qualsiasi dispositivo è salvata in tempo reale.</p><span class="pill green">TITAN GYM Cloud</span><span class="pill orange">1RM Forza · Ipertrofia · Resistenza</span></div></div></section>
 </main>
 <nav class="mobilebar">
   <button class="active" data-page="home" onclick="go('home')"><span class="olymp-ico" style="margin:0 auto 2px"><svg><use href="#ico-temple"/></svg></span>Home</button>
@@ -998,7 +998,7 @@ const KEY='mygym-professional-v9-clean';
 const WORK_KEY='mygym-active-workout-v9';
 const CLOUD_URL='https://firestore.googleapis.com/v1/projects/apollo-evens-2be21/databases/(default)/documents/titan_gym/user_data';
 
-let db=loadDB(),currentPage='home',deferredInstall=null,workState=loadWorkState(),timerHandle=null,restSecondsLeft=0,restNextIdx=0;
+let db=loadDB(),currentPage='home',deferredInstall=null,workState=loadWorkState(),timerHandle=null,restSecondsLeft=0,restNextIdx=0,restEndAt=0,lastTickSecond=-1;
 
 function blankDB(){return {plans:[],activePlan:null,custom:[],history:[],measurements:[],maxes:{},exerciseNotes:{},exerciseRpe:{},seededImperiumV1:false,settings:{rest:60,unit:'kg',sound:true,theme:'light'},updatedAt:0}}
 function loadDB(){
@@ -1292,33 +1292,185 @@ function persist(){
 function loadWorkState(){try{return JSON.parse(localStorage.getItem(WORK_KEY)||'null')}catch(e){return null}}
 function persistWorkState(){try{if(workState)localStorage.setItem(WORK_KEY,JSON.stringify(workState));else localStorage.removeItem(WORK_KEY);}catch(e){}}
 
+// --- MOTORE AUDIO AFFIDABILE (WEBAUDIO + FALLBACK WAV PER MOBILE & DESKTOP) ---
+let titanAudioCtx = null;
+let titanAlarmAudio = null;
+let titanAudioUnlocked = false;
+
+function buildAlarmWavDataUri(){
+  try{
+    const sampleRate = 22050;
+    const duration = 0.95;
+    const numSamples = Math.floor(sampleRate * duration);
+    const buffer = new ArrayBuffer(44 + numSamples * 2);
+    const view = new DataView(buffer);
+    const writeStr = (off, s) => { for(let i=0;i<s.length;i++) view.setUint8(off+i, s.charCodeAt(i)); };
+    writeStr(0,'RIFF'); view.setUint32(4, 36 + numSamples * 2, true); writeStr(8,'WAVE');
+    writeStr(12,'fmt '); view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, 1, true);
+    view.setUint32(24, sampleRate, true); view.setUint32(28, sampleRate * 2, true);
+    view.setUint16(32, 2, true); view.setUint16(34, 16, true);
+    writeStr(36,'data'); view.setUint32(40, numSamples * 2, true);
+    // Triplo segnale ascendente nitido da palestra (880Hz -> 1175Hz -> 1568Hz)
+    const notes = [
+      { start: 0.00, end: 0.22, freq: 880 },
+      { start: 0.26, end: 0.48, freq: 1174.66 },
+      { start: 0.52, end: 0.92, freq: 1567.98 }
+    ];
+    for(let i = 0; i < numSamples; i++){
+      const t = i / sampleRate;
+      let sample = 0;
+      for(const n of notes){
+        if(t >= n.start && t <= n.end){
+          const localT = t - n.start;
+          const dur = n.end - n.start;
+          const attack = Math.min(1, localT / 0.012);
+          const release = Math.max(0, 1 - Math.pow(localT / dur, 1.8));
+          const env = attack * release;
+          // Fondamentale + 2a armonica morbida per sentirlo bene anche in sala pesi
+          sample += (Math.sin(2 * Math.PI * n.freq * localT) * 0.72 + Math.sin(2 * Math.PI * n.freq * 2 * localT) * 0.22) * env;
+        }
+      }
+      const clamped = Math.max(-1, Math.min(1, sample * 0.92));
+      view.setInt16(44 + i * 2, Math.round(clamped * 32767), true);
+    }
+    const bytes = new Uint8Array(buffer);
+    let bin = '';
+    for(let i = 0; i < bytes.length; i += 0x8000){
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    }
+    return 'data:audio/wav;base64,' + btoa(bin);
+  }catch(e){ return ''; }
+}
+
+function unlockAudio(){
+  try{
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if(Ctx){
+      if(!titanAudioCtx) titanAudioCtx = new Ctx();
+      if(titanAudioCtx.state === 'suspended'){
+        titanAudioCtx.resume().catch(()=>{});
+      }
+      if(!titanAudioUnlocked){
+        const silent = titanAudioCtx.createBuffer(1, 1, 22050);
+        const src = titanAudioCtx.createBufferSource();
+        src.buffer = silent;
+        src.connect(titanAudioCtx.destination);
+        src.start(0);
+      }
+    }
+    if(!titanAlarmAudio && typeof Audio !== 'undefined'){
+      const uri = buildAlarmWavDataUri();
+      if(uri){
+        titanAlarmAudio = new Audio(uri);
+        titanAlarmAudio.preload = 'auto';
+        titanAlarmAudio.volume = 1.0;
+      }
+    }
+    if(titanAlarmAudio && !titanAudioUnlocked){
+      const wasMuted = titanAlarmAudio.muted;
+      titanAlarmAudio.muted = true;
+      const p = titanAlarmAudio.play();
+      if(p && p.then){
+        p.then(() => {
+          titanAlarmAudio.pause();
+          titanAlarmAudio.currentTime = 0;
+          titanAlarmAudio.muted = wasMuted;
+        }).catch(() => { titanAlarmAudio.muted = wasMuted; });
+      } else {
+        titanAlarmAudio.muted = wasMuted;
+      }
+    }
+    titanAudioUnlocked = true;
+  }catch(e){}
+}
+
+if(!window.__titanAudioGestureInit){
+  window.__titanAudioGestureInit = true;
+  ['pointerdown','touchstart','click','keydown'].forEach(ev => {
+    window.addEventListener(ev, unlockAudio, { passive: true });
+  });
+}
+
 function toggleSound(){
   db.settings.sound = db.settings.sound === false ? true : false;
   persist();
   renderAll();
-  if(db.settings.sound) playBeep();
-  toast(db.settings.sound ? '🔊 Bip audio acceso' : '🔇 Bip audio disattivato');
+  if(db.settings.sound){
+    unlockAudio();
+    playBeep('end');
+  }
+  toast(db.settings.sound ? '🔊 Suono fine recupero ACCESO' : '🔇 Suono fine recupero DISATTIVATO');
 }
 
-function playBeep(){
+function testRestSound(){
+  if(db.settings.sound === false){
+    db.settings.sound = true;
+    persist();
+    renderAll();
+  }
+  unlockAudio();
+  playBeep('end');
+  try{navigator.vibrate?.([200,80,200])}catch(e){}
+  toast('🔔 Ecco il suono che sentirai alla fine del recupero!');
+}
+
+function playBeep(mode='end'){
   if(db.settings && db.settings.sound === false) return;
+  let webAudioPlayed = false;
   try{
     const Ctx = window.AudioContext || window.webkitAudioContext;
-    if(!Ctx) return;
-    const ctx = new Ctx();
-    [0, 0.18].forEach(delay => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.value = 880;
-      gain.gain.setValueAtTime(0.18, ctx.currentTime + delay);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + delay + 0.14);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(ctx.currentTime + delay);
-      osc.stop(ctx.currentTime + delay + 0.15);
-    });
+    if(Ctx){
+      if(!titanAudioCtx) titanAudioCtx = new Ctx();
+      if(titanAudioCtx.state === 'suspended'){
+        titanAudioCtx.resume().catch(()=>{});
+      }
+      if(titanAudioCtx.state === 'running'){
+        const now = titanAudioCtx.currentTime;
+        const seq = mode === 'tick'
+          ? [{ d: 0, dur: 0.085, f: 660, v: 0.35, type: 'sine' }]
+          : [
+              { d: 0.00, dur: 0.22, f: 880, v: 0.85, type: 'triangle' },
+              { d: 0.25, dur: 0.22, f: 1174.66, v: 0.85, type: 'triangle' },
+              { d: 0.50, dur: 0.42, f: 1567.98, v: 0.90, type: 'triangle' }
+            ];
+        seq.forEach(n => {
+          const osc = titanAudioCtx.createOscillator();
+          const osc2 = titanAudioCtx.createOscillator();
+          const gain = titanAudioCtx.createGain();
+          osc.type = n.type;
+          osc.frequency.setValueAtTime(n.f, now + n.d);
+          osc2.type = 'sine';
+          osc2.frequency.setValueAtTime(n.f * 2, now + n.d);
+          gain.gain.setValueAtTime(0.001, now + n.d);
+          gain.gain.linearRampToValueAtTime(n.v, now + n.d + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + n.d + n.dur);
+          osc.connect(gain);
+          osc2.connect(gain);
+          gain.connect(titanAudioCtx.destination);
+          osc.start(now + n.d);
+          osc2.start(now + n.d);
+          osc.stop(now + n.d + n.dur + 0.02);
+          osc2.stop(now + n.d + n.dur + 0.02);
+        });
+        webAudioPlayed = true;
+      }
+    }
   }catch(e){}
+  // Fallback HTML5 WAV se AudioContext è sospeso o non attivo (es. mobile Safari / background)
+  if(!webAudioPlayed && mode !== 'tick'){
+    try{
+      if(!titanAlarmAudio && typeof Audio !== 'undefined'){
+        const uri = buildAlarmWavDataUri();
+        if(uri) titanAlarmAudio = new Audio(uri);
+      }
+      if(titanAlarmAudio){
+        titanAlarmAudio.muted = false;
+        titanAlarmAudio.volume = 1.0;
+        titanAlarmAudio.currentTime = 0;
+        titanAlarmAudio.play().catch(()=>{});
+      }
+    }catch(e){}
+  }
 }
 
 function toast(s){const t=document.getElementById('toast');t.textContent=s;t.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.display='none',2800)}
@@ -1836,7 +1988,7 @@ function togglePicked(id,on){
 if(!window.__myGymDraftLifecycle){
  window.__myGymDraftLifecycle=true;
  window.addEventListener('beforeunload',()=>{try{writePlanDraft()}catch(e){}});
- document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){try{writePlanDraft()}catch(e){}}else{syncFromCloud(false);}});
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){try{writePlanDraft()}catch(e){}}else{tickRestTimer();syncFromCloud(false);}});
 }
 
 function savePlan(id){
@@ -2288,7 +2440,8 @@ function renderWorkout(){
       <p class="muted small">${done} di ${all} esercizi completati · ${finishedSets}/${totalSets} serie</p>
     </div>
     <div class="row">
-      <button class="btn-soft btn-small" onclick="toggleSound()">${db.settings.sound!==false?'🔊 Bip':'🔇 Muto'}</button>
+      <button class="btn-soft btn-small" onclick="toggleSound()">${db.settings.sound!==false?'🔊 Suono ON':'🔇 Muto'}</button>
+      <button class="btn-light btn-small" onclick="testRestSound()" title="Ascolta il suono di fine recupero">🔔 Prova</button>
       <button class="btn-light btn-small" onclick="cancelWorkout()">Esci</button>
     </div>
   </div>
@@ -2326,7 +2479,7 @@ function renderWorkout(){
           <button class="btn-soft btn-small" onclick="addSet()">＋ Serie</button>
         </div>
       </div>
-      <div id="timerArea"></div>
+      <div id="timerArea">${cur.resting && restEndAt > Date.now() ? renderTimerBoxHtml(restNextIdx, Math.max(0, Math.ceil((restEndAt - Date.now()) / 1000))) : ''}</div>
       <div class="sethead"><div>#</div><div>${isCardio?'Liv. / km/h':`Peso (${unit})`}</div><div>${isCardio?'Minuti':'Ripetizioni'}</div><div>Stato / Azione</div></div>
       <div id="setsList">
         ${cur.sets.map((s,i)=>{
@@ -2419,6 +2572,7 @@ function removeSet(){
   renderWorkout();
 }
 function startSetManually(i){
+  unlockAudio();
   let cur=workState.exercises[workState.index],s=cur.sets[i];
   if(s.done)return;
   if(cur.resting){
@@ -2432,6 +2586,7 @@ function startSetManually(i){
   toast(`Serie ${i+1} in corso! Quando finisci premi FINE SERIE ${i+1}`);
 }
 function completeSet(i){
+  unlockAudio();
   let cur=workState.exercises[workState.index],s=cur.sets[i];
   if(s.done)return;
   if(!s.started)s.started=true;
@@ -2460,8 +2615,8 @@ function completeSet(i){
     if(cur.rest > 0){
       cur.resting=true;
       persistWorkState();
-      renderWorkout();
       startRest(cur.rest,nextIdx);
+      renderWorkout();
     } else {
       cur.resting=false;
       cur.sets[nextIdx].started=true;
@@ -2471,69 +2626,96 @@ function completeSet(i){
     }
   } else {
     cur.resting=false;
+    restEndAt=0;
     persistWorkState();
     renderWorkout();
     toast('Tutte le serie completate! Puoi passare al prossimo esercizio.');
   }
 }
+function renderTimerBoxHtml(nextIndex, secondsLeft){
+  const soundOn = db.settings.sound !== false;
+  return `
+    <div class="timerbox">
+      <small>⏱️ RECUPERO IN CORSO · ${soundOn ? '🔔 AVVISO SONORO ATTIVO' : '🔇 AUDIO DISATTIVATO'} · SERIE ${nextIndex+1}</small>
+      <strong id="timerValue">${fmtTime(Math.max(0, secondsLeft))}</strong>
+      <div class="row" style="justify-content:center;margin-top:8px">
+        <button type="button" class="btn-small" style="background:#ffffff24;color:#fff" onclick="adjustRestTime(-15)">−15s</button>
+        <button type="button" class="btn-light btn-small" onclick="stopRestAndStartNext(${nextIndex})">⏭ Salta recupero (Serie ${nextIndex+1})</button>
+        <button type="button" class="btn-small" style="background:#ffffff24;color:#fff" onclick="adjustRestTime(15)">＋15s</button>
+        <button type="button" class="btn-small" style="background:#ffffff24;color:#fff" onclick="testRestSound()" title="Prova il suono di avviso">🔔</button>
+      </div>
+    </div>`;
+}
 function adjustRestTime(delta){
-  restSecondsLeft = Math.max(5, restSecondsLeft + delta);
+  unlockAudio();
+  if(restEndAt <= 0) restEndAt = Date.now() + restSecondsLeft * 1000;
+  restEndAt = Math.max(Date.now() + 5000, restEndAt + delta * 1000);
+  restSecondsLeft = Math.max(1, Math.ceil((restEndAt - Date.now()) / 1000));
   const v = document.getElementById('timerValue');
   if(v) v.textContent = fmtTime(restSecondsLeft);
 }
+function tickRestTimer(){
+  if(!restEndAt) return;
+  const left = Math.ceil((restEndAt - Date.now()) / 1000);
+  restSecondsLeft = Math.max(0, left);
+  const v = document.getElementById('timerValue');
+  if(v) v.textContent = fmtTime(restSecondsLeft);
+  // Conto alla rovescia sonoro 3 - 2 - 1 secondi prima della fine
+  if(restSecondsLeft <= 3 && restSecondsLeft >= 1 && restSecondsLeft !== lastTickSecond){
+    lastTickSecond = restSecondsLeft;
+    playBeep('tick');
+  }
+  if(left <= 0){
+    clearInterval(timerHandle);
+    timerHandle = null;
+    restEndAt = 0;
+    lastTickSecond = -1;
+    autoStartNextSet(restNextIdx, true);
+  }
+}
 function startRest(seconds,nextIndex){
   clearInterval(timerHandle);
+  unlockAudio();
   restSecondsLeft = seconds;
   restNextIdx = nextIndex;
+  restEndAt = Date.now() + seconds * 1000;
+  lastTickSecond = -1;
   const area=document.getElementById('timerArea');
-  if(!area)return;
-  area.innerHTML=`
-    <div class="timerbox">
-      <small>⏱️ RECUPERO IN CORSO · LA SERIE ${nextIndex+1} PARTIRÀ IN AUTOMATICO</small>
-      <strong id="timerValue">${fmtTime(restSecondsLeft)}</strong>
-      <div class="row" style="justify-content:center;margin-top:8px">
-        <button class="btn-small" style="background:#ffffff24;color:#fff" onclick="adjustRestTime(-15)">−15s</button>
-        <button class="btn-light btn-small" onclick="stopRestAndStartNext(${nextIndex})">⏭ Salta recupero (Serie ${nextIndex+1})</button>
-        <button class="btn-small" style="background:#ffffff24;color:#fff" onclick="adjustRestTime(15)">＋15s</button>
-      </div>
-    </div>`;
-  timerHandle=setInterval(()=>{
-    restSecondsLeft--;
-    let v=document.getElementById('timerValue');
-    if(v)v.textContent=fmtTime(Math.max(0,restSecondsLeft));
-    if(restSecondsLeft<=0){
-      clearInterval(timerHandle);
-      timerHandle=null;
-      autoStartNextSet(nextIndex);
-    }
-  },1000);
+  if(area) area.innerHTML = renderTimerBoxHtml(nextIndex, restSecondsLeft);
+  timerHandle = setInterval(tickRestTimer, 250);
 }
-function autoStartNextSet(nextIndex){
+function autoStartNextSet(nextIndex, naturalFinish=true){
   let cur=workState?.exercises?.[workState.index];
   if(!cur)return;
   cur.resting=false;
+  restEndAt=0;
+  lastTickSecond=-1;
   if(cur.sets[nextIndex] && !cur.sets[nextIndex].done){
     cur.sets[nextIndex].started=true;
   }
   persistWorkState();
-  try{navigator.vibrate?.([250,100,250])}catch(e){}
-  playBeep();
+  try{navigator.vibrate?.(naturalFinish ? [300,120,300,120,450] : [120])}catch(e){}
+  playBeep(naturalFinish ? 'end' : 'tick');
   renderWorkout();
   let a=document.getElementById('timerArea');
   if(a){
-    a.innerHTML=`<div class="notice" style="background:#e8faf3;border-color:#8ce0c0;color:#0f6848"><b>🔥 Serie ${nextIndex+1} avviata in automatico!</b><br>Esegui l'esercizio e premi <b>⏹ FINE SERIE ${nextIndex+1}</b> appena hai terminato.</div>`;
+    a.innerHTML=`<div class="notice" style="background:#e8faf3;border-color:#16a679;color:#0f6848;font-size:13px"><b>🔔 RECUPERO TERMINATO · Serie ${nextIndex+1} avviata in automatico!</b><br>Esegui l'esercizio e premi <b>⏹ FINE SERIE ${nextIndex+1}</b> appena hai terminato.</div>`;
   }
-  toast(`🔥 Recupero finito: Serie ${nextIndex+1} avviata in automatico!`);
+  toast(`🔔 Recupero finito! Serie ${nextIndex+1} avviata!`);
 }
 function stopRestAndStartNext(nextIndex){
   clearInterval(timerHandle);
   timerHandle=null;
-  autoStartNextSet(nextIndex);
+  restEndAt=0;
+  lastTickSecond=-1;
+  autoStartNextSet(nextIndex, false);
 }
 function fmtTime(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 function finishExercise(){
   clearInterval(timerHandle);
   timerHandle=null;
+  restEndAt=0;
+  lastTickSecond=-1;
   let cur=workState.exercises[workState.index];
   cur.resting=false;
   if(cur.sets.some(s=>!s.done))return toast('Completa tutte le serie prima di passare oltre');
@@ -2573,6 +2755,8 @@ function finishExercise(){
 function moveExercise(d){
   clearInterval(timerHandle);
   timerHandle=null;
+  restEndAt=0;
+  lastTickSecond=-1;
   let n=workState.index+d;
   if(n<0||n>=workState.exercises.length)return;
   workState.exercises[workState.index].resting=false;
@@ -2580,7 +2764,7 @@ function moveExercise(d){
   persistWorkState();
   renderWorkout();
 }
-function cancelWorkout(){if(!confirm('Vuoi uscire? La sessione in corso non verrà registrata.'))return;clearInterval(timerHandle);timerHandle=null;workState=null;persistWorkState();go('home')}
+function cancelWorkout(){if(!confirm('Vuoi uscire? La sessione in corso non verrà registrata.'))return;clearInterval(timerHandle);timerHandle=null;restEndAt=0;lastTickSecond=-1;workState=null;persistWorkState();go('home')}
 function finishWorkout(){
   clearInterval(timerHandle);timerHandle=null;
   let duration=Math.max(1,Math.round((Date.now()-workState.started)/60000));
