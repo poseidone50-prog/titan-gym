@@ -13,7 +13,44 @@
 .app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:238px;background:linear-gradient(165deg,#0d142c,#1d2b5e 70%,#253f7d);color:white;padding:25px 15px;display:flex;flex-direction:column;z-index:15}.brand{display:flex;gap:11px;align-items:center;padding:4px 10px 28px}.brandmark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#f59e0b,#ef4444 55%,#7c8cff);display:grid;place-items:center;font-size:22px;font-weight:900;box-shadow:0 6px 18px #f59e0b44}.brand strong{font-size:20px;letter-spacing:.6px}.brand small{display:block;color:#aab6e4;font-size:10px;letter-spacing:.8px;margin-top:2px}.navlabel{color:#8190c2;font-size:10px;font-weight:800;letter-spacing:1.3px;padding:12px 12px 7px}.navbtn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:transparent;color:#c7d0f0;padding:12px;border-radius:12px;margin:2px 0;font-weight:600}.navbtn.active,.navbtn:hover{background:#ffffff19;color:#fff}.navbtn span:first-child{width:23px;text-align:center;font-size:18px}.sidefoot{margin-top:auto;color:#9ba9d4;font-size:11px;padding:12px}
 .main{margin-left:238px;max-width:1500px;padding:28px 34px 50px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:10px;flex-wrap:wrap}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;color:var(--blue);font-weight:800}.topbar h1{margin:3px 0 0;font-size:27px}.top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.online{font-size:12px;color:var(--muted);background:#fff;padding:8px 12px;border-radius:20px;border:1px solid var(--line);font-weight:600}.cloud-badge{font-size:12px;color:#0f6848;background:#e8faf3;padding:8px 12px;border-radius:20px;border:1px solid #8ce0c0;font-weight:700}
 .page{display:none}.page.active{display:block}.grid{display:grid;gap:16px}.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}.card{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:19px;box-shadow:var(--shadow);min-width:0}.card h3{margin:0 0 8px}.muted{color:var(--muted)}.small{font-size:12px}.hero{background:linear-gradient(120deg,#16204a,#4458e3 58%,#14a8be);color:white;border-radius:22px;padding:25px;position:relative;overflow:hidden;box-shadow:0 16px 36px #4558c533}.hero:after{content:"";position:absolute;width:220px;height:220px;border:36px solid #ffffff18;border-radius:50%;right:-50px;top:-95px}.hero h2{font-size:25px;margin:5px 0 8px}.hero p{color:#e3e8ff;max-width:620px;margin:0 0 18px}.hero button{background:white;color:#283bc0;position:relative;z-index:1}.stat{display:flex;align-items:center;gap:12px}.stat-icon{width:43px;height:43px;border-radius:14px;background:#eef0ff;display:grid;place-items:center;font-size:20px}.stat strong{display:block;font-size:24px}.stat small{color:var(--muted)}
-.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:24px 0 12px;flex-wrap:wrap}.section-head h2{font-size:18px;margin:0}.field{margin:10px 0}.field label{display:block;font-size:12px;font-weight:700;color:#68748e;margin:0 0 6px}.field input,.field select,.field textarea,input,select,textarea{width:100%;border:1px solid #dce2ef;border-radius:11px;background:#fff;padding:11px 12px;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus,input:focus,select:focus,textarea:focus{border-color:#8492ff;box-shadow:0 0 0 3px #5369f21b}.field textarea{min-height:78px;resize:vertical}.filters{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:10px}.pill{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;background:#eff2ff;color:#4d5ac2;border-radius:30px;font-size:11px;font-weight:700;margin:2px}.pill.green{background:#e8faf3;color:#16835e}.pill.orange{background:#fff5df;color:#a76a00}.pill.violet{background:#f3e8ff;color:#6d28d9}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:24px 0 12px;flex-wrap:wrap}.section-head h2{font-size:18px;margin:0}.field{margin:10px 0}.field label{display:block;font-size:12px;font-weight:700;color:#68748e;margin:0 0 6px}.field input,.field select,.field textarea,input,select,textarea{width:100%;border:1px solid #dce2ef;border-radius:11px;background:#fff;padding:11px 12px;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus,input:focus,select:focus,textarea:focus{border-color:#8492ff;box-shadow:0 0 0 3px #5369f21b}.field textarea{min-height:78px;resize:vertical}.filters{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:10px}.pill{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;background:#eff2ff;color:#4d5ac2;border-radius:30px;font-size:11px;font-weight:700;margin:2px}.pill.green{background:#e8faf3;color:#16835e}.pill.orange{background:#fff5df;color:#a76a00}.pill.violet{background:#f3e8ff;color:#6d28d9}.pill.cyan{background:#e0f7fa;color:#0e7490}.pill.red{background:#fee2e2;color:#b91c1c}
+/* Scheda Imperium 3 Giorni & Live Weight Progression */
+.imperium-hub{background:linear-gradient(135deg,#111827,#1e293b 55%,#312e81);color:#fff;border-radius:20px;padding:20px;margin:16px 0;box-shadow:0 14px 34px #11182729}
+.imperium-hub h3{margin:0 0 4px;font-size:19px;color:#fff}
+.imperium-hub .muted{color:#cbd5e1}
+.day-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.day-card{background:#ffffff12;border:1px solid #ffffff24;border-radius:15px;padding:14px;display:flex;flex-direction:column;gap:8px;transition:.15s}
+.day-card:hover{background:#ffffff1c;border-color:#ffffff44}
+.day-card.active-day{border:2px solid #f59e0b;background:#ffffff1d}
+.day-card.done-day{border-color:#34d399}
+.day-card-head{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.day-card-title{font-size:15px;font-weight:800;color:#fff}
+.day-card-sub{font-size:12px;color:#cbd5e1;line-height:1.35}
+.last-weight-card{background:linear-gradient(135deg,#eef4ff,#f8fafc);border:2px solid #93afff;border-radius:16px;padding:14px 16px;margin:12px 0}
+.last-weight-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.last-weight-val{font-size:22px;font-weight:900;color:#111a3a}
+.delta-badge{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:800}
+.delta-badge.up{background:#dcfce7;color:#15803d}
+.delta-badge.same{background:#e2e8f0;color:#334155}
+.delta-badge.down{background:#fef3c7;color:#92400e}
+.quick-inc-bar{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.quick-inc-btn{padding:7px 11px;border-radius:10px;font-size:12px;font-weight:800;background:#fff;color:#1e293b;border:1px solid #cbd5e1}
+.quick-inc-btn:hover{background:#5267f2;color:#fff;border-color:#5267f2}
+.quick-inc-btn.inc-pos{background:#e8faf3;color:#0f6848;border-color:#8ce0c0}
+.quick-inc-btn.inc-pos:hover{background:#16a679;color:#fff;border-color:#16a679}
+.kg-stepper{display:flex;align-items:center;gap:4px}
+.kg-stepper button{padding:7px 9px;min-width:30px;border-radius:9px;font-size:14px;font-weight:900;line-height:1;background:#eef1f7;color:#1e293b}
+.kg-stepper button:hover{background:#5267f2;color:#fff}
+.kg-stepper input{text-align:center;min-width:52px;padding:8px 4px!important}
+.set-prev-hint{font-size:10px;color:#64748b;font-weight:700;margin-top:3px;display:block}
+.coach-note-box{background:#fff1f2;border:1px solid #fecdd3;border-left:4px solid #e11d48;color:#9f1239;border-radius:12px;padding:10px 13px;margin:10px 0;font-size:13px;font-weight:700}
+.ex-nav-strip{display:flex;gap:6px;overflow-x:auto;padding:6px 2px 10px;margin:6px 0;-webkit-overflow-scrolling:touch}
+.ex-chip{flex:0 0 auto;min-width:44px;padding:7px 10px;border-radius:11px;font-size:12px;font-weight:800;background:#fff;color:#334155;border:1px solid var(--line)}
+.ex-chip.current{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 4px 12px #5267f244}
+.ex-chip.done{background:#e8faf3;color:#0f6848;border-color:#8ce0c0}
+.user-note-box{margin-top:12px;background:#f8fafc;border:1px solid var(--line);border-radius:13px;padding:11px 13px}
+.user-note-box label{display:block;font-size:11px;font-weight:800;color:#475569;text-transform:uppercase;margin-bottom:5px}
+@media print{.sidebar,.mobilebar,.topbar,.top-actions,button,.modal,.toast{display:none!important}.main{margin:0!important;padding:0!important}.card{box-shadow:none!important;break-inside:avoid}}
 .exercise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.exercise-card{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}.exercise-card:hover{transform:translateY(-2px);box-shadow:0 16px 38px #17234a17}.exercise-img{height:190px;background:#f8fafc;display:grid;place-items:center;color:#7a87b7;font-size:35px;overflow:hidden;position:relative;border-bottom:1px solid var(--line)}.exercise-img img{width:100%;height:100%;object-fit:cover;transition:opacity .2s}.exercise-img .photo-tag{position:absolute;bottom:8px;left:8px;background:#111a3acc;backdrop-filter:blur(4px);color:white;padding:4px 8px;border-radius:7px;font-size:10px;font-weight:700;pointer-events:none}.exercise-img .phase-btn{position:absolute;bottom:8px;right:8px;background:#ffffffeb;color:#111a3a;border:1px solid #cbd5e1;padding:4px 9px;border-radius:8px;font-size:11px;font-weight:700;box-shadow:0 2px 8px #0002;cursor:pointer}.exercise-img .phase-btn:hover{background:#5267f2;color:#fff;border-color:#5267f2}.exercise-body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}.exercise-body h3{font-size:16px;margin:0}.exercise-body p{font-size:12px;line-height:1.45;color:var(--muted);margin:0}.exercise-actions{display:flex;gap:7px;margin-top:auto;padding-top:5px}.exercise-actions button{flex:1}
 .machine-row{display:flex;gap:12px;align-items:center;border:1px solid var(--line);padding:10px;border-radius:13px;background:#fff;margin:8px 0}.machine-row img{width:78px;height:66px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}.machine-row .placeholder{width:78px;height:66px;display:grid;place-items:center;background:#eef1ff;border-radius:10px;font-size:24px}
 .work-card{padding:0;overflow:hidden}.work-photo{height:260px;background:#f8fafc;display:grid;place-items:center;overflow:hidden;position:relative;border-bottom:1px solid var(--line)}.work-photo img{width:100%;height:100%;object-fit:contain;background:#f8fafc}.work-photo .photo-tag{position:absolute;bottom:10px;left:10px;background:#111a3acc;color:white;padding:5px 9px;border-radius:8px;font-size:11px;font-weight:700}.work-photo .phase-btn{position:absolute;bottom:10px;right:10px;background:#ffffffeb;color:#111a3a;border:1px solid #cbd5e1;padding:6px 11px;border-radius:9px;font-size:12px;font-weight:700;cursor:pointer}.work-content{padding:20px}
@@ -36,8 +73,8 @@
 .empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #cbd3e4;border-radius:16px;background:#ffffff8c}.empty b{display:block;color:var(--ink);margin-bottom:6px}.modal{display:none;position:fixed;inset:0;background:#0c143b88;z-index:40;align-items:center;justify-content:center;padding:15px}.modal.open{display:flex}.modal-box{width:min(760px,100%);max-height:92vh;overflow:auto;background:#fff;border-radius:22px;padding:22px;box-shadow:0 25px 80px #0003}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.modal-head h2{font-size:20px;margin:0}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#111a3a;color:white;border-radius:12px;padding:12px 18px;z-index:90;display:none;box-shadow:0 8px 30px #0003;font-weight:600}.table{width:100%;border-collapse:collapse;font-size:13px}.table th,.table td{text-align:left;padding:11px;border-bottom:1px solid var(--line)}.table th{color:var(--muted);font-size:11px;text-transform:uppercase}.chart{display:flex;align-items:end;gap:8px;height:150px;padding:12px 5px 0;border-bottom:1px solid var(--line)}.bar{flex:1;min-width:10px;background:linear-gradient(180deg,#1ab7c8,#5869ef);border-radius:7px 7px 0 0;position:relative}.bar small{position:absolute;bottom:-22px;left:50%;transform:translateX(-50%);font-size:9px;color:var(--muted);white-space:nowrap}
 .dual-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.dual-photos figure{margin:0;background:#f8fafc;border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}.dual-photos img{width:100%;height:200px;object-fit:cover;display:block}.dual-photos figcaption{padding:6px 10px;font-size:11px;font-weight:700;color:var(--muted);text-align:center;background:#fff;border-top:1px solid var(--line)}
 .mobilebar{display:none}.hidden{display:none!important}.notice{background:#fff8e8;border:1px solid #f6e2b6;color:#77530c;border-radius:13px;padding:12px;font-size:12px;line-height:1.45}
-@media(max-width:1100px){.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.rm-prog-grid{grid-template-columns:1fr}}
-@media(max-width:760px){.sidebar{display:none}.main{margin:0;padding:17px 14px 95px}.topbar{margin-bottom:17px}.topbar h1{font-size:22px}.online{display:none}.mobilebar{display:grid;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);grid-template-columns:repeat(6,1fr);padding:5px 2px calc(5px + env(safe-area-inset-bottom));z-index:20;box-shadow:0 -5px 18px #17234a0a}.mobilebar button{background:transparent;color:#65708a;padding:6px 1px;border-radius:9px;font-size:10px}.mobilebar button.active{color:var(--blue);background:#f0f2ff}.mobilebar span{display:block;font-size:17px;margin-bottom:2px}.grid-2,.grid-3{grid-template-columns:1fr}.exercise-grid{grid-template-columns:1fr 1fr;gap:9px}.exercise-img{height:135px}.exercise-body{padding:10px}.exercise-body h3{font-size:14px}.exercise-body p{font-size:11px}.exercise-actions{flex-direction:column}.filters{grid-template-columns:1fr}.hero{padding:20px}.hero h2{font-size:21px}.card{padding:15px}.sethead,.setline{grid-template-columns:32px 1fr 1fr 130px;gap:5px}.setline input{padding:8px 6px;font-size:13px}.work-photo{height:200px}.dual-photos{grid-template-columns:1fr}}
+@media(max-width:1100px){.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.rm-prog-grid,.day-cards{grid-template-columns:1fr}}
+@media(max-width:760px){.sidebar{display:none}.main{margin:0;padding:17px 14px 95px}.topbar{margin-bottom:17px}.topbar h1{font-size:22px}.online{display:none}.mobilebar{display:grid;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);grid-template-columns:repeat(6,1fr);padding:5px 2px calc(5px + env(safe-area-inset-bottom));z-index:20;box-shadow:0 -5px 18px #17234a0a}.mobilebar button{background:transparent;color:#65708a;padding:6px 1px;border-radius:9px;font-size:10px}.mobilebar button.active{color:var(--blue);background:#f0f2ff}.mobilebar span{display:block;font-size:17px;margin-bottom:2px}.grid-2,.grid-3,.day-cards{grid-template-columns:1fr}.exercise-grid{grid-template-columns:1fr 1fr;gap:9px}.exercise-img{height:135px}.exercise-body{padding:10px}.exercise-body h3{font-size:14px}.exercise-body p{font-size:11px}.exercise-actions{flex-direction:column}.filters{grid-template-columns:1fr}.hero{padding:20px}.hero h2{font-size:21px}.card{padding:15px}.sethead{grid-template-columns:28px 1.35fr 0.7fr 112px;gap:5px}.setline{grid-template-columns:28px 1.35fr 0.7fr 112px;gap:5px}.setline input{padding:7px 4px;font-size:13px}.kg-stepper button{padding:6px 7px;min-width:26px;font-size:13px}.work-photo{height:200px}.dual-photos{grid-template-columns:1fr}}
 .photo-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;min-height:130px;padding:18px;color:#64748b;font-size:13px;font-weight:700;background:linear-gradient(135deg,#edf2f7,#dce5ef);border-radius:12px}
 </style></head>
 <body><div class="app">
@@ -65,7 +102,8 @@
    </div>
  </div>
  <section id="home" class="page active">
-  <div class="hero"><div class="eyebrow" style="color:#ffd88a">⚡ TITAN GYM · SCHEDA 1RM & PERSONAL TRAINER CLOUD</div><h2>Supera i tuoi limiti, serie dopo serie.</h2><p>Calcolo automatico dei Massimali 1RM (Forza, Ipertrofia, Resistenza), 157 esercizi completi con foto Fase 1 e Fase 2, avvio automatico della 2ª e 3ª serie dopo il recupero e salvataggio Cloud.</p><div class="row"><button onclick="beginActiveWorkout()">▶ Inizia allenamento ora</button><button style="background:#ffffff24;color:#fff;border:1px solid #ffffff55" onclick="go('maxes')">🎯 Calcola Massimali 1RM</button></div></div>
+  <div class="hero"><div class="eyebrow" style="color:#ffd88a">⚡ TITAN GYM · SCHEDA 3 GIORNI · 1RM & PERSONAL TRAINER CLOUD</div><h2>Supera i tuoi limiti, serie dopo serie.</h2><p>Scheda massa muscolare su 3 giorni integrata, <b id="heroCatalogCount">207</b> esercizi e macchinari completi (Pesi, <b>Cardio & Bici</b>, Posturale e Stretching) con foto Fase 1/2, ultimo peso sollevato live con incremento rapido, calcolo 1RM e Cloud Sync.</p><div class="row"><button onclick="beginActiveWorkout()">▶ Inizia allenamento ora</button><button style="background:#ffffff24;color:#fff;border:1px solid #ffffff55" onclick="go('maxes')">🎯 Calcola Massimali 1RM</button><button style="background:#ffffff24;color:#fff;border:1px solid #ffffff55" onclick="openZoneQuick('Cardio')">🚴 Cardio & Bici</button></div></div>
+  <div id="imperiumHubHome"></div>
   <div class="grid grid-4" style="margin-top:16px">
    <div class="card stat"><div class="stat-icon">📋</div><div><strong id="statPlans">0</strong><small>Schede in Cloud</small></div></div>
    <div class="card stat"><div class="stat-icon">🎯</div><div><strong id="statMaxes">0</strong><small>Massimali 1RM</small></div></div>
@@ -73,13 +111,13 @@
    <div class="card stat"><div class="stat-icon">⏱️</div><div><strong id="statMinutes">0</strong><small>Minuti allenati</small></div></div>
   </div>
   <div class="grid grid-2" style="margin-top:16px"><div class="card"><div class="section-head" style="margin-top:0"><h2>La tua scheda attiva</h2><button class="btn-soft btn-small" onclick="go('plans')">Gestisci</button></div><div id="activePlanBox"></div></div><div class="card"><div class="section-head" style="margin-top:0"><h2>Ultimo allenamento</h2><button class="btn-soft btn-small" onclick="go('progress')">Progressi</button></div><div id="lastWorkout"></div></div></div>
-  <div class="section-head"><h2>Accesso rapido</h2></div><div class="grid grid-3"><div class="card"><h3>🎯 Scheda 1RM & Programmi</h3><p class="muted small">Inserisci carico e ripetizioni: calcola 1RM e i pesi per Forza, Ipertrofia e Resistenza.</p><button class="btn-soft" onclick="go('maxes')">Apri Scheda 1RM</button></div><div class="card"><h3>🧘 Posturali & Stretching</h3><p class="muted small">35 esercizi specifici per postura, schiena, cervicale, psoas e mobilità.</p><button class="btn-soft" onclick="openZoneQuick('Posturale')">Esplora Posturali</button></div><div class="card"><h3>📝 Crea una scheda</h3><p class="muted small">Imposta serie, ripetizioni o applica direttamente i carichi 1RM.</p><button class="btn-soft" onclick="newPlan()">Nuova scheda</button></div></div>
+  <div class="section-head"><h2>Accesso rapido</h2></div><div class="grid grid-4"><div class="card"><h3>🚴 Cardio & Bici</h3><p class="muted small">Cyclette, bici recumbent, spinning, tapis roulant, ellittica, vogatore, stairmaster e funi.</p><button class="btn-soft" onclick="openZoneQuick('Cardio')">Esplora Cardio</button></div><div class="card"><h3>🎯 Scheda 1RM & Programmi</h3><p class="muted small">Inserisci carico e ripetizioni: calcola 1RM e i pesi per Forza, Ipertrofia e Resistenza.</p><button class="btn-soft" onclick="go('maxes')">Apri Scheda 1RM</button></div><div class="card"><h3>🧘 Posturali & Stretching</h3><p class="muted small">35 esercizi specifici per postura, schiena, cervicale, psoas e mobilità.</p><button class="btn-soft" onclick="openZoneQuick('Posturale')">Esplora Posturali</button></div><div class="card"><h3>📝 Crea una scheda</h3><p class="muted small">Imposta serie, ripetizioni o applica direttamente i carichi 1RM.</p><button class="btn-soft" onclick="newPlan()">Nuova scheda</button></div></div>
  </section>
  <section id="catalog" class="page">
-  <div class="card"><p class="muted small" style="margin-top:0">Catalogo completo organizzato per distretto muscolare, <b>Posturale</b> e <b>Stretching</b>. Ogni scheda include le foto reali (premi <b>⇄ Fase 2</b> sulla foto per vedere il movimento finale, oppure apri <b>Dettagli</b> per vedere entrambe le fasi e il calcolo 1RM).</p><div class="filters"><input id="catSearch" placeholder="⌕ Cerca esercizio, postura, stretching, muscolo, attrezzo…" oninput="renderCatalog()"><select id="catZone" onchange="renderCatalog()"><option value="">Tutti i gruppi (Pesi, Posturale, Stretching)</option></select><select id="catTool" onchange="renderCatalog()"><option value="">Tutte le attrezzature</option></select></div></div>
+  <div class="card"><p class="muted small" style="margin-top:0">Catalogo completo organizzato per distretto muscolare, <b>Cardio & Bici</b>, <b>Posturale</b> e <b>Stretching</b>. Ogni scheda include le foto reali (premi <b>⇄ Fase 2</b> sulla foto per vedere il movimento finale, oppure apri <b>Dettagli</b> per vedere entrambe le fasi e il calcolo 1RM).</p><div class="filters"><input id="catSearch" placeholder="⌕ Cerca esercizio, bici, cyclette, tapis roulant, postura, muscolo, attrezzo…" oninput="renderCatalog()"><select id="catZone" onchange="renderCatalog()"><option value="">Tutti i gruppi (Pesi, Cardio & Bici, Posturale, Stretching)</option></select><select id="catTool" onchange="renderCatalog()"><option value="">Tutte le attrezzature</option></select></div></div>
   <div class="section-head"><h2 id="catalogCount">Esercizi</h2><span class="muted small">Clicca su ⇄ Fase 2 per vedere l'esecuzione o su Dettagli</span></div><div class="exercise-grid" id="catalogGrid"></div>
  </section>
- <section id="plans" class="page"><div class="section-head" style="margin-top:0"><div><h2>Le tue schede</h2><p class="muted small">Sincronizzate automaticamente in Cloud tra PC e telefono. Serie e ripetizioni sono già pronte quando avvii l'allenamento.</p></div><button onclick="newPlan()">＋ Nuova scheda</button></div><div id="plansList"></div></section>
+ <section id="plans" class="page"><div class="section-head" style="margin-top:0"><div><h2>Le tue schede</h2><p class="muted small">Sincronizzate automaticamente in Cloud tra PC e telefono. Serie, ripetizioni e recuperi sono già pronti quando avvii l'allenamento.</p></div><div class="row"><button class="btn-soft btn-small" onclick="restoreImperiumPlans()">📅 Ripristina Scheda 3 Giorni</button><button onclick="newPlan()">＋ Nuova scheda</button></div></div><div id="imperiumHubPlans"></div><div id="plansList"></div></section>
  <section id="workout" class="page"><div id="workoutRoot"></div></section>
 
  <!-- NUOVA SEZIONE SCHEDA 1RM • PROGRAMMI DI ALLENAMENTO -->
@@ -319,8 +357,65 @@ const extraRaw=[
 ["Posturale","World's Greatest Stretch (Mobilità Globale)","Tappetino","Catena posteriore, anca, psoas e rachide toracico","Glutei, pettorale, deltoide","Da affondo lungo, appoggia una mano a terra e ruota il braccio opposto verso il soffitto aprendo tutto il torace.","Segui la mano superiore con lo sguardo respirando profondamente.","Collassare sulla spalla d'appoggio.","Worlds greatest stretch","3","8"]
 ];
 
+const titaniumExpandedRaw=[
+// --- CARDIO, BICI & MACCHINARI CONDIZIONAMENTO ---
+["Cardio","Camminata sul Tapis Roulant","Tapis roulant","Quadricipiti, polpacci e sistema cardiovascolare","Glutei, femorali, core","Imposta una velocità confortevole (4,5–6 km/h) con leggera pendenza opzionale. Mantieni il passo fluido e la postura eretta senza aggrapparti ai corrimano.","Avvia lentamente, sguardo avanti e braccia morbide in oscillazione naturale.","Appoggiarsi con tutto il peso sui corrimano o camminare curvi in avanti.","Walking treadmill cardio","1","5"],
+["Cardio","Corsa sul Tapis Roulant","Tapis roulant","Sistema cardiovascolare, quadricipiti e polpacci","Femorali, glutei, core","Mantieni una falcata elastica e regolare atterrando sotto il baricentro. Regola velocità e inclinazione in base alla zona cardiaca desiderata.","Inizia con 3–5 minuti di camminata prima di passare alla corsa.","Falcata troppo lunga sul tallone o busto rigido.","Running treadmill cardio","1","20"],
+["Cardio","Cyclette / Bici Stazionaria","Cyclette / Bici","Quadricipiti, sistema cardiovascolare","Femorali, polpacci, glutei","Pedala mantenendo una cadenza fluida (70–90 rpm) regolando la resistenza magnetica in base a riscaldamento, fondo o intervalli HIIT.","Regola l'altezza della sella all'altezza dell'anca: gamba quasi distesa (leggero piegamento 10–15°) nel punto basso.","Sella troppo bassa (sovraccarico ginocchia) o rimbalzare sulla sella.","Stationary bike cycling","1","20"],
+["Cardio","Bici Recumbent (Orizzontale)","Bici Recumbent","Quadricipiti e cuore (basso impatto lombare)","Glutei, femorali, polpacci","Siediti con la schiena completamente appoggiata allo schienale ergonomico e pedala in modo costante e controllato.","Regola la distanza della seduta per evitare l'iperestensione completa del ginocchio in spinta.","Spingere bloccando di scatto le ginocchia.","Recumbent bike gym","1","20"],
+["Cardio","Bici / Spinning Indoor Cycling","Spin Bike / Bicicletta","Quadricipiti, glutei e resistenza aerobica","Polpacci, core, femorali","Alterna pedalata seduta in agilità e salite con resistenza maggiore (anche in piedi sui pedali) mantenendo il core stabile.","Regola altezza e avanzamento sella e manubrio; stringi bene le cinghie o gli attacchi dei pedali.","Caricare troppo peso sul manubrio o pedalare senza resistenza.","Indoor spinning bike","1","30"],
+["Cardio","Ellittica (Cross Trainer)","Ellittica","Full body cardio (gambe, glutei e braccia)","Core, dorsali, petto, polpacci","Coordina la spinta delle gambe con la trazione e spinta delle maniglie mobili, mantenendo tutto il piede appoggiato sul pedale.","Busto eretto, addome attivo e resistenza progressiva.","Sollevare continuamente i talloni o sbilanciarsi in avanti.","Elliptical cross trainer","1","20"],
+["Cardio","Vogatore (Rowing Machine)","Vogatore / Concept2","Gambe, dorso e sistema cardiovascolare","Bicipiti, core, glutei, spalle","Sequenza corretta: 1) spingi con le gambe, 2) inclina leggermente il busto indietro, 3) tira l'impugnatura allo sterno. Ritorna in ordine inverso.","Piedi fissati saldamente, damper su 4–6 e schiena sempre neutra.","Tirare prima con le braccia o curvare la zona lombare.","Rowing machine cardio","1","15"],
+["Cardio","Stairmaster (Scale)","Stairmaster","Glutei, quadricipiti e resistenza cardio","Polpacci, femorali, core","Sali i gradini a ritmo costante appoggiando tutto il piede e spingendo dal tallone per attivare al massimo i glutei.","Sfiora appena i corrimano per l'equilibrio, busto dritto.","Appoggiare tutto il peso sui gomiti riducendo il lavoro delle gambe.","Stairmaster machine","1","15"],
+["Cardio","Step Mill / Stepper","Stepper","Quadricipiti, glutei e polpacci","Femorali, sistema cardiovascolare","Esegui passi completi e profondi evitando rimbalzi corti e veloci sui pedali.","Postura eretta, sguardo avanti e passo ritmico.","Passi cortissimi o appoggio eccessivo sulle braccia.","Step mill gym","1","15"],
+["Cardio","Salto con la Corda","Corda","Polpacci, coordinazione e cardio HIIT","Spalle, avambracci, core, quadricipiti","Esegui piccoli saltelli elastici sugli avampiedi facendo ruotare la corda soprattutto con i polsi e i gomiti vicini ai fianchi.","Lunghezza corda adeguata (maniglie fino alle ascelle stando in piedi al centro).","Saltare troppo in alto o ruotare tutte le braccia.","Jump rope cardio","4","60"],
+["Cardio","Prowler / Spinta Slitta","Slitta / Prowler","Quadricipiti, glutei e potenza anaerobica","Polpacci, core, spalle","Inclina il busto in avanti con braccia tese o flesse sulle aste e spingi con passi potenti e continui.","Carico progressivo e suola con buona aderenza.","Inarcare la zona lombare o alzare troppo il busto.","Prowler sled push","4","20"],
+["Cardio","Battling Ropes (Funi)","Funi / Battle Ropes","Spalle, braccia, core e condizionamento HIIT","Dorso, quadricipiti, presa","In posizione di mezzo squat stabile, genera onde alternate o doppie vigorose fino al punto di ancoraggio della fune.","Addome contratto, ginocchia piegate e ritmo continuo per 20–40 secondi.","Stare a gambe tese o compensare inarcando la schiena.","Battle ropes conditioning","4","30"],
+
+// --- ESERCIZI SCHEDA IMPERIUM + NUOVI MACCHINARI & FONDAMENTALI ---
+["Schiena","Rematore con due manubri","Manubri","Gran dorsale, romboidi e trapezio medio","Bicipiti, deltoide posteriore, erettori spinali","Inclina il busto avanti a circa 45° mantenendo la schiena neutra e tira contemporaneamente entrambi i manubri verso i fianchi stringendo le scapole.","Piedi alla larghezza delle anche, ginocchia leggermente flesse e addome compatto.","Arrotondare la zona lombare o dare strappi con il busto.","Bent over two dumbbell row","3","10"],
+["Schiena","Lat Machine a un braccio","Lat machine / Cavo alto","Gran dorsale (unilaterale)","Bicipiti, romboidi, core","Con maniglia singola, tira il gomito verso il fianco seguendo le fibre del dorsale e risali lentamente fino al massimo allungamento.","Busto leggermente inclinato e scapola che si deprime all'inizio della tirata.","Ruotare eccessivamente il tronco o usare troppo carico con slancio.","One arm lat pulldown","4","15"],
+["Schiena","Shrug per trapezio medio con manubri","Manubri e panca inclinata","Trapezio medio e romboidi","Trapezio superiore, deltoide posteriore","Appoggia il petto su una panca inclinata a 30–45° con le braccia distese verso il basso e adduci/eleva le scapole avvicinandole dietro la schiena.","Braccia quasi tese, collo neutro e breve fermo di contrazione in alto.","Piegare troppo i gomiti trasformandolo in un rematore o sollevare il petto dalla panca.","Middle back shrug incline bench","3","10"],
+["Schiena","Trazioni presa inversa (Chin-Up)","Sbarra trazioni","Gran dorsale e bicipiti","Brachiale, romboidi, core","Afferra la sbarra con presa supina (palmi verso di te) alla larghezza delle spalle e tira il petto verso la sbarra scendendo con controllo.","Scapole attive in basso e gambe ferme senza dondolare.","Mezze ripetizioni o slancio con le ginocchia.","Chin up bar","4","8"],
+["Schiena","Chest Supported T-Bar Row","Macchina T-Bar con appoggio petto","Dorsali, romboidi e trapezio medio","Bicipiti, deltoide posteriore","Appoggia il petto al cuscino e tira le maniglie verso il torace contraendo le scapole, eliminando lo stress lombare.","Regola la pedana in modo che il bordo superiore del cuscino sia sotto le clavicole.","Staccare il petto dal supporto per aiutare la tirata.","Chest supported t bar row machine","4","10"],
+["Schiena","Lat Machine presa stretta (Triangolo)","Lat machine e triangolo","Gran dorsale inferiore","Bicipiti, grande rotondo, romboidi","Con impugnatura a triangolo neutra, tira verso lo sterno portando i gomiti vicini al busto e risali in controllo.","Cosce bloccate sotto i rulli e petto aperto verso l'alto.","Inclinarsi eccessivamente all'indietro durante la tirata.","Close grip lat pulldown triangle","4","10"],
+["Petto","Panca piana con manubri","Manubri e panca piana","Grande pettorale","Tricipiti, deltoide anteriore","Sdraiato su panca piana, scendi con i manubri fino al livello del petto (gomiti a ~45°) e spingi verso l'alto controllando la convergenza.","Piedi saldi a terra, scapole addotte e depresse sulla panca.","Aprire i gomiti a 90° o far sbattere i manubri in alto.","Dumbbell bench press","5","6"],
+["Petto","Panca declinata con bilanciere","Panca declinata e bilanciere","Grande pettorale (fasci inferiori/sternali)","Tricipiti, deltoide anteriore","Blocca le gambe sui rulli, abbassa il bilanciere verso la parte bassa del petto e spingi con traiettoria stabile.","Usa sempre uno spotter o i fermi di sicurezza; polsi allineati sopra i gomiti.","Far rimbalzare la barra sul petto o perdere il controllo nella discesa.","Decline barbell bench press","4","10"],
+["Petto","Panca declinata con manubri","Panca declinata e manubri","Grande pettorale inferiore","Tricipiti, deltoide anteriore","Distendi i manubri verso l'alto dalla panca declinata e scendi in modo controllato fino a sentire un buon allungamento pettorale.","Caviglie bloccate saldamente e scapole chiuse sulla panca.","Scendere troppo rapidamente o aprire eccessivamente i gomiti.","Decline dumbbell bench press","3","10"],
+["Petto","Chest Press declinata a leva","Macchina declinata a leva","Grande pettorale (fasci inferiori)","Tricipiti, deltoide anteriore","Spingi le leve convergenti in avanti e leggermente verso il basso concentrando la contrazione sul pettorale basso.","Sedile regolato con impugnature allineate alla parte bassa del petto.","Staccare le spalle dallo schienale a fine spinta.","Leverage decline chest press","3","12"],
+["Petto","Panca inclinata al Multipower","Smith Machine e panca inclinata","Grande pettorale (fasci clavicolari)","Deltoide anteriore, tricipiti","Su panca a 30°, abbassa la barra guidata verso la parte alta del petto e spingi fino a quasi completa estensione.","Allinea la panca alla traiettoria della barra e imposta i fermi di sicurezza.","Panca troppo verticale (>45°) che sposta il lavoro sulle spalle.","Smith machine incline bench press","4","10"],
+["Petto","Pullover con manubrio","Manubrio e panca","Grande pettorale e gran dorsale","Tricipiti capo lungo, dentato anteriore","Sdraiato su panca, porta il manubrio dietro la testa a gomiti leggermente flessi inspirando, poi riportalo sopra il petto espirando.","Carico moderato e zona lombare controllata senza inarcamento eccessivo.","Piegare troppo i gomiti trasformandolo in un french press.","Dumbbell pullover bench","3","12"],
+["Spalle","Alzate con manubri (Tirate/Alzate spalle)","Manubri","Deltoide laterale e anteriore","Trapezio superiore, bicipiti","In piedi con i manubri davanti alle cosce, guida i gomiti verso l'alto e leggermente all'esterno fino all'altezza delle spalle, poi scendi lentamente.","Busto eretto, polsi neutri e carico controllabile senza slanci.","Alzare i polsi sopra i gomiti o dondolare con la schiena.","Standing dumbbell upright row","4","10"],
+["Spalle","Alzate laterali da seduto","Manubri e panca","Deltoide laterale","Sovraspinato, trapezio","Seduto su panca per eliminare gli slanci delle gambe, solleva lateralmente i manubri fino all'altezza delle spalle e frena la discesa.","Busto fermo, leggera inclinazione del gomito e mignolo non più alto del pollice.","Usare carichi troppo pesanti e slanciare la schiena.","Seated side lateral raise","4","12"],
+["Spalle","Military Press al Multipower","Smith Machine e panca","Deltoide anteriore e laterale","Tricipiti, trapezio","Seduto con schienale quasi verticale, spingi la barra guidata dal mento verso l'alto mantenendo la schiena aderente.","Fermi di sicurezza impostati e polsi perfettamente dritti.","Inarcare eccessivamente la zona lombare.","Smith machine overhead press","4","10"],
+["Spalle","Alzate posteriori ai cavi incrociati","Doppio cavo alto","Deltoide posteriore","Romboidi, trapezio medio","Afferra il cavo destro con la mano sinistra e viceversa; apri le braccia all'indietro e in fuori mantenendo tensione continua.","Cavi all'altezza delle spalle, busto immobile e scapole controllate.","Usare slancio del tronco o carichi eccessivi.","Cable rear delt fly","3","15"],
+["Bicipiti","Curl a martello ai cavi con corda","Cavo basso e corda","Brachiale e brachioradiale","Bicipite brachiale, avambracci","Afferra la corda con presa neutra (pollici in alto) e fletti i gomiti mantenendoli incollati ai fianchi, contraendo forte in alto.","Cavo basso, postura stabile e discesa lenta in tensione costante.","Spostare i gomiti in avanti o oscillare con il busto.","Cable hammer curl rope","3","12"],
+["Bicipiti","Curl su panca inclinata con manubri","Manubri e panca inclinata","Bicipite brachiale (capo lungo)","Brachiale","Seduto su panca inclinata a 45° con le braccia che pendono indietro, fletti i gomiti mantenendoli dietro la linea del tronco.","Spalle ben appoggiate allo schienale per massimo allungamento iniziale.","Portare avanti i gomiti durante la salita perdendo l'allungamento.","Incline dumbbell curl","3","10"],
+["Bicipiti","Spider Curl (Panca inclinata)","Panca inclinata e bilanciere EZ/manubri","Bicipite brachiale (capo breve)","Brachiale","Appoggia il petto sulla panca inclinata a 45° con le braccia perpendicolari al suolo e fletti i gomiti concentrando il picco di contrazione.","Braccia ferme in verticale e movimento lento senza rimbalzi.","Staccare il petto dalla panca o dondolare le braccia.","Spider curl bench","3","12"],
+["Bicipiti","Curl ai cavi bassi con barra","Cavo basso e barra dritta/EZ","Bicipite brachiale","Brachiale, avambracci","Fletti i gomiti portando la barra verso le spalle sfruttando la tensione costante del cavo lungo tutto il movimento.","Gomiti fermi lungo i fianchi e ginocchia leggermente sbloccate.","Slanciare la schiena all'indietro.","Standing biceps cable curl","3","12"],
+["Tricipiti","French Press con bilanciere dietro la testa (presa stretta)","Bilanciere e panca piana","Tricipite brachiale (capo lungo)","Altri capi del tricipite, anconeo","Sdraiato su panca piana con presa stretta, porta il bilanciere dietro la testa mantenendo i gomiti puntati verso l'alto e poi estendi con controllo.","Gomiti stretti e fermi, polsi allineati e carico gestibile.","Aprire eccessivamente i gomiti lateralmente o inarcare la schiena.","Lying close grip barbell triceps extension behind the head","4","10"],
+["Tricipiti","Skullcrusher con bilanciere EZ","Bilanciere EZ e panca","Tricipite brachiale","Anconeo","Sdraiato su panca, abbassa il bilanciere EZ verso la fronte/sopra la testa tenendo gli omeri fermi, poi estendi i gomiti.","Presa comoda sull'angolatura del bilanciere EZ e controllo eccentrico.","Muovere le spalle o abbassare il peso troppo velocemente.","EZ bar skullcrusher","3","10"],
+["Tricipiti","Dip Machine (Tricipiti alla macchina)","Macchina Dip seduto","Tricipite brachiale","Pettorale inferiore, deltoide anteriore","Seduto sulla macchina, spingi le maniglie verso il basso estendendo completamente i gomiti e risali fino a ~90°.","Schiena aderente allo schienale, spalle basse lontane dalle orecchie.","Sollevarsi dal sedile o alzare le spalle in fase di ritorno.","Seated dip machine triceps","3","12"],
+["Tricipiti","Estensione tricipiti ai cavi a un braccio","Cavo alto e maniglia singola","Tricipite brachiale (unilaterale)","Anconeo","Con presa prona o inversa, estendi completamente il gomito verso il basso isolando un braccio alla volta.","Gomito fermo al fianco e busto dritto.","Usare la spalla o ruotare il busto per chiudere la ripetizione.","Cable one arm triceps extension","3","12"],
+["Femorali","Clean con manubri","Manubri","Femorali, glutei e catena posteriore","Trapezio, quadricipiti, core, spalle","Da posizione di hip hinge con manubri vicino alle gambe, estendi con esplosività anche e ginocchia portando i manubri sulle spalle in rack position.","Schiena sempre neutra, piedi saldi e spinta che parte dalle anche (non dalle braccia).","Arrotondare la zona lombare o tirare solo con i bicipiti.","Dumbbell clean exercise","3","10"],
+["Femorali","Glute-Ham Raise / Nordic Curl","Macchina GHD / Panca","Ischiocrurali (femorali)","Glutei, polpacci, erettori spinali","Blocca le caviglie, scendi lentamente in avanti controllando con i femorali e risali flettendo le ginocchia e contraendo glutei e femorali.","Busto e cosce in linea retta; inizia con assistenza elastica se necessario.","Piegare troppo le anche perdendo tensione sui femorali.","Glute ham raise machine","3","8"],
+["Quadricipiti","Goblet Squat","Kettlebell / Manubrio","Quadricipiti e glutei","Core, adduttori, schiena alta","Tieni un kettlebell o manubrio aderente al petto e scendi in squat profondo con i gomiti tra le ginocchia, mantenendo il busto eretto.","Piedi leggermente più larghi delle spalle e punte aperte a 15–30°.","Lasciar cadere il busto in avanti o sollevare i talloni.","Goblet squat kettlebell","3","12"],
+["Quadricipiti","Step-Up con manubri","Box / Panca e manubri","Quadricipiti e glutei (unilaterale)","Femorali, polpacci, core","Appoggia tutto il piede sul box e sali spingendo principalmente con la gamba superiore senza darti slancio con la gamba a terra.","Box all'altezza del ginocchio circa e discesa lenta e controllata.","Darsi la spinta con il piede posteriore o far cedere il ginocchio verso l'interno.","Dumbbell step ups","3","10"],
+["Quadricipiti","Affondi camminati con manubri","Manubri","Quadricipiti e glutei","Femorali, polpacci, core","Esegui passi lunghi alternati in avanzamento portando il ginocchio posteriore a sfiorare il pavimento e spingendo con tutta la pianta del piede anteriore.","Busto eretto, sguardo avanti e passo largo quanto le anche per stabilità.","Passo troppo stretto o ginocchio che collassa verso l'interno.","Dumbbell walking lunges","3","12"],
+["Glutei","Kettlebell Swing","Kettlebell","Glutei e femorali (esplosività)","Core, erettori spinali, presa","Esegui un hip hinge deciso portando il kettlebell tra le gambe e poi estendi energicamente le anche proiettando il peso all'altezza del petto.","Braccia tese come funi: tutta la spinta arriva da glutei e anche.","Trasformare lo swing in uno squat o iperestendere la schiena in cima.","Kettlebell swing","4","15"],
+["Addome","Crunch con mani sopra la testa","Tappetino / Corpo libero","Retto addominale","Obliqui, core","Supino con ginocchia piegate e braccia distese dietro/sopra la testa, solleva le scapole dal tappetino contraendo l'addome e mantieni le braccia allineate alle orecchie.","Movimento controllato espirando in salita; la leva lunga aumenta l'intensità.","Slanciare le braccia in avanti per aiutarsi o tirare il collo.","Crunch hands overhead","3","10"],
+["Addome","Alzate gambe alla sbarra (Hanging Leg Raise)","Sbarra trazioni / Captain's Chair","Retto addominale (fascia bassa) e flessori anca","Obliqui, avambracci","Appeso alla sbarra, solleva le gambe (o ginocchia) ruotando leggermente il bacino verso l'alto per attivare al massimo il retto addominale.","Evita oscillazioni controllando bene la discesa.","Dondolare con il corpo o fermarsi senza retroversione del bacino.","Hanging leg raise","3","12"],
+["Addome","Ab Wheel Rollout (Ruota addominali)","Ab Wheel / Ruota","Core profondo, retto addominale e trasverso","Gran dorsale, spalle, glutei","In ginocchio, fai scorrere la ruota in avanti mantenendo il bacino in retroversione e l'addome blindato, poi richiama tornando indietro.","Inizia con escursione ridotta e glutei contratti per proteggere i lombi.","Lasciar cedere la zona lombare verso il pavimento.","Ab roller wheel","3","10"],
+["Addome","Russian Twist","Corpo libero / Disco / Kettlebell","Obliqui e retto addominale","Core, flessori dell'anca","Seduto con busto leggermente inclinato indietro e colonna lunga, ruota le spalle da un lato all'altro toccando il suolo con le mani o il peso.","Ruota tutto il torace, non solo le braccia; piedi a terra o sollevati.","Curvare la zona lombare o muovere troppo velocemente.","Russian twist","3","20"],
+["Addome","Pallof Press ai cavi (Anti-rotazione)","Cavo a media altezza","Trasverso dell'addome e obliqui","Glutei, stabilizzatori colonna","Posizionati di lato rispetto al cavo, porta la maniglia al petto e distendi le braccia in avanti resistendo alla forza che tenta di ruotare il busto.","Piedi stabili, ginocchia morbide e fermo isometrico di 2 secondi a braccia tese.","Lasciarsi ruotare verso la carrucola o alzare le spalle.","Pallof press cable","3","12"],
+["Addome","Mountain Climbers","Corpo libero / Tappetino","Core, addome e condizionamento","Spalle, flessori dell'anca, quadricipiti","In posizione di plank alto, porta alternativamente le ginocchia verso il petto mantenendo bacino basso e spalle sopra i polsi.","Addome attivo e ritmo controllato o rapido a seconda dell'obiettivo.","Alzare troppo i glutei o perdere l'allineamento delle spalle.","Mountain climbers exercise","3","30"],
+["Avambracci","Farmer's Walk (Camminata del contadino)","Manubri / Kettlebell","Presa, avambracci e trapezio","Core, glutei, polpacci, stabilizzatori","Afferra due carichi pesanti ai lati del corpo e cammina a passi decisi e controllati mantenendo petto aperto e spalle basse.","Colonna dritta, sguardo avanti e passi regolari per 20–40 metri.","Inclinarsi lateralmente o incassare il collo nelle spalle.","Farmers walk carry","3","30"],
+["Quadricipiti","Sled Push (Spinta slitta pesante)","Slitta / Prowler","Quadricipiti, glutei e forza esplosiva","Polpacci, femorali, core","Carica la slitta e spingi su distanza breve (15–20 m) con massima spinta delle gambe e core solido.","Busto inclinato a ~45° e spinta continua senza strappi.","Stare troppo dritti perdendo trazione.","Sled push gym","4","15"]
+];
+
 const existingNames=new Set(seedRaw.map(x=>x[1].toLowerCase()));
 extraRaw.forEach(x=>{if(!existingNames.has(x[1].toLowerCase())){seedRaw.push(x);existingNames.add(x[1].toLowerCase())}});
+titaniumExpandedRaw.forEach(x=>{if(!existingNames.has(x[1].toLowerCase())){seedRaw.push(x);existingNames.add(x[1].toLowerCase())}});
 
 const photoDbMap={
   "Chest Press":"Leverage_Chest_Press",
@@ -479,7 +574,58 @@ const photoDbMap={
   "Allungamento Assiale Colonna da Seduto":"Chair_Upper_Body_Stretch",
   "Rotazione Toracica da Seduto (Dorsale Medio)":"Middle_Back_Stretch",
   "Mobilità Dinamica Scapolo-Toracica":"Dynamic_Back_Stretch",
-  "World's Greatest Stretch (Mobilità Globale)":"Worlds_Greatest_Stretch"
+  "World's Greatest Stretch (Mobilità Globale)":"Worlds_Greatest_Stretch",
+  // --- NUOVE FOTO VERIFICATE (CARDIO, BICI, IMPERIUM, MACCHINARI) ---
+  "Camminata sul Tapis Roulant":"Walking_Treadmill",
+  "Corsa sul Tapis Roulant":"Running_Treadmill",
+  "Cyclette / Bici Stazionaria":"Bicycling_Stationary",
+  "Bici Recumbent (Orizzontale)":"Recumbent_Bike",
+  "Bici / Spinning Indoor Cycling":"Bicycling",
+  "Ellittica (Cross Trainer)":"Elliptical_Trainer",
+  "Vogatore (Rowing Machine)":"Rowing_Stationary",
+  "Stairmaster (Scale)":"Stairmaster",
+  "Step Mill / Stepper":"Step_Mill",
+  "Salto con la Corda":"Rope_Jumping",
+  "Prowler / Spinta Slitta":"Prowler_Sprint",
+  "Battling Ropes (Funi)":"Battling_Ropes",
+  "Rematore con due manubri":"Bent_Over_Two-Dumbbell_Row",
+  "Lat Machine a un braccio":"One_Arm_Lat_Pulldown",
+  "Shrug per trapezio medio con manubri":"Middle_Back_Shrug",
+  "Trazioni presa inversa (Chin-Up)":"Chin-Up",
+  "Chest Supported T-Bar Row":"Lying_T-Bar_Row",
+  "Lat Machine presa stretta (Triangolo)":"Close-Grip_Front_Lat_Pulldown",
+  "Panca piana con manubri":"Dumbbell_Bench_Press",
+  "Panca declinata con bilanciere":"Decline_Barbell_Bench_Press",
+  "Panca declinata con manubri":"Decline_Dumbbell_Bench_Press",
+  "Chest Press declinata a leva":"Leverage_Decline_Chest_Press",
+  "Panca inclinata al Multipower":"Smith_Machine_Incline_Bench_Press",
+  "Pullover con manubrio":"Bent-Arm_Dumbbell_Pullover",
+  "Alzate con manubri (Tirate/Alzate spalle)":"Standing_Dumbbell_Upright_Row",
+  "Alzate laterali da seduto":"Seated_Side_Lateral_Raise",
+  "Military Press al Multipower":"Smith_Machine_Overhead_Shoulder_Press",
+  "Alzate posteriori ai cavi incrociati":"Cable_Rear_Delt_Fly",
+  "Curl a martello ai cavi con corda":"Cable_Hammer_Curls_-_Rope_Attachment",
+  "Curl su panca inclinata con manubri":"Incline_Dumbbell_Curl",
+  "Spider Curl (Panca inclinata)":"Spider_Curl",
+  "Curl ai cavi bassi con barra":"Standing_Biceps_Cable_Curl",
+  "French Press con bilanciere dietro la testa (presa stretta)":"Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head",
+  "Skullcrusher con bilanciere EZ":"EZ-Bar_Skullcrusher",
+  "Dip Machine (Tricipiti alla macchina)":"Dip_Machine",
+  "Estensione tricipiti ai cavi a un braccio":"Cable_One_Arm_Tricep_Extension",
+  "Clean con manubri":"Dumbbell_Clean",
+  "Glute-Ham Raise / Nordic Curl":"Glute_Ham_Raise",
+  "Goblet Squat":"Goblet_Squat",
+  "Step-Up con manubri":"Dumbbell_Step_Ups",
+  "Affondi camminati con manubri":"Dumbbell_Lunges",
+  "Kettlebell Swing":"One-Arm_Kettlebell_Swings",
+  "Crunch con mani sopra la testa":"Crunch_-_Hands_Overhead",
+  "Alzate gambe alla sbarra (Hanging Leg Raise)":"Hanging_Leg_Raise",
+  "Ab Wheel Rollout (Ruota addominali)":"Ab_Roller",
+  "Russian Twist":"Russian_Twist",
+  "Pallof Press ai cavi (Anti-rotazione)":"Pallof_Press",
+  "Mountain Climbers":"Mountain_Climbers",
+  "Farmer's Walk (Camminata del contadino)":"Farmers_Walk",
+  "Sled Push (Spinta slitta pesante)":"Sled_Push"
 };
 
 const CDN_BASE = 'https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/';
@@ -490,6 +636,14 @@ function cleanNumber(val, fallback=10){
   const nums = String(val).match(/\d+/g);
   if(!nums || !nums.length) return fallback;
   return parseInt(nums[0], 10) || fallback;
+}
+function cleanRest(val, fallback=60){
+  if(val===undefined || val===null || val==='') return fallback;
+  const n = parseInt(String(val), 10);
+  return Number.isNaN(n) ? fallback : Math.max(0, n);
+}
+function isStrengthZone(zone){
+  return zone !== 'Stretching' && zone !== 'Posturale' && zone !== 'Cardio';
 }
 
 const catalog=seedRaw.map((x,i)=>{
@@ -509,7 +663,7 @@ const catalog=seedRaw.map((x,i)=>{
     query:x[8],
     sets:cleanNumber(x[9], 3),
     reps:String(cleanNumber(x[10], 10)),
-    rest:60,
+    rest:x[0]==='Cardio'?0:60,
     notes:'',
     dbId,
     image: IS_LOCAL ? `assets/exercises/${dbId}_0.jpg` : cdn0,
@@ -519,6 +673,101 @@ const catalog=seedRaw.map((x,i)=>{
     imageSource:'Foto esercizio (Fase 1 / Fase 2)'
   };
 });
+
+function findExIdByName(name){
+  const low = name.toLowerCase();
+  const found = catalog.find(e => e.name.toLowerCase() === low);
+  return found ? found.id : null;
+}
+
+// --- SCHEDA IMPERIUM 3 GIORNI (MASSA MUSCOLARE · PIETRO) ---
+function buildImperiumPlans(){
+  const defs = [
+    {
+      id: 'plan-imperium-g1',
+      dayNumber: 1,
+      group: 'Scheda Imperium 3 Giorni',
+      name: 'Scheda Imperium — Giorno 1 (Dorso, Bicipiti & Addome)',
+      description: '3 giorni a settimana · Obiettivo massa muscolare · Giorno 1/3: Riscaldamento, Dorso, Bicipiti e Addominali (10 esercizi)',
+      items: [
+        { name: 'Camminata sul Tapis Roulant', sets: 1, reps: '5', rest: 0, note: 'NOTA DEL COACH: 5 MINUTI (Riscaldamento)' },
+        { name: 'Trazioni alla barra', sets: 5, reps: '6', rest: 120, note: 'Trazioni alla sbarra · Recupero 2 min' },
+        { name: 'Rematore con due manubri', sets: 3, reps: '10', rest: 90, note: '' },
+        { name: 'Pulley basso', sets: 3, reps: '10', rest: 90, note: '' },
+        { name: 'Lat Machine a un braccio', sets: 4, reps: '15', rest: 120, note: 'Unilaterale · Recupero 2 min' },
+        { name: 'Curl Larry Scott', sets: 4, reps: '6', rest: 120, note: 'Panca Scott con bilanciere · Recupero 2 min' },
+        { name: 'Curl cavo alto', sets: 4, reps: '10', rest: 90, note: 'Curl ai cavi alti' },
+        { name: 'Curl a martello ai cavi con corda', sets: 3, reps: '12', rest: 90, note: '' },
+        { name: 'Cable Crunch', sets: 3, reps: '10', rest: 90, note: '' },
+        { name: 'Crunch con mani sopra la testa', sets: 3, reps: '10', rest: 90, note: '' }
+      ]
+    },
+    {
+      id: 'plan-imperium-g2',
+      dayNumber: 2,
+      group: 'Scheda Imperium 3 Giorni',
+      name: 'Scheda Imperium — Giorno 2 (Gambe, Spalle & Addome)',
+      description: '3 giorni a settimana · Obiettivo massa muscolare · Giorno 2/3: Riscaldamento, Gambe, Spalle, Trapezio e Addominali (10 esercizi)',
+      items: [
+        { name: 'Camminata sul Tapis Roulant', sets: 1, reps: '5', rest: 0, note: 'NOTA DEL COACH: 5 MINUTI (Riscaldamento)' },
+        { name: 'Leg Press', sets: 5, reps: '6', rest: 120, note: 'Recupero 2 min' },
+        { name: 'Clean con manubri', sets: 3, reps: '10', rest: 60, note: 'Femorali / Catena posteriore · Recupero 60"' },
+        { name: 'Leg Curl sdraiato', sets: 4, reps: '12', rest: 75, note: 'Leg Curl da distesi · Recupero 75"' },
+        { name: 'Leg Extension', sets: 3, reps: '10', rest: 90, note: '' },
+        { name: 'Alzate con manubri (Tirate/Alzate spalle)', sets: 4, reps: '10', rest: 90, note: 'Spalle' },
+        { name: 'Shoulder Press', sets: 3, reps: '10', rest: 90, note: 'Shoulder Press a leva' },
+        { name: 'Shrug per trapezio medio con manubri', sets: 3, reps: '10', rest: 90, note: 'Dorso / Trapezio medio su panca inclinata' },
+        { name: 'Cable Crunch', sets: 3, reps: '10', rest: 90, note: '' },
+        { name: 'Crunch con mani sopra la testa', sets: 3, reps: '10', rest: 90, note: '' }
+      ]
+    },
+    {
+      id: 'plan-imperium-g3',
+      dayNumber: 3,
+      group: 'Scheda Imperium 3 Giorni',
+      name: 'Scheda Imperium — Giorno 3 (Petto, Tricipiti & Addome)',
+      description: '3 giorni a settimana · Obiettivo massa muscolare · Giorno 3/3: Riscaldamento, Petto, Tricipiti e Addominali (10 esercizi)',
+      items: [
+        { name: 'Camminata sul Tapis Roulant', sets: 1, reps: '5', rest: 0, note: 'NOTA DEL COACH: 5 MINUTI (Riscaldamento)' },
+        { name: 'Panca piana con manubri', sets: 5, reps: '6', rest: 120, note: 'Recupero 2 min' },
+        { name: 'Panca declinata con bilanciere', sets: 4, reps: '10', rest: 90, note: '' },
+        { name: 'Chest Press inclinata', sets: 3, reps: '15', rest: 90, note: 'Chest Press inclinato a leva' },
+        { name: 'Spinte/Croci inclinate', sets: 3, reps: '7', rest: 90, note: 'Croci inclinate con manubri' },
+        { name: 'French Press con bilanciere dietro la testa (presa stretta)', sets: 4, reps: '10', rest: 90, note: '' },
+        { name: 'Distensioni con manubrio', sets: 3, reps: '10', rest: 90, note: 'Estensione tricipiti con manubrio a un braccio' },
+        { name: 'Cable Crunch', sets: 3, reps: '12', rest: 90, note: '' },
+        { name: 'Push Down', sets: 3, reps: '10', rest: 90, note: 'Push-down ai cavi' },
+        { name: 'Crunch con mani sopra la testa', sets: 3, reps: '10', rest: 90, note: '' }
+      ]
+    }
+  ];
+  return defs.map(d => {
+    const ids = [];
+    const exerciseConfig = {};
+    d.items.forEach(it => {
+      const id = findExIdByName(it.name);
+      if(!id) return;
+      ids.push(id);
+      exerciseConfig[id] = {
+        sets: it.sets,
+        reps: String(it.reps),
+        kg: '',
+        rest: it.rest,
+        note: it.note || '',
+        goal: 'ipertrofia'
+      };
+    });
+    return {
+      id: d.id,
+      dayNumber: d.dayNumber,
+      group: d.group,
+      name: d.name,
+      description: d.description,
+      ids,
+      exerciseConfig
+    };
+  });
+}
 
 // --- MOTORE SCIENTIFICO 1RM (EPLEY, BRZYCKI, LOMBARDI) & PROGRAMMI ---
 function round05(n){
@@ -597,7 +846,7 @@ function getBestRMRecord(exId){
 function getAllTrackedMaxes(){
   const results = [];
   allExercises().forEach(ex => {
-    if(ex.zone === 'Stretching' || ex.zone === 'Posturale') return;
+    if(!isStrengthZone(ex.zone)) return;
     const rec = getBestRMRecord(ex.id);
     if(rec) results.push({ ex, rec });
   });
@@ -609,15 +858,19 @@ const KEY='mygym-professional-v9-clean';
 const WORK_KEY='mygym-active-workout-v9';
 const CLOUD_URL='https://firestore.googleapis.com/v1/projects/apollo-evens-2be21/databases/(default)/documents/titan_gym/user_data';
 
-let db=loadDB(),currentPage='home',deferredInstall=null,workState=loadWorkState(),timerHandle=null;
+let db=loadDB(),currentPage='home',deferredInstall=null,workState=loadWorkState(),timerHandle=null,restSecondsLeft=0,restNextIdx=0;
 
-function blankDB(){return {plans:[],activePlan:null,custom:[],history:[],measurements:[],maxes:{},settings:{rest:60,unit:'kg'},updatedAt:0}}
+function blankDB(){return {plans:[],activePlan:null,custom:[],history:[],measurements:[],maxes:{},exerciseNotes:{},seededImperiumV1:false,settings:{rest:60,unit:'kg',sound:true},updatedAt:0}}
 function loadDB(){
   try{
     let fresh=localStorage.getItem(KEY);
     if(fresh){
       const parsed=JSON.parse(fresh);
-      return Object.assign(blankDB(),parsed,{maxes:parsed.maxes||{}});
+      return Object.assign(blankDB(),parsed,{
+        maxes:parsed.maxes||{},
+        exerciseNotes:parsed.exerciseNotes||{},
+        settings:Object.assign({rest:60,unit:'kg',sound:true}, parsed.settings||{})
+      });
     }
     let legacy=JSON.parse(localStorage.getItem('mygym-v4')||'null');
     if(legacy){
@@ -635,6 +888,134 @@ function loadDB(){
     }
     return blankDB();
   }catch(e){return blankDB()}
+}
+
+function ensureImperiumPlans(shouldPersist=false){
+  if(db.seededImperiumV1) return false;
+  const defaults = buildImperiumPlans();
+  let added = false;
+  defaults.forEach(plan => {
+    if(!db.plans.some(p => p.id === plan.id)){
+      db.plans.push(plan);
+      added = true;
+    }
+  });
+  if(!db.activePlan || !db.plans.some(p => p.id === db.activePlan)){
+    db.activePlan = 'plan-imperium-g1';
+  }
+  db.seededImperiumV1 = true;
+  if(shouldPersist){
+    persist();
+  } else {
+    try{ localStorage.setItem(KEY, JSON.stringify(db)); }catch(e){}
+  }
+  return added;
+}
+
+function restoreImperiumPlans(){
+  const defaults = buildImperiumPlans();
+  defaults.forEach(plan => {
+    const idx = db.plans.findIndex(p => p.id === plan.id);
+    if(idx >= 0){
+      // Mantiene eventuali kg già salvati dall'utente sulla scheda
+      const prevCfg = db.plans[idx].exerciseConfig || {};
+      Object.keys(plan.exerciseConfig).forEach(exId => {
+        if(prevCfg[exId]?.kg) plan.exerciseConfig[exId].kg = prevCfg[exId].kg;
+      });
+      db.plans[idx] = plan;
+    } else {
+      db.plans.unshift(plan);
+    }
+  });
+  db.seededImperiumV1 = true;
+  if(!db.activePlan) db.activePlan = 'plan-imperium-g1';
+  persist();
+  renderAll();
+  toast('📅 Scheda Imperium 3 Giorni pronta e sincronizzata in Cloud!');
+}
+
+function getWeekStartTimestamp(){
+  const d = new Date();
+  const day = d.getDay(); // 0=dom, 1=lun...
+  const diff = (day === 0 ? -6 : 1 - day);
+  d.setDate(d.getDate() + diff);
+  d.setHours(0,0,0,0);
+  return d.getTime();
+}
+
+function getWeeklyImperiumStats(){
+  const weekStart = getWeekStartTimestamp();
+  const dayIds = ['plan-imperium-g1','plan-imperium-g2','plan-imperium-g3'];
+  const dayStatus = {};
+  let completedDays = 0;
+  let completedExercises = 0;
+  let totalExercises = 0;
+  dayIds.forEach(pid => {
+    const plan = db.plans.find(p => p.id === pid);
+    const total = plan ? plan.ids.length : 10;
+    totalExercises += total;
+    const weekLogs = (db.history || []).filter(h => {
+      const t = new Date(h.date).getTime();
+      if(t < weekStart) return false;
+      return h.planId === pid || (plan && h.plan === plan.name);
+    });
+    const doneCount = weekLogs.length ? total : 0;
+    if(weekLogs.length) completedDays++;
+    completedExercises += doneCount;
+    dayStatus[pid] = {
+      exists: Boolean(plan),
+      plan,
+      doneThisWeek: weekLogs.length > 0,
+      lastDate: weekLogs.at(-1)?.date || '',
+      total
+    };
+  });
+  return { dayStatus, completedDays, completedExercises, totalExercises };
+}
+
+function renderImperiumHubHtml(){
+  const stats = getWeeklyImperiumStats();
+  const days = [
+    { id: 'plan-imperium-g1', label: 'GIORNO 1', focus: 'Dorso, Bicipiti & Addome', icon: '🦍' },
+    { id: 'plan-imperium-g2', label: 'GIORNO 2', focus: 'Gambe, Spalle & Addome', icon: '🦵' },
+    { id: 'plan-imperium-g3', label: 'GIORNO 3', focus: 'Petto, Tricipiti & Addome', icon: '🦁' }
+  ];
+  const anyExists = days.some(d => stats.dayStatus[d.id]?.exists);
+  if(!anyExists) return '';
+  return `
+    <div class="imperium-hub">
+      <div class="row" style="justify-content:space-between;align-items:flex-start;gap:12px">
+        <div>
+          <span class="eyebrow" style="color:#fbbf24">🔥 PROGRAMMA ATTIVO · 3 GIORNI A SETTIMANA</span>
+          <h3>Scheda Imperium — Massa Muscolare (3 Giorni)</h3>
+          <div class="small muted">${stats.completedExercises}/${stats.totalExercises} esercizi completati questa settimana · <b>${stats.completedDays}/3 giorni completati</b></div>
+        </div>
+        <div class="row">
+          <button class="btn-small" style="background:#ffffff22;color:#fff;border:1px solid #ffffff38" onclick="toggleSound()">${db.settings.sound!==false?'🔊 Bip acceso':'🔇 Bip spento'}</button>
+        </div>
+      </div>
+      <div class="day-cards">
+        ${days.map(d => {
+          const st = stats.dayStatus[d.id];
+          if(!st?.exists) return '';
+          const isActive = db.activePlan === d.id;
+          return `
+            <div class="day-card ${isActive?'active-day':''} ${st.doneThisWeek?'done-day':''}">
+              <div class="day-card-head">
+                <span class="day-card-title">${d.icon} ${d.label}</span>
+                ${st.doneThisWeek ? '<span class="pill green">✓ Fatto</span>' : (isActive ? '<span class="pill orange">PROSSIMO</span>' : `<span class="small muted">${st.total} es.</span>`)}
+              </div>
+              <div class="day-card-sub">${d.focus}${st.lastDate ? `<br><span style="color:#86efac">Ultimo: ${dateFmt(st.lastDate)}</span>` : ''}</div>
+              <div class="row" style="margin-top:auto;padding-top:4px">
+                <button class="btn-green btn-small" style="flex:1" onclick="beginWorkout('${d.id}')">▶ Avvia ${d.label}</button>
+                <button class="btn-small" style="background:#ffffff1f;color:#fff" onclick="printPlan('${d.id}')" title="Stampa o salva PDF">🖨️</button>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    </div>
+  `;
 }
 
 function setCloudBadge(text, ok=true){
@@ -701,15 +1082,21 @@ async function syncFromCloud(manual=false){
       const mergedCustom = mergeById(db.custom, remoteDB.custom);
       const mergedHistory = mergeById(db.history, remoteDB.history);
       const mergedMaxes = Object.assign({}, db.maxes||{}, remoteDB.maxes||{});
+      const mergedNotes = Object.assign({}, db.exerciseNotes||{}, remoteDB.exerciseNotes||{});
       db = Object.assign(blankDB(), remoteDB, {
         plans: mergedPlans,
         custom: mergedCustom,
         history: mergedHistory,
         maxes: mergedMaxes,
+        exerciseNotes: mergedNotes,
+        seededImperiumV1: Boolean(remoteDB.seededImperiumV1 || db.seededImperiumV1),
+        settings: Object.assign({rest:60,unit:'kg',sound:true}, db.settings||{}, remoteDB.settings||{}),
         activePlan: remoteDB.activePlan || db.activePlan || mergedPlans[0]?.id || null,
         updatedAt: Math.max(remoteTime, localTime)
       });
+      const seededNow = ensureImperiumPlans(false);
       localStorage.setItem(KEY, JSON.stringify(db));
+      if(seededNow) await pushToCloud();
       renderAll();
       setCloudBadge('☁️ Cloud Sincronizzato', true);
       if(manual) toast('☁️ Dati sincronizzati con il Cloud!');
@@ -737,7 +1124,16 @@ function persist(){
 function loadWorkState(){try{return JSON.parse(localStorage.getItem(WORK_KEY)||'null')}catch(e){return null}}
 function persistWorkState(){try{if(workState)localStorage.setItem(WORK_KEY,JSON.stringify(workState));else localStorage.removeItem(WORK_KEY);}catch(e){}}
 
+function toggleSound(){
+  db.settings.sound = db.settings.sound === false ? true : false;
+  persist();
+  renderAll();
+  if(db.settings.sound) playBeep();
+  toast(db.settings.sound ? '🔊 Bip audio acceso' : '🔇 Bip audio disattivato');
+}
+
 function playBeep(){
+  if(db.settings && db.settings.sound === false) return;
   try{
     const Ctx = window.AudioContext || window.webkitAudioContext;
     if(!Ctx) return;
@@ -771,11 +1167,24 @@ function allExercises(){return [...catalog,...db.custom]}
 function getExercise(id){return allExercises().find(x=>x.id===id)}
 function dateFmt(d){return new Date(d).toLocaleDateString('it-IT',{day:'2-digit',month:'short',year:'numeric'})}
 function renderAll(){renderHome();if(currentPage==='catalog')renderCatalog();if(currentPage==='plans')renderPlans();if(currentPage==='workout')renderWorkout();if(currentPage==='maxes')renderMaxesPage();if(currentPage==='library')renderLibrary();if(currentPage==='progress')renderProgress();if(currentPage==='settings')syncSettings();document.getElementById('connection').textContent=navigator.onLine?'● Online':'● Offline';}
-function renderHome(){document.getElementById('statPlans').textContent=db.plans.length;document.getElementById('statMaxes').textContent=getAllTrackedMaxes().length;document.getElementById('statWorkouts').textContent=db.history.length;document.getElementById('statMinutes').textContent=db.history.reduce((s,h)=>s+(h.minutes||0),0);let p=db.plans.find(x=>x.id===db.activePlan);document.getElementById('activePlanBox').innerHTML=p?`<h3>${esc(p.name)}</h3><p class="muted small">${p.ids.length} esercizi · ${esc(p.description||'Pronta per iniziare')}</p><div class="row"><button class="btn-green" onclick="beginActiveWorkout()">▶ Inizia questa scheda</button><button class="btn-soft btn-small" onclick="newPlan('${p.id}')">Modifica</button></div>`:'<div class="empty"><b>Nessuna scheda attiva</b>Crea una scheda per iniziare.<br><br><button onclick="newPlan()">Crea scheda</button></div>';let h=db.history.at(-1);document.getElementById('lastWorkout').innerHTML=h?`<b>${esc(h.plan)}</b><p class="muted small">${dateFmt(h.date)} · ${h.items.length} esercizi · ${h.minutes||0} min</p>`:'<p class="muted">Non hai ancora registrato allenamenti.</p>'}
+function renderHome(){
+  const heroCnt=document.getElementById('heroCatalogCount');
+  if(heroCnt) heroCnt.textContent=catalog.length;
+  const hubHome=document.getElementById('imperiumHubHome');
+  if(hubHome) hubHome.innerHTML=renderImperiumHubHtml();
+  document.getElementById('statPlans').textContent=db.plans.length;
+  document.getElementById('statMaxes').textContent=getAllTrackedMaxes().length;
+  document.getElementById('statWorkouts').textContent=db.history.length;
+  document.getElementById('statMinutes').textContent=db.history.reduce((s,h)=>s+(h.minutes||0),0);
+  let p=db.plans.find(x=>x.id===db.activePlan);
+  document.getElementById('activePlanBox').innerHTML=p?`<h3>${esc(p.name)}</h3><p class="muted small">${p.ids.length} esercizi · ${esc(p.description||'Pronta per iniziare')}</p><div class="row"><button class="btn-green" onclick="beginActiveWorkout()">▶ Inizia questa scheda</button><button class="btn-soft btn-small" onclick="newPlan('${p.id}')">Modifica</button><button class="btn-light btn-small" onclick="printPlan('${p.id}')">🖨️ PDF</button></div>`:'<div class="empty"><b>Nessuna scheda attiva</b>Crea una scheda per iniziare.<br><br><button onclick="newPlan()">Crea scheda</button></div>';
+  let h=db.history.at(-1);
+  document.getElementById('lastWorkout').innerHTML=h?`<b>${esc(h.plan)}</b><p class="muted small">${dateFmt(h.date)} · ${h.items.length} esercizi · ${h.minutes||0} min</p>`:'<p class="muted">Non hai ancora registrato allenamenti.</p>';
+}
 
 // --- FUNZIONI PAGINA SCHEDA 1RM & PROGRAMMI ---
 function strengthExercises(){
-  return allExercises().filter(x => x.zone !== 'Stretching' && x.zone !== 'Posturale');
+  return allExercises().filter(x => isStrengthZone(x.zone));
 }
 function renderProgramBoxesHtml(c, exId=''){
   if(!c) return `<div class="empty" style="margin-top:12px">Inserisci il <b>Carico sollevato (kg)</b> e le <b>Ripetizioni (1–12)</b> per calcolare automaticamente il tuo <b>1RM Medio Stimato</b> e i carichi di lavoro per Forza, Ipertrofia e Resistenza.</div>`;
@@ -1035,7 +1444,7 @@ function renderCatalog(){
   let zones=[...new Set(catalog.map(x=>x.zone))],tools=[...new Set(catalog.map(x=>x.tool))];
   let z=document.getElementById('catZone'),t=document.getElementById('catTool');
   if(!z.dataset.ready){
-    z.innerHTML='<option value="">Tutti i gruppi (Pesi, Posturale, Stretching)</option>'+zones.map(x=>`<option>${esc(x)}</option>`).join('');
+    z.innerHTML='<option value="">Tutti i gruppi (Pesi, Cardio & Bici, Posturale, Stretching)</option>'+zones.map(x=>`<option>${esc(x)}</option>`).join('');
     z.dataset.ready=1;
     t.innerHTML='<option value="">Tutte le attrezzature</option>'+tools.map(x=>`<option>${esc(x)}</option>`).join('');
   }
@@ -1044,9 +1453,10 @@ function renderCatalog(){
   document.getElementById('catalogCount').textContent=list.length+' esercizi disponibili';
   const unit = esc(db.settings.unit || 'kg');
   document.getElementById('catalogGrid').innerHTML=list.map(x=>{
-    const pillClass = x.zone==='Posturale' ? 'pill violet' : x.zone==='Stretching' ? 'pill green' : 'pill';
-    const rmRec = (x.zone!=='Stretching' && x.zone!=='Posturale') ? getBestRMRecord(x.id) : null;
-    return `<article class="exercise-card">${imageHtml(x)}<div class="exercise-body"><div><span class="${pillClass}">${esc(x.zone)}</span>${rmRec?`<span class="pill orange">1RM: ${fmtKg(rmRec.oneRM)} ${unit}</span>`:''}</div><h3>${esc(x.name)}</h3><p><b>Principale:</b> ${esc(x.main)}<br><b>Secondari:</b> ${esc(x.secondary)}<br><b>Attrezzo:</b> ${esc(x.tool)}</p><div class="exercise-actions"><button class="btn-soft btn-small" onclick="exerciseDetail('${x.id}')">Dettagli</button>${(x.zone!=='Stretching'&&x.zone!=='Posturale')?`<button class="btn-light btn-small" onclick="openCalculatorFor('${x.id}')">🎯 1RM</button>`:`<button class="btn-small" onclick="addExerciseToLibrary('${x.id}')">＋ Libreria</button>`}</div></div></article>`;
+    const pillClass = x.zone==='Posturale' ? 'pill violet' : x.zone==='Stretching' ? 'pill green' : x.zone==='Cardio' ? 'pill cyan' : 'pill';
+    const isStr = isStrengthZone(x.zone);
+    const rmRec = isStr ? getBestRMRecord(x.id) : null;
+    return `<article class="exercise-card">${imageHtml(x)}<div class="exercise-body"><div><span class="${pillClass}">${esc(x.zone)}</span>${rmRec?`<span class="pill orange">1RM: ${fmtKg(rmRec.oneRM)} ${unit}</span>`:''}</div><h3>${esc(x.name)}</h3><p><b>Principale:</b> ${esc(x.main)}<br><b>Secondari:</b> ${esc(x.secondary)}<br><b>Attrezzo:</b> ${esc(x.tool)}</p><div class="exercise-actions"><button class="btn-soft btn-small" onclick="exerciseDetail('${x.id}')">Dettagli</button>${isStr?`<button class="btn-light btn-small" onclick="openCalculatorFor('${x.id}')">🎯 1RM</button>`:`<button class="btn-small" onclick="addExerciseToLibrary('${x.id}')">＋ Libreria</button>`}</div></div></article>`;
   }).join('')||'<div class="empty">Nessun esercizio corrisponde ai filtri.</div>';
 }
 
@@ -1067,9 +1477,12 @@ function exerciseDetail(id){
         <figcaption>2. Fase di esecuzione / Allungamento</figcaption>
       </figure>
     </div>` : (src1 ? `<img src="${esc(src1)}" style="width:100%;max-height:260px;object-fit:contain;border-radius:14px;background:#f8fafc;margin-bottom:12px">` : '');
-  const unitLabel = (x.zone==='Stretching' || (x.zone==='Posturale' && +x.reps>=20)) ? 'secondi / rip.' : 'ripetizioni';
-  const isStrength = x.zone!=='Stretching' && x.zone!=='Posturale';
+  const unitLabel = x.zone==='Cardio' ? 'minuti / intervalli' : (x.zone==='Stretching' || (x.zone==='Posturale' && +x.reps>=20)) ? 'secondi / rip.' : 'ripetizioni';
+  const isStrength = isStrengthZone(x.zone);
   const rmRec = isStrength ? getBestRMRecord(x.id) : null;
+  const lastLog = getLastExerciseLog(x.id);
+  const unit = esc(db.settings.unit || 'kg');
+  const lastLogHtml = lastLog && lastLog.maxKg > 0 ? `<div class="notice" style="background:#eef4ff;border-color:#93afff;color:#1e3a8a;margin:10px 0"><b>🏋️ Ultimo carico registrato:</b> ${fmtKg(lastLog.lastKg)} ${unit} × ${lastLog.bestSet?.reps||'-'} rip. (${dateFmt(lastLog.date)}) · Record personale: <b>${fmtKg(lastLog.personalBest)} ${unit}</b></div>` : '';
   const rmSection = isStrength ? `
     <div style="margin:14px 0;padding:14px;background:#f3f6fb;border-radius:14px;border:1px solid var(--line)">
       <div class="row" style="justify-content:space-between">
@@ -1078,11 +1491,11 @@ function exerciseDetail(id){
       </div>
       ${rmRec ? renderProgramBoxesHtml(rmRec, x.id) : `<p class="small muted" style="margin:6px 0 0">Nessun massimale ancora calcolato per questo esercizio. Premi "Calcola 1RM" per scoprire i carichi consigliati per Forza, Ipertrofia e Resistenza.</p>`}
     </div>` : '';
-  modal(x.name,`${photosHtml}<div class="pill">${esc(x.zone)}</div><div class="pill">${esc(x.tool)}</div><p><b>Muscolo/Distretto principale:</b> ${esc(x.main)}<br><b>Coinvolti:</b> ${esc(x.secondary)}</p><h3>Esecuzione tecnica</h3><p>${esc(x.how)}</p><h3>Allineamento posturale e preparazione</h3><p>${esc(x.setup)}</p><h3>Errori da evitare</h3><p>${esc(x.mistakes)}</p><p><b>Indicazione iniziale:</b> ${esc(x.sets)} serie · ${esc(x.reps)} ${unitLabel}</p>${rmSection}<div class="notice">Esegui ogni movimento con controllo e respirazione fluida. Se avverti dolore acuto, interrompi.</div><br><div class="row"><button onclick="addExerciseToLibrary('${x.id}');closeModal()">＋ Aggiungi alla libreria</button></div>`);
+  modal(x.name,`${photosHtml}<div class="pill">${esc(x.zone)}</div><div class="pill">${esc(x.tool)}</div>${lastLogHtml}<p><b>Muscolo/Distretto principale:</b> ${esc(x.main)}<br><b>Coinvolti:</b> ${esc(x.secondary)}</p><h3>Esecuzione tecnica</h3><p>${esc(x.how)}</p><h3>Allineamento posturale e preparazione</h3><p>${esc(x.setup)}</p><h3>Errori da evitare</h3><p>${esc(x.mistakes)}</p><p><b>Indicazione iniziale:</b> ${esc(x.sets)} serie · ${esc(x.reps)} ${unitLabel}</p>${rmSection}<div class="notice">Esegui ogni movimento con controllo e respirazione fluida. Se avverti dolore acuto, interrompi.</div><br><div class="row"><button onclick="addExerciseToLibrary('${x.id}');closeModal()">＋ Aggiungi alla libreria</button></div>`);
 }
 
 function addExerciseToLibrary(id){let x=getExercise(id);if(!x)return;if(db.custom.some(e=>e.sourceId===id)){toast('È già nella tua libreria');return}db.custom.push({...x,id:'custom-'+Date.now(),sourceId:id,image:x.image||'',imageSource:'',custom:true});persist();renderAll();toast('Esercizio aggiunto alla libreria')}
-function newCustomExercise(id){let x=id?getExercise(id):{name:'',zone:'',main:'',secondary:'',tool:'',how:'',setup:'',mistakes:'',sets:3,reps:'10',rest:60,image:''};modal(id?'Modifica esercizio':'Nuovo esercizio personalizzato',`<div class="field"><label>Nome esercizio</label><input id="eName" value="${esc(x.name)}"></div><div class="grid grid-2"><div class="field"><label>Zona (es. Petto, Posturale, Stretching)</label><input id="eZone" value="${esc(x.zone)}"></div><div class="field"><label>Attrezzatura</label><input id="eTool" value="${esc(x.tool)}"></div><div class="field"><label>Muscolo principale</label><input id="eMain" value="${esc(x.main)}"></div><div class="field"><label>Muscoli secondari</label><input id="eSecondary" value="${esc(x.secondary)}"></div></div><div class="field"><label>Esecuzione</label><textarea id="eHow">${esc(x.how)}</textarea></div><div class="field"><label>Preparazione e regolazioni</label><textarea id="eSetup">${esc(x.setup)}</textarea></div><div class="field"><label>Errori da evitare</label><textarea id="eMistakes">${esc(x.mistakes)}</textarea></div><div class="grid grid-2"><div class="field"><label>Serie consigliate</label><input id="eSets" type="number" min="1" max="20" value="${esc(cleanNumber(x.sets,3))}"></div><div class="field"><label>Ripetizioni consigliate</label><input id="eReps" type="number" min="1" value="${esc(cleanNumber(x.reps,10))}"></div></div><div class="field"><label>Foto reale dal telefono</label><input type="file" id="ePhoto" accept="image/*"></div><button onclick="saveCustomExercise('${id||''}')">Salva esercizio</button>`)}
+function newCustomExercise(id){let x=id?getExercise(id):{name:'',zone:'',main:'',secondary:'',tool:'',how:'',setup:'',mistakes:'',sets:3,reps:'10',rest:60,image:''};modal(id?'Modifica esercizio':'Nuovo esercizio personalizzato',`<div class="field"><label>Nome esercizio</label><input id="eName" value="${esc(x.name)}"></div><div class="grid grid-2"><div class="field"><label>Zona (es. Petto, Cardio, Posturale, Stretching)</label><input id="eZone" value="${esc(x.zone)}"></div><div class="field"><label>Attrezzatura</label><input id="eTool" value="${esc(x.tool)}"></div><div class="field"><label>Muscolo principale</label><input id="eMain" value="${esc(x.main)}"></div><div class="field"><label>Muscoli secondari</label><input id="eSecondary" value="${esc(x.secondary)}"></div></div><div class="field"><label>Esecuzione</label><textarea id="eHow">${esc(x.how)}</textarea></div><div class="field"><label>Preparazione e regolazioni</label><textarea id="eSetup">${esc(x.setup)}</textarea></div><div class="field"><label>Errori da evitare</label><textarea id="eMistakes">${esc(x.mistakes)}</textarea></div><div class="grid grid-2"><div class="field"><label>Serie consigliate</label><input id="eSets" type="number" min="1" max="20" value="${esc(cleanNumber(x.sets,3))}"></div><div class="field"><label>Ripetizioni consigliate</label><input id="eReps" type="number" min="1" value="${esc(cleanNumber(x.reps,10))}"></div></div><div class="field"><label>Foto reale dal telefono</label><input type="file" id="ePhoto" accept="image/*"></div><button onclick="saveCustomExercise('${id||''}')">Salva esercizio</button>`)}
 async function compressImage(file){return new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>{let im=new Image();im.onload=()=>{let scale=Math.min(1,1200/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext('2d').drawImage(im,0,0,c.width,c.height);resolve(c.toDataURL('image/jpeg',.78))};im.onerror=reject;im.src=r.result};r.onerror=reject;r.readAsDataURL(file)})}
 async function saveCustomExercise(id){let x=id?getExercise(id):null;let o={id:id||'custom-'+Date.now(),name:eName.value.trim(),zone:eZone.value.trim(),tool:eTool.value.trim(),main:eMain.value.trim(),secondary:eSecondary.value.trim(),how:eHow.value.trim(),setup:eSetup.value.trim(),mistakes:eMistakes.value.trim(),sets:cleanNumber(eSets.value,3),reps:String(cleanNumber(eReps.value,10)),rest:db.settings.rest,custom:true,image:x?.image||''};if(!o.name)return toast('Inserisci il nome dell’esercizio');let f=ePhoto.files[0];if(f)o.image=await compressImage(f);if(x)Object.assign(x,o);else db.custom.push(o);persist();closeModal();renderAll();toast('Esercizio salvato in Cloud')}
 function renderLibrary(){let q=document.getElementById('libSearch').value.toLowerCase(),list=allExercises().filter(x=>!q||[x.name,x.zone,x.main,x.tool].join(' ').toLowerCase().includes(q));document.getElementById('libraryList').innerHTML=list.map(x=>`<div class="machine-row">${(x.image||x.remoteImage)?`<img src="${esc(x.image||x.remoteImage)}" data-fb="${esc(x.remoteImage||'')}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb}">`:`<div class="placeholder">🏋️</div>`}<div style="flex:1;min-width:0"><b>${esc(x.name)}</b><div class="small muted">${esc(x.zone)} · ${esc(x.tool)}</div><div class="small muted">${esc(x.main)}</div></div><button class="btn-soft btn-small" onclick="exerciseDetail('${x.id}')">Foto / Info</button><button class="btn-light btn-small" onclick="editLibraryExercise('${x.id}')">Modifica</button></div>`).join('')||'<div class="empty">La libreria è vuota. Aggiungi esercizi dal catalogo.</div>'}
@@ -1097,15 +1510,59 @@ function writePlanDraft(){
     localStorage.setItem(PLAN_DRAFT_KEY,JSON.stringify(data));
   }catch(e){toast('Impossibile salvare la bozza: memoria del browser piena')}
 }
-function lastKnownKg(exId){
-  const rec = getBestRMRecord(exId);
-  if(rec && rec.ipertrofia?.target) return String(rec.ipertrofia.target);
-  for(let i=db.history.length-1;i>=0;i--){
-    const item=(db.history[i].items||[]).find(it=>it.id===exId);
-    if(item){
-      const s=(item.sets||[]).find(st=>st.kg!==''&&st.kg!==undefined);
-      if(s) return String(s.kg);
+
+// Ricava l'ULTIMO allenamento reale e il RECORD STORICO per un esercizio!
+function getLastExerciseLog(exId){
+  const ex = getExercise(exId);
+  const targetName = (ex?.name || '').toLowerCase();
+  let lastSession = null;
+  let personalBest = 0;
+
+  // Controlla eventuale massimale manuale/test
+  if(db.maxes?.[exId]?.weight > 0){
+    personalBest = Math.max(personalBest, parseFloat(db.maxes[exId].weight) || 0);
+  }
+
+  for(let i = (db.history || []).length - 1; i >= 0; i--){
+    const h = db.history[i];
+    const item = (h.items || []).find(it => it.id === exId || (targetName && (it.name || '').toLowerCase() === targetName));
+    if(!item || !Array.isArray(item.sets)) continue;
+    const validSets = item.sets.filter(st => st.kg !== '' && st.kg !== undefined && !isNaN(parseFloat(st.kg)) && parseFloat(st.kg) > 0);
+    validSets.forEach(st => {
+      const k = parseFloat(st.kg);
+      if(k > personalBest) personalBest = k;
+    });
+    if(!lastSession && validSets.length){
+      const maxKg = Math.max(...validSets.map(st => parseFloat(st.kg)));
+      const lastKg = parseFloat(validSets[validSets.length - 1].kg);
+      const bestSet = validSets.reduce((best, st) => (parseFloat(st.kg) >= parseFloat(best.kg) ? st : best), validSets[0]);
+      lastSession = {
+        date: h.date,
+        plan: h.plan || '',
+        maxKg,
+        lastKg,
+        bestSet: { kg: parseFloat(bestSet.kg), reps: bestSet.reps || '' },
+        sets: item.sets.map(st => ({ kg: st.kg ?? '', reps: st.reps ?? '' })),
+        personalBest
+      };
     }
+  }
+  if(lastSession){
+    lastSession.personalBest = Math.max(personalBest, lastSession.maxKg);
+    return lastSession;
+  }
+  return null;
+}
+
+function lastKnownKg(exId){
+  // Prima priorità: l'ULTIMO PESO REALE sollevato nello storico!
+  const lastLog = getLastExerciseLog(exId);
+  if(lastLog && lastLog.lastKg > 0) return String(lastLog.lastKg);
+  // Seconda priorità: 1RM salvato (se forza/ipertrofia)
+  const ex = getExercise(exId);
+  if(ex && isStrengthZone(ex.zone)){
+    const rec = getBestRMRecord(exId);
+    if(rec && rec.ipertrofia?.target) return String(rec.ipertrofia.target);
   }
   return '';
 }
@@ -1115,7 +1572,8 @@ function planConfigFor(id){
     sets:Math.max(1,Math.min(20,cleanNumber(c.sets??ex?.sets,3))),
     reps:String(cleanNumber(c.reps??ex?.reps,10)),
     kg:c.kg!==undefined ? String(c.kg) : '',
-    rest:cleanNumber(c.rest??db.settings.rest, 60),
+    rest:cleanRest(c.rest??ex?.rest??db.settings.rest, 60),
+    note:c.note||'',
     goal:c.goal||''
   };
 }
@@ -1150,11 +1608,11 @@ function newPlan(id){
   window.planEditorOpen=true;
   let name=draft?.name??p.name, description=draft?.description??(p.description||'');
   modal(id?'Modifica scheda':'Crea nuova scheda',
-  `<div class="field"><label>Nome della scheda</label><input id="planName" value="${esc(name)}" placeholder="Es. Scheda A — Petto, Posturale e Stretching" oninput="writePlanDraft()"></div>
+  `<div class="field"><label>Nome della scheda</label><input id="planName" value="${esc(name)}" placeholder="Es. Scheda A — Petto, Cardio e Stretching" oninput="writePlanDraft()"></div>
   <div class="field"><label>Descrizione / obiettivo</label><textarea id="planDesc" oninput="writePlanDraft()">${esc(description)}</textarea></div>
-  <div class="field"><label>Filtra esercizi per gruppo</label><select id="planZone" onchange="filterPlanChoices()"><option value="">Tutti i gruppi (Pesi, Posturale, Stretching)</option>${[...new Set(allExercises().map(x=>x.zone))].map(z=>`<option>${esc(z)}</option>`).join('')}</select></div>
-  <input id="planSearch" placeholder="Cerca esercizio…" oninput="filterPlanChoices()">
-  <p class="small muted">Spunta gli esercizi: puoi impostare <b>Serie</b>, <b>Ripetizioni</b> e <b>Kg</b> manualmente oppure cliccare su <b>💪 Forza</b>, <b>🔥 Ipertrofia</b> o <b>⚡ Resistenza</b> per applicare automaticamente i calcoli della Scheda 1RM!</p>
+  <div class="field"><label>Filtra esercizi per gruppo</label><select id="planZone" onchange="filterPlanChoices()"><option value="">Tutti i gruppi (Pesi, Cardio & Bici, Posturale, Stretching)</option>${[...new Set(allExercises().map(x=>x.zone))].map(z=>`<option>${esc(z)}</option>`).join('')}</select></div>
+  <input id="planSearch" placeholder="Cerca esercizio, bici, macchinario…" oninput="filterPlanChoices()">
+  <p class="small muted">Spunta gli esercizi: puoi impostare <b>Serie</b>, <b>Ripetizioni</b>, <b>Kg</b> e <b>Recupero</b> manualmente oppure cliccare su <b>💪 Forza</b>, <b>🔥 Ipertrofia</b> o <b>⚡ Resistenza</b> per applicare automaticamente i calcoli della Scheda 1RM!</p>
   <div id="planChoices" style="max-height:48vh;overflow-y:auto;overscroll-behavior:contain;margin:10px 0"></div>
   <p class="small muted">Selezionati: <b id="pickedCount">${picked.size}</b></p>
   <div class="row"><button class="btn-light" onclick="closePlanEditor()">Chiudi (bozza salvata)</button><button class="btn-green" onclick="savePlan('${id||''}')">Salva scheda in Cloud</button></div>`);
@@ -1170,7 +1628,7 @@ function filterPlanChoices(){
   el.innerHTML=list.map(x=>{
     let c=planConfigFor(x.id);
     const thumb = x.image || x.remoteImage || '';
-    const isStrength = x.zone!=='Stretching' && x.zone!=='Posturale';
+    const isStrength = isStrengthZone(x.zone);
     const rmRec = isStrength ? getBestRMRecord(x.id) : null;
     return `<div class="machine-row" style="display:flex;align-items:center;gap:9px;padding:10px;border-bottom:1px solid var(--line)">
       <input type="checkbox" ${picked.has(x.id)?'checked':''} onchange="togglePicked('${x.id}',this.checked)" style="width:20px;height:20px;flex:0 0 20px">
@@ -1184,9 +1642,9 @@ function filterPlanChoices(){
         </div>`:''}
         <div class="row" style="gap:8px;margin-top:7px">
           <label class="small">Serie <input type="number" min="1" max="20" value="${c.sets}" style="width:58px" oninput="setPlanExerciseConfig('${x.id}','sets',this.value)"></label>
-          <label class="small">Rip. <input type="number" min="1" value="${esc(c.reps)}" style="width:66px" oninput="setPlanExerciseConfig('${x.id}','reps',this.value)"></label>
-          <label class="small">Kg <input type="number" min="0" step=".5" value="${esc(c.kg||'')}" placeholder="kg" style="width:68px" oninput="setPlanExerciseConfig('${x.id}','kg',this.value)"></label>
-          <label class="small">Rec(s) <input type="number" min="15" step="15" value="${esc(c.rest||60)}" style="width:66px" oninput="setPlanExerciseConfig('${x.id}','rest',this.value)"></label>
+          <label class="small">${x.zone==='Cardio'?'Min':'Rip.'} <input type="number" min="1" value="${esc(c.reps)}" style="width:66px" oninput="setPlanExerciseConfig('${x.id}','reps',this.value)"></label>
+          <label class="small">${x.zone==='Cardio'?'Liv':'Kg'} <input type="number" min="0" step=".5" value="${esc(c.kg||'')}" placeholder="${x.zone==='Cardio'?'liv':'kg'}" style="width:68px" oninput="setPlanExerciseConfig('${x.id}','kg',this.value)"></label>
+          <label class="small">Rec(s) <input type="number" min="0" step="15" value="${esc(c.rest)}" style="width:66px" oninput="setPlanExerciseConfig('${x.id}','rest',this.value)"></label>
         </div>`:''}</div>
     </div>`;
   }).join('')||'<p class="muted">Nessun esercizio trovato.</p>';
@@ -1197,7 +1655,7 @@ function setPlanExerciseConfig(id,key,value){
   if(key==='sets')window.planConfig[id].sets=Math.max(1,Math.min(20,parseInt(value)||3));
   else if(key==='reps')window.planConfig[id].reps=String(cleanNumber(value,10));
   else if(key==='kg')window.planConfig[id].kg=String(value??'');
-  else if(key==='rest')window.planConfig[id].rest=cleanNumber(value,60);
+  else if(key==='rest')window.planConfig[id].rest=cleanRest(value,60);
   writePlanDraft();
 }
 function togglePicked(id,on){
@@ -1224,10 +1682,41 @@ function savePlan(id){
   persist();try{localStorage.removeItem(PLAN_DRAFT_KEY)}catch(e){}
   window.planEditorOpen=false;closeModal();renderAll();toast('☁️ Scheda salvata e sincronizzata in Cloud');
 }
+
+function printPlan(id){
+  const p = db.plans.find(x => x.id === id);
+  if(!p) return;
+  const unit = esc(db.settings.unit || 'kg');
+  const rows = p.ids.map((exId, idx) => {
+    const ex = getExercise(exId);
+    const cfg = p.exerciseConfig?.[exId] || {};
+    if(!ex) return '';
+    const lastLog = getLastExerciseLog(exId);
+    const kgShow = lastLog?.lastKg ? `${fmtKg(lastLog.lastKg)} ${unit}` : (cfg.kg ? `${cfg.kg} ${unit}` : '—');
+    const restVal = cleanRest(cfg.rest, ex.rest ?? 60);
+    const restLabel = restVal === 0 ? "0'" : (restVal >= 60 && restVal % 60 === 0 ? `${restVal/60}'` : `${restVal}"`);
+    return `<tr>
+      <td><b>${String(idx+1).padStart(2,'0')}</b></td>
+      <td><b>${esc(ex.name)}</b><br><span style="color:#64748b;font-size:11px">${esc(ex.zone)} · ${esc(ex.tool)}${cfg.note ? ' · ' + esc(cfg.note) : ''}</span></td>
+      <td>${cleanNumber(cfg.sets??ex.sets,3)}</td>
+      <td>${esc(cfg.reps??ex.reps)}${ex.zone==='Cardio'?' min':''}</td>
+      <td>${restLabel}</td>
+      <td>${kgShow}</td>
+    </tr>`;
+  }).join('');
+  const win = window.open('', '_blank', 'width=900,height=700');
+  if(!win){ window.print(); return; }
+  win.document.write(`<!doctype html><html lang="it"><head><meta charset="utf-8"><title>${esc(p.name)} — TITAN GYM</title><style>body{font-family:Inter,Arial,sans-serif;padding:26px;color:#111827}h1{margin:0 0 6px;font-size:22px}p{margin:0 0 18px;color:#475569;font-size:13px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid #cbd5e1;padding:9px 10px;text-align:left}th{background:#111a3a;color:#fff;font-size:11px;text-transform:uppercase}</style></head><body><h1>⚡ TITAN GYM — ${esc(p.name)}</h1><p>${esc(p.description||'')} · Stampato il ${dateFmt(new Date().toISOString())}</p><table><thead><tr><th>#</th><th>Esercizio</th><th>Serie</th><th>Rip. / Min</th><th>Rec.</th><th>Ultimo Peso</th></tr></thead><tbody>${rows}</tbody></table><script>window.onload=()=>window.print();<\/script></body></html>`);
+  win.document.close();
+}
+
 function renderPlans(){
+ const hubPlans=document.getElementById('imperiumHubPlans');
+ if(hubPlans) hubPlans.innerHTML=renderImperiumHubHtml();
  const draft=readPlanDraft();
  const resume=draft?`<div class="card" style="margin-bottom:13px;border:2px solid var(--accent)"><b>Hai una scheda non terminata</b><p class="small muted">${esc(draft.name||'Nuova scheda')} · ${(draft.picked||[]).length} esercizi selezionati</p><div class="row"><button class="btn-green" onclick="newPlan()">▶ Riprendi bozza</button><button class="btn-light btn-small" onclick="discardPlanDraft()">Elimina bozza</button></div></div>`:'';
- document.getElementById('plansList').innerHTML=resume+(db.plans.map(p=>`<div class="card" style="margin-bottom:13px"><div class="row" style="justify-content:space-between;gap:10px"><div><h3>${esc(p.name)} ${p.id===db.activePlan?'<span class="pill green">ATTIVA</span>':''}</h3><p class="muted small">${esc(p.description||'Nessuna descrizione')} · ${p.ids.length} esercizi</p></div><div class="row"><button class="btn-soft btn-small" onclick="newPlan('${p.id}')">Modifica</button><button class="btn-danger btn-small" onclick="deletePlan('${p.id}')">Elimina</button></div></div><div class="small muted">${p.ids.map(id=>{const ex=getExercise(id);const cfg=p.exerciseConfig?.[id];if(!ex)return '';const s=cleanNumber(cfg?.sets??ex.sets,3),r=cleanNumber(cfg?.reps??ex.reps,10),k=cfg?.kg?` @ ${cfg.kg}kg`:'';return `<span class="pill">${esc(ex.name)} (${s}×${r}${esc(k)})</span>`}).filter(Boolean).join(' ')}</div><div class="row" style="margin-top:13px"><button class="btn-green" onclick="setActivePlan('${p.id}')">${p.id===db.activePlan?'✓ Scheda attiva':'Usa questa scheda'}</button><button class="btn-dark" onclick="beginWorkout('${p.id}')">▶ Inizia allenamento</button></div></div>`).join('')||'<div class="empty"><b>Non hai ancora creato schede</b>Inizia scegliendo i gruppi muscolari, posturali o stretching che vuoi allenare.<br><br><button onclick="newPlan()">Crea la prima scheda</button></div>')}
+ const unit = esc(db.settings.unit || 'kg');
+ document.getElementById('plansList').innerHTML=resume+(db.plans.map(p=>`<div class="card" style="margin-bottom:13px"><div class="row" style="justify-content:space-between;gap:10px"><div><h3>${esc(p.name)} ${p.id===db.activePlan?'<span class="pill green">ATTIVA</span>':''}</h3><p class="muted small">${esc(p.description||'Nessuna descrizione')} · ${p.ids.length} esercizi</p></div><div class="row"><button class="btn-light btn-small" onclick="printPlan('${p.id}')">🖨️ PDF</button><button class="btn-soft btn-small" onclick="newPlan('${p.id}')">Modifica</button><button class="btn-danger btn-small" onclick="deletePlan('${p.id}')">Elimina</button></div></div><div class="small muted">${p.ids.map((id,idx)=>{const ex=getExercise(id);const cfg=p.exerciseConfig?.[id];if(!ex)return '';const s=cleanNumber(cfg?.sets??ex.sets,3),r=cleanNumber(cfg?.reps??ex.reps,10);const lastLog=getLastExerciseLog(id);const k=lastLog?.lastKg?` · Ultimo ${fmtKg(lastLog.lastKg)}${unit}`:(cfg?.kg?` @ ${cfg.kg}${unit}`:'');return `<span class="pill">${String(idx+1).padStart(2,'0')} ${esc(ex.name)} (${s}×${r}${ex.zone==='Cardio'?'min':''}${esc(k)})</span>`}).filter(Boolean).join(' ')}</div><div class="row" style="margin-top:13px"><button class="btn-green" onclick="setActivePlan('${p.id}')">${p.id===db.activePlan?'✓ Scheda attiva':'Usa questa scheda'}</button><button class="btn-dark" onclick="beginWorkout('${p.id}')">▶ Inizia allenamento</button></div></div>`).join('')||'<div class="empty"><b>Non hai ancora creato schede</b>Inizia scegliendo i gruppi muscolari, cardio, posturali o stretching che vuoi allenare.<br><br><button onclick="newPlan()">Crea la prima scheda</button></div>')}
 function discardPlanDraft(){if(confirm('Eliminare la bozza non salvata?')){localStorage.removeItem(PLAN_DRAFT_KEY);renderPlans();toast('Bozza eliminata')}}
 function setActivePlan(id){db.activePlan=id;persist();renderAll();toast('Scheda attiva aggiornata')}
 function deletePlan(id){if(!confirm('Eliminare questa scheda?'))return;db.plans=db.plans.filter(p=>p.id!==id);if(db.activePlan===id)db.activePlan=db.plans[0]?.id||null;persist();renderPlans()}
@@ -1248,17 +1737,24 @@ function beginWorkout(id){
       const cfg=p.exerciseConfig?.[exId]||{};
       const count=Math.max(1,Math.min(20,cleanNumber(cfg.sets??ex?.sets,3)));
       const defaultReps=String(cleanNumber(cfg.reps??ex?.reps,10));
-      const defaultKg=cfg.kg!==undefined && cfg.kg!=='' ? String(cfg.kg) : lastKnownKg(exId);
-      const defaultRest=cleanNumber(cfg.rest??db.settings.rest,60);
+      const lastLog=getLastExerciseLog(exId);
+      const fallbackKg=lastLog?.lastKg ? String(lastLog.lastKg) : (cfg.kg!==undefined && cfg.kg!=='' ? String(cfg.kg) : lastKnownKg(exId));
+      const defaultRest=cleanRest(cfg.rest??ex?.rest??db.settings.rest, 60);
       return {
         id:exId,
-        sets:Array.from({length:count},()=>({
-          kg:defaultKg,
-          reps:defaultReps,
-          targetReps:defaultReps,
-          done:false,
-          started:false
-        })),
+        note:cfg.note||'',
+        sets:Array.from({length:count},(_,idx)=>{
+          // Se nell'ultimo allenamento hai usato pesi diversi per singola serie (es. piramidale), li precompila!
+          const prevSetKg = lastLog?.sets?.[idx]?.kg;
+          const setKg = (prevSetKg !== undefined && prevSetKg !== '' && +prevSetKg > 0) ? String(prevSetKg) : fallbackKg;
+          return {
+            kg:setKg,
+            reps:defaultReps,
+            targetReps:defaultReps,
+            done:false,
+            started:false
+          };
+        }),
         rest:defaultRest,
         resting:false,
         completed:false
@@ -1270,25 +1766,165 @@ function beginWorkout(id){
   go('workout');
 }
 
+function jumpToExercise(idx){
+  if(!workState || idx < 0 || idx >= workState.exercises.length) return;
+  clearInterval(timerHandle);
+  timerHandle=null;
+  if(workState.exercises[workState.index]) workState.exercises[workState.index].resting=false;
+  workState.index=idx;
+  persistWorkState();
+  renderWorkout();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// Aumenta o diminuisce il peso sulla serie attiva e sulle serie non ancora completate!
+function adjustWorkoutWeight(delta, singleSetIndex=null){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  if(!cur) return;
+  const unit = db.settings.unit || 'kg';
+  const lastLog = getLastExerciseLog(cur.id);
+  const plan = db.plans.find(p => p.id === workState.planId);
+  const baseFallback = lastLog?.lastKg || parseFloat(plan?.exerciseConfig?.[cur.id]?.kg) || 0;
+
+  if(singleSetIndex !== null){
+    const s = cur.sets[singleSetIndex];
+    if(!s) return;
+    const prev = (s.kg !== '' && !isNaN(parseFloat(s.kg))) ? parseFloat(s.kg) : baseFallback;
+    const next = Math.max(0, round05(prev + delta));
+    s.kg = String(next);
+    // Se modifichi la Serie 1, propaga alle serie successive non completate che hanno ancora lo stesso valore precedente
+    if(singleSetIndex === 0){
+      cur.sets.forEach((st, idx) => {
+        if(idx > 0 && !st.done && (st.kg === '' || parseFloat(st.kg) === prev)){
+          st.kg = String(next);
+        }
+      });
+    }
+    persistWorkState();
+    renderWorkout();
+    return;
+  }
+
+  // Modifica rapida dalla barra "Ultimo peso": applica alla serie attiva e a tutte le serie rimanenti non completate
+  const targetIndices = cur.sets
+    .map((s, idx) => (!s.done ? idx : -1))
+    .filter(idx => idx >= 0);
+  if(!targetIndices.length){
+    toast('Tutte le serie sono già completate');
+    return;
+  }
+  const firstIdx = targetIndices[0];
+  const currentVal = (cur.sets[firstIdx].kg !== '' && !isNaN(parseFloat(cur.sets[firstIdx].kg)))
+    ? parseFloat(cur.sets[firstIdx].kg)
+    : baseFallback;
+  const nextVal = Math.max(0, round05(currentVal + delta));
+  targetIndices.forEach(idx => {
+    cur.sets[idx].kg = String(nextVal);
+  });
+  persistWorkState();
+  renderWorkout();
+  toast(`${delta > 0 ? '🔥 Carico aumentato' : 'Carico regolato'} a ${fmtKg(nextVal)} ${unit} sulle serie rimaste`);
+}
+
+function resetWeightToLast(){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  if(!cur) return;
+  const lastLog = getLastExerciseLog(cur.id);
+  const plan = db.plans.find(p => p.id === workState.planId);
+  const fallback = lastLog?.lastKg || parseFloat(plan?.exerciseConfig?.[cur.id]?.kg) || '';
+  if(fallback === '' || !fallback) return toast('Nessun peso precedente disponibile');
+  cur.sets.forEach((st, idx) => {
+    if(!st.done){
+      const perSet = lastLog?.sets?.[idx]?.kg;
+      st.kg = (perSet !== undefined && perSet !== '' && +perSet > 0) ? String(perSet) : String(fallback);
+    }
+  });
+  persistWorkState();
+  renderWorkout();
+  toast(`↺ Ripristinato ultimo carico (${fmtKg(fallback)} ${db.settings.unit || 'kg'})`);
+}
+
+function saveExerciseNote(exId, value){
+  if(!db.exerciseNotes) db.exerciseNotes = {};
+  db.exerciseNotes[exId] = value;
+  clearTimeout(window.__noteSaveTimer);
+  window.__noteSaveTimer = setTimeout(() => persist(), 600);
+}
+
 function renderWorkout(){
   let root=document.getElementById('workoutRoot');
   if(!workState){
     let p=db.plans.find(x=>x.id===db.activePlan);
-    root.innerHTML=p?`<div class="card"><h2>${esc(p.name)}</h2><p class="muted">${p.ids.length} esercizi pronti con serie e ripetizioni già precompilate dalla tua scheda.</p><button class="btn-green" onclick="beginWorkout('${p.id}')">▶ Avvia allenamento</button></div>`:'<div class="empty"><b>Nessun allenamento in corso</b>Seleziona una scheda e premi Inizia.<br><br><button onclick="go(\'plans\')">Vai alle schede</button></div>';
+    root.innerHTML=`${renderImperiumHubHtml()}${p?`<div class="card"><h2>${esc(p.name)}</h2><p class="muted">${p.ids.length} esercizi pronti con serie, ripetizioni e ultimi carichi già precompilati.</p><div class="row"><button class="btn-green" onclick="beginWorkout('${p.id}')">▶ Avvia allenamento</button><button class="btn-soft btn-small" onclick="printPlan('${p.id}')">🖨️ Stampa / PDF</button></div></div>`:'<div class="empty"><b>Nessun allenamento in corso</b>Seleziona una scheda e premi Inizia.<br><br><button onclick="go(\'plans\')">Vai alle schede</button></div>'}`;
     return;
   }
   let exs=workState.exercises,cur=exs[workState.index],ex=getExercise(cur?.id);
   if(!ex){root.innerHTML='<div class="empty">Scheda non disponibile.</div>';return}
   const plan=db.plans.find(p=>p.id===workState.planId);
   const planCfg=plan?.exerciseConfig?.[cur.id]||{};
+  const coachNote = cur.note || planCfg.note || '';
   const fallbackReps=String(cleanNumber(planCfg.reps??ex.reps,10));
   cur.sets.forEach(s=>{
     if(s.reps===''||s.reps===undefined||isNaN(Number(s.reps))){
       s.reps=String(cleanNumber(s.targetReps||fallbackReps,10));
     }
   });
-  const rmRec = (ex.zone!=='Stretching' && ex.zone!=='Posturale') ? getBestRMRecord(ex.id) : null;
+  const isCardio = ex.zone === 'Cardio';
+  const isStrength = isStrengthZone(ex.zone);
+  const rmRec = isStrength ? getBestRMRecord(ex.id) : null;
+  const lastLog = getLastExerciseLog(ex.id);
   const unit = esc(db.settings.unit || 'kg');
+
+  // Calcolo riferimento "ultimo peso" e delta live rispetto al peso attualmente impostato
+  const refKg = lastLog?.lastKg || (planCfg.kg && +planCfg.kg > 0 ? parseFloat(planCfg.kg) : 0);
+  const activeSet = cur.sets.find(s => !s.done) || cur.sets.at(-1);
+  const activeKg = (activeSet && activeSet.kg !== '' && !isNaN(parseFloat(activeSet.kg))) ? parseFloat(activeSet.kg) : 0;
+  const diffKg = refKg > 0 && activeKg > 0 ? round05(activeKg - refKg) : 0;
+  const isNewPR = lastLog && lastLog.personalBest > 0 && activeKg > lastLog.personalBest;
+  const stepPerSet = (activeKg > 0 && activeKg < 15) ? 1 : 2.5;
+
+  let deltaHtml = '';
+  if(isNewPR){
+    deltaHtml = `<span class="delta-badge up">🏆 NUOVO RECORD (+${fmtKg(activeKg - lastLog.personalBest)} ${unit})</span>`;
+  } else if(refKg > 0 && activeKg > 0){
+    if(diffKg > 0) deltaHtml = `<span class="delta-badge up">🔥 +${fmtKg(diffKg)} ${unit} rispetto all'ultima volta</span>`;
+    else if(diffKg < 0) deltaHtml = `<span class="delta-badge down">↓ ${fmtKg(diffKg)} ${unit} rispetto all'ultima volta</span>`;
+    else deltaHtml = `<span class="delta-badge same">= Stesso carico dell'ultima volta</span>`;
+  }
+
+  const lastWeightCardHtml = !isCardio ? `
+    <div class="last-weight-card">
+      <div class="last-weight-top">
+        <div>
+          <div class="small" style="font-weight:800;color:#3e50cf;text-transform:uppercase;letter-spacing:.6px">🏋️ Ultimo peso sollevato</div>
+          ${lastLog
+            ? `<div class="last-weight-val">${fmtKg(lastLog.lastKg)} ${unit} <span class="small muted" style="font-weight:700">× ${esc(lastLog.bestSet?.reps||'-')} rip. · ${dateFmt(lastLog.date)}</span></div>
+               <div class="small muted">Max storico: <b>${fmtKg(lastLog.personalBest)} ${unit}</b>${lastLog.maxKg !== lastLog.lastKg ? ` · Picco ultima seduta: <b>${fmtKg(lastLog.maxKg)} ${unit}</b>` : ''}</div>`
+            : (refKg > 0
+                ? `<div class="last-weight-val">${fmtKg(refKg)} ${unit} <span class="small muted" style="font-weight:700">(carico da scheda)</span></div>
+                   <div class="small muted">Primo allenamento registrato su questo esercizio: regola il peso qui sotto.</div>`
+                : `<div class="last-weight-val" style="font-size:17px">Nessun carico precedente registrato</div>
+                   <div class="small muted">Inserisci il peso oggi: dalla prossima seduta lo vedrai sempre qui e potrai aumentarlo con 1 tap!</div>`
+              )
+          }
+        </div>
+        <div id="liveDeltaWrap">${deltaHtml}</div>
+      </div>
+      <div class="quick-inc-bar">
+        <span class="small" style="font-weight:800;color:#475569">Regola carico:</span>
+        <button type="button" class="quick-inc-btn" onclick="adjustWorkoutWeight(-2.5)">−2,5 ${unit}</button>
+        <button type="button" class="quick-inc-btn" onclick="adjustWorkoutWeight(-1)">−1 ${unit}</button>
+        <button type="button" class="quick-inc-btn inc-pos" onclick="adjustWorkoutWeight(1)">＋1 ${unit}</button>
+        <button type="button" class="quick-inc-btn inc-pos" onclick="adjustWorkoutWeight(2.5)">＋2,5 ${unit}</button>
+        <button type="button" class="quick-inc-btn inc-pos" onclick="adjustWorkoutWeight(5)">＋5 ${unit}</button>
+        ${refKg > 0 ? `<button type="button" class="quick-inc-btn" onclick="resetWeightToLast()" title="Torna all'ultimo peso">↺ Ultimo</button>` : ''}
+      </div>
+    </div>
+  ` : '';
+
+  const personalNote = db.exerciseNotes?.[cur.id] || '';
   let done=exs.filter(x=>x.completed).length,all=exs.length,finishedSets=exs.reduce((n,x)=>n+x.sets.filter(s=>s.done).length,0),totalSets=exs.reduce((n,x)=>n+x.sets.length,0);
   root.innerHTML=`
   <div class="row" style="justify-content:space-between;align-items:center">
@@ -1297,20 +1933,32 @@ function renderWorkout(){
       <h2 style="margin:4px 0">${esc(plan?.name||'Allenamento')}</h2>
       <p class="muted small">${done} di ${all} esercizi completati · ${finishedSets}/${totalSets} serie</p>
     </div>
-    <button class="btn-light btn-small" onclick="cancelWorkout()">Esci</button>
+    <div class="row">
+      <button class="btn-soft btn-small" onclick="toggleSound()">${db.settings.sound!==false?'🔊 Bip':'🔇 Muto'}</button>
+      <button class="btn-light btn-small" onclick="cancelWorkout()">Esci</button>
+    </div>
   </div>
   <div class="progressbar"><span style="width:${all?done/all*100:0}%"></span></div>
-  <div class="section-head"><h2>${esc(ex.name)}</h2><span class="pill">Esercizio ${workState.index+1} / ${all}</span></div>
+  <div class="ex-nav-strip" title="Salta rapidamente a qualsiasi esercizio (utile se un macchinario è occupato)">
+    ${exs.map((item, idx) => {
+      const itemEx = getExercise(item.id);
+      const cls = idx === workState.index ? 'current' : (item.completed ? 'done' : '');
+      return `<button type="button" class="ex-chip ${cls}" onclick="jumpToExercise(${idx})" title="${esc(itemEx?.name||'')}">${item.completed?'✓ ':''}${String(idx+1).padStart(2,'0')}</button>`;
+    }).join('')}
+  </div>
+  <div class="section-head" style="margin-top:8px"><h2>${String(workState.index+1).padStart(2,'0')} · ${esc(ex.name)}</h2><span class="pill">Esercizio ${workState.index+1} / ${all}</span></div>
   <div class="card work-card">
     ${imageHtml(ex,'work-photo')}
     <div class="work-content">
-      <div class="row"><span class="pill">${esc(ex.zone)}</span><span class="pill">${esc(ex.tool)}</span>${rmRec?`<span class="pill orange">🎯 1RM: ${fmtKg(rmRec.oneRM)} ${unit} (Forza: ${fmtKg(rmRec.forza.target)}${unit} · Ipertrofia: ${fmtKg(rmRec.ipertrofia.target)}${unit} · Resistenza: ${fmtKg(rmRec.resistenza.target)}${unit})</span>`:''}</div>
+      <div class="row"><span class="pill ${isCardio?'cyan':''}">${esc(ex.zone)}</span><span class="pill">${esc(ex.tool)}</span>${rmRec?`<span class="pill orange">🎯 1RM: ${fmtKg(rmRec.oneRM)} ${unit} (Forza: ${fmtKg(rmRec.forza.target)}${unit} · Ipertrofia: ${fmtKg(rmRec.ipertrofia.target)}${unit} · Resistenza: ${fmtKg(rmRec.resistenza.target)}${unit})</span>`:''}</div>
+      ${coachNote ? `<div class="coach-note-box">📋 ${esc(coachNote)}</div>` : ''}
       <p class="small"><b>Muscolo:</b> ${esc(ex.main)} · <b>Secondari:</b> ${esc(ex.secondary)}</p>
-      <details><summary style="cursor:pointer;font-weight:700;margin:10px 0">Tecnica e regolazioni</summary><p class="small">${esc(ex.how)}</p><p class="small"><b>Preparazione:</b> ${esc(ex.setup)}</p><p class="small"><b>Errori da evitare:</b> ${esc(ex.mistakes)}</p></details>
-      <div class="section-head">
+      <details><summary style="cursor:pointer;font-weight:700;margin:8px 0">📖 Come si esegue · Tecnica e regolazioni</summary><p class="small">${esc(ex.how)}</p><p class="small"><b>Preparazione:</b> ${esc(ex.setup)}</p><p class="small"><b>Errori da evitare:</b> ${esc(ex.mistakes)}</p></details>
+      ${lastWeightCardHtml}
+      <div class="section-head" style="margin-top:14px">
         <div>
-          <h3 style="margin:0">Serie e Ripetizioni</h3>
-          <span class="small muted">Valori già inseriti dalla scheda (modificabili in ogni momento)</span>
+          <h3 style="margin:0">${isCardio ? 'Durata & Intensità' : 'Serie e Ripetizioni'}</h3>
+          <span class="small muted">${isCardio ? 'Registra resistenza/velocità e minuti effettivi' : 'Premi + / − per aumentare il peso in qualsiasi momento'}</span>
         </div>
         <div class="row">
           ${cur.sets.length>1?`<button class="btn-light btn-small" onclick="removeSet()">－ Serie</button>`:''}
@@ -1318,24 +1966,38 @@ function renderWorkout(){
         </div>
       </div>
       <div id="timerArea"></div>
-      <div class="sethead"><div>#</div><div>Peso (${unit})</div><div>Ripetizioni</div><div>Stato / Azione</div></div>
+      <div class="sethead"><div>#</div><div>${isCardio?'Liv. / km/h':`Peso (${unit})`}</div><div>${isCardio?'Minuti':'Ripetizioni'}</div><div>Stato / Azione</div></div>
       <div id="setsList">
-        ${cur.sets.map((s,i)=>`
+        ${cur.sets.map((s,i)=>{
+          const prevS = lastLog?.sets?.[i];
+          const prevHint = (!isCardio && prevS && +prevS.kg > 0) ? `<span class="set-prev-hint">Prec: ${fmtKg(prevS.kg)}${unit}×${esc(prevS.reps||'-')}</span>` : '';
+          return `
           <div class="setline ${s.started&&!s.done?'active-set':''} ${s.done?'done-set':''}">
             <div class="setnum">${i+1}</div>
-            <input type="number" min="0" step=".5" placeholder="kg" value="${esc(s.kg)}" oninput="updateSet(${i},'kg',this.value)" title="Peso serie ${i+1}">
-            <input type="number" min="1" placeholder="rip." value="${esc(s.reps)}" oninput="updateSet(${i},'reps',this.value)" title="Ripetizioni serie ${i+1}">
+            <div>
+              <div class="kg-stepper">
+                ${!isCardio ? `<button type="button" onclick="adjustWorkoutWeight(-${stepPerSet},${i})" title="Riduci ${stepPerSet} ${unit}">−</button>` : ''}
+                <input type="number" min="0" step=".5" placeholder="${isCardio?'liv':'kg'}" value="${esc(s.kg)}" oninput="updateSet(${i},'kg',this.value)" title="${isCardio?'Livello/Velocità':'Peso serie '+(i+1)}">
+                ${!isCardio ? `<button type="button" onclick="adjustWorkoutWeight(${stepPerSet},${i})" title="Aumenta ${stepPerSet} ${unit}">＋</button>` : ''}
+              </div>
+              ${prevHint}
+            </div>
+            <input type="number" min="1" placeholder="${isCardio?'min':'rip.'}" value="${esc(s.reps)}" oninput="updateSet(${i},'reps',this.value)" title="${isCardio?'Minuti':'Ripetizioni serie '+(i+1)}">
             ${s.done
               ? `<span class="pill green" style="justify-content:center;padding:8px 10px">✓ Serie ${i+1} fatta</span>`
               : `<button class="${s.started?'btn-orange':'btn-green'} btn-small" onclick="${s.started?`completeSet(${i})`:`startSetManually(${i})`}">${s.started?`⏹ FINE SERIE ${i+1}`:`▶ INIZIA SERIE ${i+1}`}</button>`
             }
-          </div>
-        `).join('')}
+          </div>`;
+        }).join('')}
+      </div>
+      <div class="user-note-box">
+        <label>📝 La tua nota personale (es. altezza sedile, presa, sensazioni — salvata in Cloud)</label>
+        <input type="text" value="${esc(personalNote)}" placeholder="Aggiungi una nota che ritroverai al prossimo allenamento…" oninput="saveExerciseNote('${esc(cur.id)}',this.value)">
       </div>
       <div class="field" style="margin-top:14px">
         <label>Recupero automatico tra le serie</label>
         <select onchange="workState.exercises[workState.index].rest=+this.value;persistWorkState()">
-          ${[30,45,60,75,90,120,150,180,240,300].map(n=>`<option value="${n}" ${n===cur.rest?'selected':''}>${n} secondi</option>`).join('')}
+          ${[0,30,45,60,75,90,120,150,180,240,300].map(n=>`<option value="${n}" ${n===cur.rest?'selected':''}>${n===0?'Nessun recupero (0s)':n+' secondi'}</option>`).join('')}
         </select>
       </div>
       <div class="row" style="justify-content:space-between;margin-top:14px">
@@ -1346,7 +2008,7 @@ function renderWorkout(){
     </div>
   </div>
   <div class="notice" style="margin-top:12px">
-    <b>Flusso automatico attivo:</b> Premi <b>▶ INIZIA SERIE 1</b> e poi <b>⏹ FINE SERIE 1</b>. Parte subito il recupero e, allo scadere del timer, la <b>2ª e 3ª serie partono da sole in automatico!</b> Ogni nuovo record di carico aggiorna automaticamente anche il tuo Massimale 1RM.
+    <b>Flusso automatico attivo:</b> Premi <b>▶ INIZIA SERIE 1</b> e poi <b>⏹ FINE SERIE 1</b>. Parte subito il recupero e, allo scadere del timer, la <b>serie successiva parte in automatico!</b> Ogni nuovo carico sollevato viene salvato per la volta successiva e aggiorna il tuo Massimale 1RM.
   </div>`;
 }
 
@@ -1357,6 +2019,28 @@ function updateSet(i,k,v){
     cur.sets.forEach((st,idx)=>{if(idx>0 && !st.done && st.kg==='') st.kg=v;});
   }
   persistWorkState();
+  if(k==='kg'){
+    const wrap = document.getElementById('liveDeltaWrap');
+    if(wrap){
+      const unit = esc(db.settings.unit || 'kg');
+      const lastLog = getLastExerciseLog(cur.id);
+      const plan = db.plans.find(p => p.id === workState.planId);
+      const refKg = lastLog?.lastKg || (plan?.exerciseConfig?.[cur.id]?.kg && +plan.exerciseConfig[cur.id].kg > 0 ? parseFloat(plan.exerciseConfig[cur.id].kg) : 0);
+      const activeSet = cur.sets.find(s => !s.done) || cur.sets.at(-1);
+      const activeKg = (activeSet && activeSet.kg !== '' && !isNaN(parseFloat(activeSet.kg))) ? parseFloat(activeSet.kg) : 0;
+      const diffKg = refKg > 0 && activeKg > 0 ? round05(activeKg - refKg) : 0;
+      const isNewPR = lastLog && lastLog.personalBest > 0 && activeKg > lastLog.personalBest;
+      if(isNewPR){
+        wrap.innerHTML = `<span class="delta-badge up">🏆 NUOVO RECORD (+${fmtKg(activeKg - lastLog.personalBest)} ${unit})</span>`;
+      } else if(refKg > 0 && activeKg > 0){
+        if(diffKg > 0) wrap.innerHTML = `<span class="delta-badge up">🔥 +${fmtKg(diffKg)} ${unit} rispetto all'ultima volta</span>`;
+        else if(diffKg < 0) wrap.innerHTML = `<span class="delta-badge down">↓ ${fmtKg(diffKg)} ${unit} rispetto all'ultima volta</span>`;
+        else wrap.innerHTML = `<span class="delta-badge same">= Stesso carico dell'ultima volta</span>`;
+      } else {
+        wrap.innerHTML = '';
+      }
+    }
+  }
 }
 function addSet(){
   const cur=workState.exercises[workState.index];
@@ -1393,8 +2077,9 @@ function completeSet(i){
     s.reps=String(cleanNumber(s.targetReps,10));
   }
   s.done=true;
-  // Se ha inserito un peso valido, controlla se aggiorna il Massimale 1RM
-  if(+s.kg > 0 && +s.reps > 0){
+  const ex = getExercise(cur.id);
+  // Se ha inserito un peso valido su un esercizio di forza, controlla se aggiorna il Massimale 1RM
+  if(ex && isStrengthZone(ex.zone) && +s.kg > 0 && +s.reps > 0){
     const newRM = calc1RM(s.kg, s.reps);
     const oldRM = getBestRMRecord(cur.id);
     if(newRM && (!oldRM || newRM.oneRM >= oldRM.oneRM)){
@@ -1410,10 +2095,18 @@ function completeSet(i){
   }
   let nextIdx=cur.sets.findIndex((x,j)=>j>i&&!x.done);
   if(nextIdx>=0){
-    cur.resting=true;
-    persistWorkState();
-    renderWorkout();
-    startRest(cur.rest,nextIdx);
+    if(cur.rest > 0){
+      cur.resting=true;
+      persistWorkState();
+      renderWorkout();
+      startRest(cur.rest,nextIdx);
+    } else {
+      cur.resting=false;
+      cur.sets[nextIdx].started=true;
+      persistWorkState();
+      renderWorkout();
+      toast(`Serie ${nextIdx+1} pronta!`);
+    }
   } else {
     cur.resting=false;
     persistWorkState();
@@ -1421,24 +2114,32 @@ function completeSet(i){
     toast('Tutte le serie completate! Puoi passare al prossimo esercizio.');
   }
 }
+function adjustRestTime(delta){
+  restSecondsLeft = Math.max(5, restSecondsLeft + delta);
+  const v = document.getElementById('timerValue');
+  if(v) v.textContent = fmtTime(restSecondsLeft);
+}
 function startRest(seconds,nextIndex){
   clearInterval(timerHandle);
-  let left=seconds;
+  restSecondsLeft = seconds;
+  restNextIdx = nextIndex;
   const area=document.getElementById('timerArea');
   if(!area)return;
   area.innerHTML=`
     <div class="timerbox">
       <small>⏱️ RECUPERO IN CORSO · LA SERIE ${nextIndex+1} PARTIRÀ IN AUTOMATICO</small>
-      <strong id="timerValue">${fmtTime(left)}</strong>
+      <strong id="timerValue">${fmtTime(restSecondsLeft)}</strong>
       <div class="row" style="justify-content:center;margin-top:8px">
-        <button class="btn-light btn-small" onclick="stopRestAndStartNext(${nextIndex})">⏭ Salta recupero e inizia Serie ${nextIndex+1}</button>
+        <button class="btn-small" style="background:#ffffff24;color:#fff" onclick="adjustRestTime(-15)">−15s</button>
+        <button class="btn-light btn-small" onclick="stopRestAndStartNext(${nextIndex})">⏭ Salta recupero (Serie ${nextIndex+1})</button>
+        <button class="btn-small" style="background:#ffffff24;color:#fff" onclick="adjustRestTime(15)">＋15s</button>
       </div>
     </div>`;
   timerHandle=setInterval(()=>{
-    left--;
+    restSecondsLeft--;
     let v=document.getElementById('timerValue');
-    if(v)v.textContent=fmtTime(Math.max(0,left));
-    if(left<=0){
+    if(v)v.textContent=fmtTime(Math.max(0,restSecondsLeft));
+    if(restSecondsLeft<=0){
       clearInterval(timerHandle);
       timerHandle=null;
       autoStartNextSet(nextIndex);
@@ -1477,12 +2178,17 @@ function finishExercise(){
   const plan=db.plans.find(p=>p.id===workState.planId);
   if(plan){
     if(!plan.exerciseConfig) plan.exerciseConfig={};
-    const lastSet=cur.sets.at(-1);
+    const prevCfg = plan.exerciseConfig[cur.id] || {};
+    const lastSet = cur.sets.at(-1);
+    const nonEmptyKgSets = cur.sets.filter(s => s.kg !== '' && !isNaN(parseFloat(s.kg)) && parseFloat(s.kg) > 0);
+    const savedKg = nonEmptyKgSets.length ? String(nonEmptyKgSets.at(-1).kg) : String(lastSet?.kg||'');
     plan.exerciseConfig[cur.id]={
+      ...prevCfg,
       sets:cur.sets.length,
-      reps:String(lastSet?.reps||10),
-      kg:String(lastSet?.kg||''),
-      rest:cur.rest||60
+      reps:String(lastSet?.reps||prevCfg.reps||10),
+      kg:savedKg,
+      rest:cleanRest(cur.rest, prevCfg.rest ?? 60),
+      note:cur.note || prevCfg.note || ''
     };
   }
   cur.completed=true;
@@ -1508,7 +2214,22 @@ function moveExercise(d){
   renderWorkout();
 }
 function cancelWorkout(){if(!confirm('Vuoi uscire? La sessione in corso non verrà registrata.'))return;clearInterval(timerHandle);timerHandle=null;workState=null;persistWorkState();go('home')}
-function finishWorkout(){clearInterval(timerHandle);timerHandle=null;let duration=Math.max(1,Math.round((Date.now()-workState.started)/60000));let items=workState.exercises.map(e=>({id:e.id,name:getExercise(e.id)?.name||'Esercizio',sets:e.sets.map(s=>({...s}))}));db.history.push({id:'hist-'+Date.now(),date:new Date().toISOString(),plan:db.plans.find(p=>p.id===workState.planId)?.name||'Allenamento',minutes:duration,items});workState=null;persistWorkState();persist();modal('Allenamento completato!',`<div class="empty"><b>Ottimo lavoro! 💪</b>Hai registrato il tuo allenamento in ${duration} minuti (salvato anche in Cloud insieme agli eventuali nuovi Massimali 1RM).</div><br><div class="row"><button onclick="closeModal();go('progress')">Visualizza progressi</button><button class="btn-soft" onclick="closeModal();go('maxes')">🎯 Vedi Massimali 1RM</button></div>`)}
+function finishWorkout(){
+  clearInterval(timerHandle);timerHandle=null;
+  let duration=Math.max(1,Math.round((Date.now()-workState.started)/60000));
+  let planObj = db.plans.find(p=>p.id===workState.planId);
+  let items=workState.exercises.map(e=>({id:e.id,name:getExercise(e.id)?.name||'Esercizio',sets:e.sets.map(s=>({...s}))}));
+  db.history.push({id:'hist-'+Date.now(),date:new Date().toISOString(),planId:workState.planId||'',plan:planObj?.name||'Allenamento',minutes:duration,items});
+  // Se era un giorno della Scheda Imperium 3 Giorni, prepara automaticamente il giorno successivo come attivo!
+  const cycle = ['plan-imperium-g1','plan-imperium-g2','plan-imperium-g3'];
+  const cIdx = cycle.indexOf(workState.planId);
+  if(cIdx >= 0){
+    const nextPlanId = cycle[(cIdx + 1) % cycle.length];
+    if(db.plans.some(p => p.id === nextPlanId)) db.activePlan = nextPlanId;
+  }
+  workState=null;persistWorkState();persist();
+  modal('Allenamento completato!',`<div class="empty"><b>Ottimo lavoro! 💪</b>Hai registrato il tuo allenamento in ${duration} minuti (salvato anche in Cloud insieme agli ultimi carichi sollevati e agli eventuali nuovi Massimali 1RM).</div><br><div class="row"><button onclick="closeModal();go('progress')">Visualizza progressi</button><button class="btn-soft" onclick="closeModal();go('maxes')">🎯 Vedi Massimali 1RM</button><button class="btn-light" onclick="closeModal();go('home')">Torna alla Home</button></div>`);
+}
 function renderProgress(){let count=db.history.length,minutes=db.history.reduce((s,h)=>s+(h.minutes||0),0),w=db.measurements.at(-1);document.getElementById('pCount').textContent=count;document.getElementById('pTime').textContent=minutes+' min';document.getElementById('pWeight').textContent=w?w.value+' '+(w.unit||'kg'):'—';let ms=db.measurements.slice(-8),max=Math.max(...ms.map(x=>x.value),1),min=Math.min(...ms.map(x=>x.value),0);document.getElementById('weightChart').innerHTML=ms.length?`<div class="chart">${ms.map(x=>`<div class="bar" title="${x.value} ${x.unit}" style="height:${Math.max(8,(x.value-min+1)/(max-min+1)*100)}%"><small>${dateFmt(x.date).slice(0,5)}</small></div>`).join('')}</div>`:'<p class="muted small">Registra il peso corporeo per visualizzare l’andamento.</p>';let hs=db.history.slice(-8),vol=hs.map(h=>h.items.reduce((s,e)=>s+e.sets.reduce((n,x)=>n+(+x.kg||0)*(+x.reps||0),0),0)),vmax=Math.max(...vol,1);document.getElementById('volumeChart').innerHTML=hs.length?`<div class="chart">${vol.map((x,i)=>`<div class="bar" title="Volume ${Math.round(x)}" style="height:${Math.max(8,x/vmax*100)}%"><small>${i+1}</small></div>`).join('')}</div><p class="small muted">Volume indicativo: kg × ripetizioni registrate.</p>`:'<p class="muted small">Completa gli allenamenti e registra carichi e ripetizioni.</p>';document.getElementById('historyList').innerHTML=db.history.slice().reverse().map(h=>`<div class="card" style="margin:8px 0"><div class="row" style="justify-content:space-between"><div><b>${esc(h.plan)}</b><div class="muted small">${dateFmt(h.date)} · ${h.minutes||0} min · ${h.items.length} esercizi</div></div><button class="btn-soft btn-small" onclick="viewHistory('${h.id}')">Dettagli</button></div></div>`).join('')||'<div class="empty">Ancora nessun allenamento registrato.</div>'}
 function viewHistory(id){let h=db.history.find(x=>x.id===id);if(!h)return;modal('Dettaglio allenamento',`<p>${esc(h.plan)} · ${dateFmt(h.date)} · ${h.minutes||0} min</p>${h.items.map(e=>`<div class="card"><b>${esc(e.name)}</b><table class="table"><tr><th>Serie</th><th>Kg</th><th>Rip.</th><th>Stato</th></tr>${e.sets.map((s,i)=>`<tr><td>${i+1}</td><td>${esc(s.kg||'—')}</td><td>${esc(s.reps||'—')}</td><td>${s.done?'✓':'—'}</td></tr>`).join('')}</table></div>`).join('')}`)}
 function addMeasurement(){modal('Registra il peso corporeo',`<div class="field"><label>Peso (${esc(db.settings.unit)})</label><input type="number" id="measureValue" step=".1" min="0" placeholder="Es. 78.5"></div><div class="field"><label>Data</label><input type="date" id="measureDate" value="${new Date().toISOString().slice(0,10)}"></div><button onclick="saveMeasurement()">Salva misurazione</button>`)}
@@ -1516,7 +2237,7 @@ function saveMeasurement(){let value=+measureValue.value;if(!value)return toast(
 function syncSettings(){document.getElementById('defaultRest').value=db.settings.rest;document.getElementById('weightUnit').value=db.settings.unit}
 function saveSettings(){db.settings.rest=+defaultRest.value;db.settings.unit=weightUnit.value;persist();toast('Impostazioni salvate in Cloud')}
 function openBackup(){modal('Cloud Sync & Backup',`<p class="muted small">I tuoi dati sono già sincronizzati automaticamente nel Cloud (Firebase <code>titan_gym</code>). Puoi anche scaricare o ripristinare una copia su file JSON.</p><div class="row"><button class="btn-green" onclick="syncFromCloud(true)">🔄 Sincronizza ora col Cloud</button><button onclick="exportBackup()">⇩ Scarica backup JSON</button></div><div class="field"><label>Ripristina un file JSON</label><input type="file" id="backupImport" accept=".json,application/json" onchange="restoreBackup(event)"></div><div class="notice">Qualsiasi scheda, massimale 1RM o allenamento salvato viene replicato automaticamente sul Cloud.</div>`)}
-function exportBackup(){let blob=new Blob([JSON.stringify({app:'TITAN GYM',version:9.7,exported:new Date().toISOString(),data:db},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='titan-gym-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparato')}
+function exportBackup(){let blob=new Blob([JSON.stringify({app:'TITAN GYM',version:10.0,exported:new Date().toISOString(),data:db},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='titan-gym-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparato')}
 function restoreBackup(e){let f=e.target.files?.[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let o=JSON.parse(r.result),next=o.data||o;if(!Array.isArray(next.plans)||!Array.isArray(next.history))throw Error();if(!confirm('Il ripristino sostituirà i dati attuali. Continuare?'))return;db=Object.assign(blankDB(),next);persist();closeModal();renderAll();toast('Backup ripristinato e salvato in Cloud')}catch(err){toast('File di backup non valido')}};r.readAsText(f)}
 function installApp(){if(deferredInstall){deferredInstall.prompt();deferredInstall.userChoice.finally(()=>{deferredInstall=null;installBtn.disabled=true})}else toast('Apri il menu del browser e scegli “Aggiungi a schermata Home”')}
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;installBtn.disabled=false;installHelp.textContent='Il dispositivo supporta l’installazione.'});
@@ -1528,6 +2249,7 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')){
   navigator.serviceWorker.getRegistrations().then(regs=>regs.forEach(r=>r.update())).catch(()=>{});
   navigator.serviceWorker.register('./sw.js').catch(()=>{});
 }
+ensureImperiumPlans(false);
 renderAll();
 syncFromCloud(false);
 </script></body></html>
