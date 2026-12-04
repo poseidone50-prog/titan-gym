@@ -3,12 +3,99 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#111a3a"><meta name="description" content="TITAN GYM: schede personalizzate, calcolo massimali 1RM (Forza, Ipertrofia, Resistenza), esercizi muscolari, posturali e stretching con Cloud Sync.">
+<meta name="theme-color" id="metaThemeColor" content="#111a3a"><meta name="description" content="TITAN GYM: schede personalizzate, calcolo massimali 1RM (Forza, Ipertrofia, Resistenza), esercizi muscolari, posturali e stretching con Cloud Sync.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5b942'/%3E%3Cstop offset='100%25' stop-color='%23dc2626'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b1020'/%3E%3Cpath d='M37 8L17 36h13l-3 20 20-28H34l3-20z' fill='url(%23g)'/%3E%3Cpath d='M12 22c-3 8-2 19 6 27M52 22c3 8 2 19-6 27' stroke='%23f5b942' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="manifest" href="manifest.json">
-<title>TITAN GYM — Forza, 1RM, Postura, Cloud</title>
+<title>TITAN GYM — Olimpo · Forza · 1RM · Cloud</title>
 <style>
-:root{--navy:#111a3a;--navy2:#1b2852;--blue:#5267f2;--accent:#5267f2;--cyan:#19b6c9;--violet:#8b5cf6;--green:#16a679;--orange:#f59e0b;--bg:#f3f5fb;--card:#fff;--ink:#17213c;--muted:#6b7691;--line:#e4e8f2;--shadow:0 12px 34px #17234a0d}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;font-weight:700;background:var(--blue);color:white;transition:.15s}button:hover{filter:brightness(1.05);transform:translateY(-1px)}button:disabled{opacity:.45;cursor:not-allowed;transform:none}.btn-dark{background:var(--navy)}.btn-soft{background:#edf0ff;color:#3e50cf}.btn-light{background:#eef1f7;color:#35415e}.btn-green{background:var(--green)}.btn-orange{background:var(--orange);color:#fff}.btn-danger{background:#fff0f0;color:#c43c48}.btn-small{padding:8px 11px;font-size:13px}
+:root{--navy:#111a3a;--navy2:#1b2852;--blue:#5267f2;--accent:#5267f2;--gold:#d99a1e;--cyan:#19b6c9;--violet:#8b5cf6;--green:#16a679;--orange:#f59e0b;--bg:#f3f5fb;--card:#fff;--ink:#17213c;--muted:#6b7691;--line:#e4e8f2;--shadow:0 12px 34px #17234a0d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;transition:background .2s,color .2s}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;font-weight:700;background:var(--blue);color:white;transition:.15s}button:hover{filter:brightness(1.05);transform:translateY(-1px)}button:disabled{opacity:.45;cursor:not-allowed;transform:none}.btn-dark{background:var(--navy)}.btn-soft{background:#edf0ff;color:#3e50cf}.btn-light{background:#eef1f7;color:#35415e}.btn-green{background:var(--green)}.btn-orange{background:var(--orange);color:#fff}.btn-danger{background:#fff0f0;color:#c43c48}.btn-small{padding:8px 11px;font-size:13px}
+.olymp-ico{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;vertical-align:-3px;flex-shrink:0}
+.olymp-ico svg{width:100%;height:100%;display:block}
+.olymp-gold{color:#f5b942}
+.brandmark svg{width:28px;height:28px;display:block}
+.stat-icon svg{width:23px;height:23px;display:block;color:var(--blue)}
+.theme-toggle{display:inline-flex;align-items:center;gap:6px;background:#111a3a;color:#fbbf24;border:1px solid #334155;padding:7px 12px;border-radius:20px;font-size:12px;font-weight:800}
+.theme-toggle:hover{filter:brightness(1.12)}
+/* RPE Sforzo Percepito & Suggerimento Olimpo */
+.rpe-card{margin-top:14px;background:#f8fafc;border:1px solid var(--line);border-radius:15px;padding:13px 15px}
+.rpe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:9px}
+.rpe-btn{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 8px;border-radius:12px;background:#fff;color:var(--ink);border:2px solid var(--line);font-size:13px;font-weight:800;text-align:center}
+.rpe-btn small{font-size:10px;font-weight:600;color:var(--muted)}
+.rpe-btn.sel-easy{background:#e8faf3;border-color:#16a679;color:#0f6848}
+.rpe-btn.sel-good{background:#eef2ff;border-color:#5267f2;color:#3730a3}
+.rpe-btn.sel-hard{background:#fff1f2;border-color:#e11d48;color:#9f1239}
+.rpe-tip{margin-top:10px;padding:10px 12px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;font-weight:700}
+.rpe-tip.tip-easy{background:#dcfce7;color:#14532d;border:1px solid #86efac}
+.rpe-tip.tip-good{background:#e0e7ff;color:#1e3a8a;border:1px solid #a5b4fc}
+.rpe-tip.tip-hard{background:#fef3c7;color:#78350f;border:1px solid #fcd34d}
+.swap-banner{background:#f5f3ff;border:1px solid #c4b5fd;color:#4c1d95;border-radius:12px;padding:10px 13px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;font-weight:700}
+/* MODALITA DARK PALESTRA (STILE OLIMPO SCURO) */
+body.dark-mode{--bg:#090d16;--card:#121828;--ink:#f1f5f9;--muted:#94a3b8;--line:#24304d;--navy:#1e293b;--shadow:0 14px 36px #00000055}
+body.dark-mode .sidebar{background:linear-gradient(170deg,#050811,#0f172a 62%,#1c1324);border-right:1px solid #232f4b}
+body.dark-mode .brandmark{background:linear-gradient(135deg,#f5b942,#dc2626 60%,#7f1d1d);box-shadow:0 6px 22px #f5b94244}
+body.dark-mode .eyebrow{color:#f5b942}
+body.dark-mode .online{background:#121828;border-color:#24304d;color:#cbd5e1}
+body.dark-mode .cloud-badge{background:#0b2b22;color:#6ee7b7;border-color:#15803d}
+body.dark-mode .theme-toggle{background:#f5b942;color:#0b1020;border-color:#fbbf24}
+body.dark-mode .hero{background:linear-gradient(125deg,#0f172a,#2b1525 55%,#7f1d1d);border:1px solid #f5b94244;box-shadow:0 16px 40px #00000066}
+body.dark-mode .hero button:first-child{background:#f5b942;color:#0b1020}
+body.dark-mode .imperium-hub{background:linear-gradient(135deg,#0d1323,#1b1320 60%,#3b0d14);border:1px solid #f5b94244}
+body.dark-mode .stat-icon{background:#1b243d}
+body.dark-mode .stat-icon svg{color:#f5b942}
+body.dark-mode .btn-soft{background:#1c2541;color:#a5b4fc;border:1px solid #2e3b61}
+body.dark-mode .btn-light{background:#1a2236;color:#cbd5e1;border:1px solid #2a3654}
+body.dark-mode .btn-dark{background:#dc2626;color:#fff}
+body.dark-mode .btn-danger{background:#3b1219;color:#fca5a5;border:1px solid #7f1d1d}
+body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#0c111f;border-color:#2b3857;color:#f8fafc}
+body.dark-mode input[readonly]{background:#141c30!important;color:#94a3b8!important}
+body.dark-mode .exercise-card,body.dark-mode .machine-row,body.dark-mode .modal-box,body.dark-mode .rm-prog-box{background:#121828;border-color:#24304d;color:#f1f5f9}
+body.dark-mode .exercise-img,body.dark-mode .work-photo,body.dark-mode .work-photo img,body.dark-mode .dual-photos figure{background:#0b101d;border-color:#24304d}
+body.dark-mode .dual-photos figcaption{background:#121828;color:#cbd5e1;border-color:#24304d}
+body.dark-mode .phase-btn{background:#111827e6;color:#fbbf24;border-color:#374151}
+body.dark-mode .pill{background:#1b2542;color:#a5b4fc}
+body.dark-mode .pill.green{background:#0b2c22;color:#6ee7b7}
+body.dark-mode .pill.orange{background:#332209;color:#fcd34d}
+body.dark-mode .pill.violet{background:#261645;color:#c4b5fd}
+body.dark-mode .pill.cyan{background:#0c2d3b;color:#67e8f9}
+body.dark-mode .pill.red{background:#3b1219;color:#fca5a5}
+body.dark-mode .last-weight-card{background:linear-gradient(135deg,#131d36,#1a1728);border-color:#f5b942aa}
+body.dark-mode .last-weight-val{color:#fbbf24}
+body.dark-mode .quick-inc-btn{background:#0d1424;color:#e2e8f0;border-color:#334155}
+body.dark-mode .quick-inc-btn.inc-pos{background:#0b2c22;color:#6ee7b7;border-color:#15803d}
+body.dark-mode .kg-stepper button{background:#1d2742;color:#f8fafc}
+body.dark-mode .setline.active-set{background:#182342;border-color:#f5b942}
+body.dark-mode .setline.done-set{background:#0d221c}
+body.dark-mode .setnum{background:#1e293b;color:#fbbf24}
+body.dark-mode .set-prev-hint{color:#94a3b8}
+body.dark-mode .coach-note-box{background:#351019;border-color:#9f1239;color:#fecdd3}
+body.dark-mode .ex-chip{background:#121828;color:#cbd5e1;border-color:#263252}
+body.dark-mode .ex-chip.current{background:#f5b942;color:#090d16;border-color:#f5b942}
+body.dark-mode .ex-chip.done{background:#0b2c22;color:#6ee7b7;border-color:#15803d}
+body.dark-mode .user-note-box,body.dark-mode .rpe-card{background:#0d1322;border-color:#24304d}
+body.dark-mode .user-note-box label{color:#cbd5e1}
+body.dark-mode .rpe-btn{background:#121828;color:#e2e8f0;border-color:#263252}
+body.dark-mode .rpe-btn.sel-easy{background:#0b2c22;border-color:#34d399;color:#6ee7b7}
+body.dark-mode .rpe-btn.sel-good{background:#192347;border-color:#818cf8;color:#c7d2fe}
+body.dark-mode .rpe-btn.sel-hard{background:#3b1219;border-color:#f43f5e;color:#fda4af}
+body.dark-mode .rpe-tip.tip-easy{background:#0b2c22;color:#86efac;border-color:#16a34a}
+body.dark-mode .rpe-tip.tip-good{background:#182342;color:#bfdbfe;border-color:#3b82f6}
+body.dark-mode .rpe-tip.tip-hard{background:#332209;color:#fde68a;border-color:#d97706}
+body.dark-mode .swap-banner{background:#23183d;border-color:#7c3aed;color:#ddd6fe}
+body.dark-mode .rm-sheet{background:linear-gradient(180deg,#12192d,#0e1424);border-color:#263252}
+body.dark-mode .rm-sheet h2,body.dark-mode .rm-prog-box h4,body.dark-mode .rm-prog-weight strong{color:#f8fafc}
+body.dark-mode .rm-prog-weight{background:#0b101d}
+body.dark-mode .rm-prog-weight small{color:#94a3b8}
+body.dark-mode .empty{background:#111726;border-color:#2b3857;color:#94a3b8}
+body.dark-mode .notice{background:#2a1f0b;border-color:#854d0e;color:#fde68a}
+body.dark-mode .progressbar{background:#1e293b}
+body.dark-mode .mobilebar{background:#0d1323;border-color:#24304d}
+body.dark-mode .mobilebar button{color:#94a3b8}
+body.dark-mode .mobilebar button.active{background:#1b243d;color:#f5b942}
+body.dark-mode .toast{background:#f5b942;color:#090d16}
+body.dark-mode .delta-badge.up{background:#0b2c22;color:#6ee7b7}
+body.dark-mode .delta-badge.same{background:#1e293b;color:#cbd5e1}
+body.dark-mode .delta-badge.down{background:#332209;color:#fcd34d}
 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:238px;background:linear-gradient(165deg,#0d142c,#1d2b5e 70%,#253f7d);color:white;padding:25px 15px;display:flex;flex-direction:column;z-index:15}.brand{display:flex;gap:11px;align-items:center;padding:4px 10px 28px}.brandmark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#f59e0b,#ef4444 55%,#7c8cff);display:grid;place-items:center;font-size:22px;font-weight:900;box-shadow:0 6px 18px #f59e0b44}.brand strong{font-size:20px;letter-spacing:.6px}.brand small{display:block;color:#aab6e4;font-size:10px;letter-spacing:.8px;margin-top:2px}.navlabel{color:#8190c2;font-size:10px;font-weight:800;letter-spacing:1.3px;padding:12px 12px 7px}.navbtn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:transparent;color:#c7d0f0;padding:12px;border-radius:12px;margin:2px 0;font-weight:600}.navbtn.active,.navbtn:hover{background:#ffffff19;color:#fff}.navbtn span:first-child{width:23px;text-align:center;font-size:18px}.sidefoot{margin-top:auto;color:#9ba9d4;font-size:11px;padding:12px}
 .main{margin-left:238px;max-width:1500px;padding:28px 34px 50px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:10px;flex-wrap:wrap}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;color:var(--blue);font-weight:800}.topbar h1{margin:3px 0 0;font-size:27px}.top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.online{font-size:12px;color:var(--muted);background:#fff;padding:8px 12px;border-radius:20px;border:1px solid var(--line);font-weight:600}.cloud-badge{font-size:12px;color:#0f6848;background:#e8faf3;padding:8px 12px;border-radius:20px;border:1px solid #8ce0c0;font-weight:700}
@@ -77,47 +164,100 @@
 @media(max-width:760px){.sidebar{display:none}.main{margin:0;padding:17px 14px 95px}.topbar{margin-bottom:17px}.topbar h1{font-size:22px}.online{display:none}.mobilebar{display:grid;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);grid-template-columns:repeat(6,1fr);padding:5px 2px calc(5px + env(safe-area-inset-bottom));z-index:20;box-shadow:0 -5px 18px #17234a0a}.mobilebar button{background:transparent;color:#65708a;padding:6px 1px;border-radius:9px;font-size:10px}.mobilebar button.active{color:var(--blue);background:#f0f2ff}.mobilebar span{display:block;font-size:17px;margin-bottom:2px}.grid-2,.grid-3,.day-cards{grid-template-columns:1fr}.exercise-grid{grid-template-columns:1fr 1fr;gap:9px}.exercise-img{height:135px}.exercise-body{padding:10px}.exercise-body h3{font-size:14px}.exercise-body p{font-size:11px}.exercise-actions{flex-direction:column}.filters{grid-template-columns:1fr}.hero{padding:20px}.hero h2{font-size:21px}.card{padding:15px}.sethead{grid-template-columns:28px 1.35fr 0.7fr 112px;gap:5px}.setline{grid-template-columns:28px 1.35fr 0.7fr 112px;gap:5px}.setline input{padding:7px 4px;font-size:13px}.kg-stepper button{padding:6px 7px;min-width:26px;font-size:13px}.work-photo{height:200px}.dual-photos{grid-template-columns:1fr}}
 .photo-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;min-height:130px;padding:18px;color:#64748b;font-size:13px;font-weight:700;background:linear-gradient(135deg,#edf2f7,#dce5ef);border-radius:12px}
 </style></head>
-<body><div class="app">
+<body>
+<!-- SPRITE ICONE DEI DELL'OLIMPO -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="ico-olympus-crest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.8 2.5L6.5 13h5l-1.3 8.5L17.5 11h-5l1.3-8.5z" fill="currentColor" stroke="none"/>
+    <path d="M4.2 7.5c-1.8 3.2-1.5 7.5 1.3 10.6M19.8 7.5c1.8 3.2 1.5 7.5-1.3 10.6"/>
+    <path d="M3 11.5l1.8.8M21 11.5l-1.8.8M4.3 15.8l1.8-.3M19.7 15.8l-1.8-.3"/>
+  </symbol>
+  <symbol id="ico-temple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 9l9-5 9 5H3z"/><path d="M4 20h16M5 17h14"/><path d="M6 9v8M10 9v8M14 9v8M18 9v8"/>
+  </symbol>
+  <symbol id="ico-athena" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3c4.6 0 7.5 3.2 7.5 7.8 0 3.7-1.6 7-4 9.2l-2-4.2h-3L8.5 20c-2.4-2.2-4-5.5-4-9.2C4.5 6.2 7.4 3 12 3z"/>
+    <path d="M12 3V1.5M9 11.2h6M12 11.2v4.6"/>
+  </symbol>
+  <symbol id="ico-ares" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2.5l7.5 3v6.2c0 4.8-3.1 8.4-7.5 9.8-4.4-1.4-7.5-5-7.5-9.8V5.5l7.5-3z"/>
+    <path d="M12 6.5v10M8.8 10.5h6.4"/>
+  </symbol>
+  <symbol id="ico-zeus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.5 2L5 13.5h6.2L9.8 22 19 10.5h-6.2L13.5 2z" fill="currentColor" fill-opacity=".22"/>
+  </symbol>
+  <symbol id="ico-poseidon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3v18M12 3l-2 2.5M12 3l2 2.5"/>
+    <path d="M6 5v4.5a6 6 0 0 0 12 0V5"/><path d="M4.5 6.8L6 5l1.5 1.8M16.5 6.8L18 5l1.5 1.8"/><path d="M9.5 18.5h5"/>
+  </symbol>
+  <symbol id="ico-hermes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 15.5c4.5-1 8-4.2 10.5-9.5 1.8 1.4 4.2 1.8 7.5 1-1.5 3.2-3.5 5.2-6 6 2 .5 3.6.3 5-.4-1.8 2.8-4.2 4.4-7.2 4.7-3.4.4-6.7.2-9.8-1.8z"/>
+    <path d="M7.5 15c2.2-.8 4.4-2.4 6.2-4.6"/>
+  </symbol>
+  <symbol id="ico-hephaestus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14.5 4.5l5 5-2.8 2.8-5-5 2.8-2.8z"/>
+    <path d="M13.2 8.8L4.5 17.5a1.8 1.8 0 0 0 2.5 2.5l8.7-8.7"/>
+    <path d="M11 3.8l2-1.3 2.5 2.5"/>
+  </symbol>
+  <symbol id="ico-apollo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="4.2"/>
+    <path d="M12 2.5v2.3M12 19.2v2.3M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.3M19.2 12h2.3M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>
+  </symbol>
+  <symbol id="ico-prometheus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 2.5c2.5 3 5.5 6.2 5.5 10.5a5.5 5.5 0 0 1-11 0c0-2.1.9-4.1 2.2-5.7.2 1.7 1.1 2.7 2.1 2.9-.7-2.6-.1-5.4 1.2-7.7z"/>
+    <path d="M12 18.5a2.3 2.3 0 0 0 2.3-2.3c0-1.4-1-2.5-2.3-3.7-1.3 1.2-2.3 2.3-2.3 3.7a2.3 2.3 0 0 0 2.3 2.3z"/>
+  </symbol>
+  <symbol id="ico-cronos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.5 3h11M6.5 21h11M8 3v4.2c0 2.1 1.8 3.6 4 4.8-2.2 1.2-4 2.7-4 4.8V21M16 3v4.2c0 2.1-1.8 3.6-4 4.8 2.2 1.2 4 2.7 4 4.8V21"/>
+  </symbol>
+  <symbol id="ico-laurel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 19.5C3.8 16.5 3 10.8 6 5.5M17 19.5c3.2-3 4-8.7 1-14"/>
+    <path d="M4.2 10l2.2.8M19.8 10l-2.2.8M4.5 14.3l2.2-.3M19.5 14.3l-2.2-.3M9 20.5h6"/>
+    <path d="M12 7l1.2 2.4 2.6.4-1.9 1.8.5 2.6L12 13l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4L12 7z"/>
+  </symbol>
+</svg>
+<div class="app">
 <aside class="sidebar">
- <div class="brand"><div class="brandmark">⚡</div><div><strong>TITAN GYM</strong><small>FORZA · 1RM · POSTURA</small></div></div>
- <div class="navlabel">IL TUO SPAZIO</div>
- <button class="navbtn active" data-page="home" onclick="go('home')"><span>⌂</span>Panoramica</button>
- <button class="navbtn" data-page="catalog" onclick="go('catalog')"><span>▦</span>Catalogo esercizi</button>
- <button class="navbtn" data-page="plans" onclick="go('plans')"><span>▤</span>Schede allenamento</button>
- <button class="navbtn" data-page="workout" onclick="go('workout')"><span>▶</span>Allenamento</button>
- <button class="navbtn" data-page="maxes" onclick="go('maxes')"><span>🎯</span>Massimali 1RM</button>
- <button class="navbtn" data-page="progress" onclick="go('progress')"><span>↗</span>Progressi</button>
- <div class="navlabel">GESTIONE</div>
- <button class="navbtn" data-page="library" onclick="go('library')"><span>🏋</span>I miei attrezzi</button>
- <button class="navbtn" data-page="settings" onclick="go('settings')"><span>⚙</span>Impostazioni e Cloud</button>
- <div class="sidefoot">TITAN GYM Cloud · 1RM & Programmi</div>
+ <div class="brand"><div class="brandmark"><svg><use href="#ico-olympus-crest"/></svg></div><div><strong>TITAN GYM</strong><small>OLIMPO · FORZA · 1RM</small></div></div>
+ <div class="navlabel">PANTHEON OLIMPO</div>
+ <button class="navbtn active" data-page="home" onclick="go('home')"><span class="olymp-ico olymp-gold"><svg><use href="#ico-temple"/></svg></span>Panoramica</button>
+ <button class="navbtn" data-page="catalog" onclick="go('catalog')"><span class="olymp-ico"><svg><use href="#ico-athena"/></svg></span>Catalogo esercizi</button>
+ <button class="navbtn" data-page="plans" onclick="go('plans')"><span class="olymp-ico"><svg><use href="#ico-ares"/></svg></span>Schede allenamento</button>
+ <button class="navbtn" data-page="workout" onclick="go('workout')"><span class="olymp-ico"><svg><use href="#ico-zeus"/></svg></span>Allenamento</button>
+ <button class="navbtn" data-page="maxes" onclick="go('maxes')"><span class="olymp-ico"><svg><use href="#ico-poseidon"/></svg></span>Massimali 1RM</button>
+ <button class="navbtn" data-page="progress" onclick="go('progress')"><span class="olymp-ico"><svg><use href="#ico-hermes"/></svg></span>Progressi</button>
+ <div class="navlabel">FORGIA & CLOUD</div>
+ <button class="navbtn" data-page="library" onclick="go('library')"><span class="olymp-ico"><svg><use href="#ico-hephaestus"/></svg></span>I miei attrezzi</button>
+ <button class="navbtn" data-page="settings" onclick="go('settings')"><span class="olymp-ico"><svg><use href="#ico-apollo"/></svg></span>Impostazioni e Cloud</button>
+ <div class="sidefoot">TITAN GYM Olimpo · Cloud & 1RM</div>
 </aside>
 <main class="main">
  <div class="topbar">
-   <div><div class="eyebrow" id="eyebrow">TITAN GYM · IL TUO PERCORSO</div><h1 id="pageTitle">Panoramica</h1></div>
+   <div><div class="eyebrow" id="eyebrow">TITAN GYM · OLIMPO · IL TUO PERCORSO</div><h1 id="pageTitle">Panoramica</h1></div>
    <div class="top-actions">
+     <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()" title="Attiva o disattiva la Modalità Dark Palestra">🌙 Dark Palestra</button>
      <span class="cloud-badge" id="cloudStatus" onclick="syncFromCloud(true)" style="cursor:pointer" title="Clicca per sincronizzare ora">☁️ Cloud Attivo</span>
      <span class="online" id="connection">● Online</span>
      <button class="btn-soft btn-small" onclick="openBackup()">⇧ Backup</button>
    </div>
  </div>
  <section id="home" class="page active">
-  <div class="hero"><div class="eyebrow" style="color:#ffd88a">⚡ TITAN GYM · SCHEDA 3 GIORNI · 1RM & PERSONAL TRAINER CLOUD</div><h2>Supera i tuoi limiti, serie dopo serie.</h2><p>Scheda massa muscolare su 3 giorni integrata, <b id="heroCatalogCount">207</b> esercizi e macchinari completi (Pesi, <b>Cardio & Bici</b>, Posturale e Stretching) con foto Fase 1/2, ultimo peso sollevato live con incremento rapido, calcolo 1RM e Cloud Sync.</p><div class="row"><button onclick="beginActiveWorkout()">▶ Inizia allenamento ora</button><button style="background:#ffffff24;color:#fff;border:1px solid #ffffff55" onclick="go('maxes')">🎯 Calcola Massimali 1RM</button><button style="background:#ffffff24;color:#fff;border:1px solid #ffffff55" onclick="openZoneQuick('Cardio')">🚴 Cardio & Bici</button></div></div>
+  <div class="hero"><div class="eyebrow" style="color:#ffd88a"><span class="olymp-ico"><svg><use href="#ico-zeus"/></svg></span> TITAN GYM OLIMPO · SCHEDA 3 GIORNI · 1RM & PERSONAL TRAINER CLOUD</div><h2>Forgia la tua forza, serie dopo serie.</h2><p>Scheda massa muscolare su 3 giorni integrata, <b id="heroCatalogCount">207</b> esercizi e macchinari completi (Pesi, <b>Cardio & Bici</b>, Posturale e Stretching), ultimo peso sollevato live con incremento rapido, sforzo RPE, sostituzione macchinari e Cloud Sync.</p><div class="row"><button onclick="beginActiveWorkout()"><span class="olymp-ico"><svg><use href="#ico-zeus"/></svg></span> Inizia allenamento ora</button><button style="background:#ffffff24;color:#fff;border:1px solid #ffffff55" onclick="go('maxes')"><span class="olymp-ico"><svg><use href="#ico-poseidon"/></svg></span> Calcola Massimali 1RM</button><button style="background:#ffffff24;color:#fff;border:1px solid #ffffff55" onclick="openZoneQuick('Cardio')"><span class="olymp-ico"><svg><use href="#ico-hermes"/></svg></span> Cardio & Bici</button></div></div>
   <div id="imperiumHubHome"></div>
   <div class="grid grid-4" style="margin-top:16px">
-   <div class="card stat"><div class="stat-icon">📋</div><div><strong id="statPlans">0</strong><small>Schede in Cloud</small></div></div>
-   <div class="card stat"><div class="stat-icon">🎯</div><div><strong id="statMaxes">0</strong><small>Massimali 1RM</small></div></div>
-   <div class="card stat"><div class="stat-icon">🔥</div><div><strong id="statWorkouts">0</strong><small>Allenamenti registrati</small></div></div>
-   <div class="card stat"><div class="stat-icon">⏱️</div><div><strong id="statMinutes">0</strong><small>Minuti allenati</small></div></div>
+   <div class="card stat"><div class="stat-icon"><svg><use href="#ico-temple"/></svg></div><div><strong id="statPlans">0</strong><small>Schede in Cloud</small></div></div>
+   <div class="card stat"><div class="stat-icon"><svg><use href="#ico-laurel"/></svg></div><div><strong id="statMaxes">0</strong><small>Massimali 1RM</small></div></div>
+   <div class="card stat"><div class="stat-icon"><svg><use href="#ico-prometheus"/></svg></div><div><strong id="statWorkouts">0</strong><small>Allenamenti registrati</small></div></div>
+   <div class="card stat"><div class="stat-icon"><svg><use href="#ico-cronos"/></svg></div><div><strong id="statMinutes">0</strong><small>Minuti allenati</small></div></div>
   </div>
   <div class="grid grid-2" style="margin-top:16px"><div class="card"><div class="section-head" style="margin-top:0"><h2>La tua scheda attiva</h2><button class="btn-soft btn-small" onclick="go('plans')">Gestisci</button></div><div id="activePlanBox"></div></div><div class="card"><div class="section-head" style="margin-top:0"><h2>Ultimo allenamento</h2><button class="btn-soft btn-small" onclick="go('progress')">Progressi</button></div><div id="lastWorkout"></div></div></div>
-  <div class="section-head"><h2>Accesso rapido</h2></div><div class="grid grid-4"><div class="card"><h3>🚴 Cardio & Bici</h3><p class="muted small">Cyclette, bici recumbent, spinning, tapis roulant, ellittica, vogatore, stairmaster e funi.</p><button class="btn-soft" onclick="openZoneQuick('Cardio')">Esplora Cardio</button></div><div class="card"><h3>🎯 Scheda 1RM & Programmi</h3><p class="muted small">Inserisci carico e ripetizioni: calcola 1RM e i pesi per Forza, Ipertrofia e Resistenza.</p><button class="btn-soft" onclick="go('maxes')">Apri Scheda 1RM</button></div><div class="card"><h3>🧘 Posturali & Stretching</h3><p class="muted small">35 esercizi specifici per postura, schiena, cervicale, psoas e mobilità.</p><button class="btn-soft" onclick="openZoneQuick('Posturale')">Esplora Posturali</button></div><div class="card"><h3>📝 Crea una scheda</h3><p class="muted small">Imposta serie, ripetizioni o applica direttamente i carichi 1RM.</p><button class="btn-soft" onclick="newPlan()">Nuova scheda</button></div></div>
+  <div class="section-head"><h2>Accesso rapido · Pantheon</h2></div><div class="grid grid-4"><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-hermes"/></svg></span> Cardio & Bici · Ermes</h3><p class="muted small">Cyclette, bici recumbent, spinning, tapis roulant, ellittica, vogatore, stairmaster e funi.</p><button class="btn-soft" onclick="openZoneQuick('Cardio')">Esplora Cardio</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-poseidon"/></svg></span> Massimali 1RM · Poseidone</h3><p class="muted small">Inserisci carico e ripetizioni: calcola 1RM e i pesi per Forza, Ipertrofia e Resistenza.</p><button class="btn-soft" onclick="go('maxes')">Apri Scheda 1RM</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-apollo"/></svg></span> Posturali & Stretching · Apollo</h3><p class="muted small">35 esercizi specifici per postura, schiena, cervicale, psoas e mobilità.</p><button class="btn-soft" onclick="openZoneQuick('Posturale')">Esplora Posturali</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-hephaestus"/></svg></span> Forgia Scheda · Efesto</h3><p class="muted small">Imposta serie, ripetizioni o applica direttamente i carichi 1RM.</p><button class="btn-soft" onclick="newPlan()">Nuova scheda</button></div></div>
  </section>
  <section id="catalog" class="page">
   <div class="card"><p class="muted small" style="margin-top:0">Catalogo completo organizzato per distretto muscolare, <b>Cardio & Bici</b>, <b>Posturale</b> e <b>Stretching</b>. Ogni scheda include le foto reali (premi <b>⇄ Fase 2</b> sulla foto per vedere il movimento finale, oppure apri <b>Dettagli</b> per vedere entrambe le fasi e il calcolo 1RM).</p><div class="filters"><input id="catSearch" placeholder="⌕ Cerca esercizio, bici, cyclette, tapis roulant, postura, muscolo, attrezzo…" oninput="renderCatalog()"><select id="catZone" onchange="renderCatalog()"><option value="">Tutti i gruppi (Pesi, Cardio & Bici, Posturale, Stretching)</option></select><select id="catTool" onchange="renderCatalog()"><option value="">Tutte le attrezzature</option></select></div></div>
   <div class="section-head"><h2 id="catalogCount">Esercizi</h2><span class="muted small">Clicca su ⇄ Fase 2 per vedere l'esecuzione o su Dettagli</span></div><div class="exercise-grid" id="catalogGrid"></div>
  </section>
- <section id="plans" class="page"><div class="section-head" style="margin-top:0"><div><h2>Le tue schede</h2><p class="muted small">Sincronizzate automaticamente in Cloud tra PC e telefono. Serie, ripetizioni e recuperi sono già pronti quando avvii l'allenamento.</p></div><div class="row"><button class="btn-soft btn-small" onclick="restoreImperiumPlans()">📅 Ripristina Scheda 3 Giorni</button><button onclick="newPlan()">＋ Nuova scheda</button></div></div><div id="imperiumHubPlans"></div><div id="plansList"></div></section>
+ <section id="plans" class="page"><div class="section-head" style="margin-top:0"><div><h2>Le tue schede</h2><p class="muted small">Sincronizzate automaticamente in Cloud tra PC e telefono. Serie, ripetizioni e recuperi sono già pronti quando avvii l'allenamento.</p></div><div class="row"><button class="btn-soft btn-small" onclick="restoreImperiumPlans()"><span class="olymp-ico"><svg><use href="#ico-temple"/></svg></span> Ripristina Scheda 3 Giorni</button><button onclick="newPlan()">＋ Nuova scheda</button></div></div><div id="imperiumHubPlans"></div><div id="plansList"></div></section>
  <section id="workout" class="page"><div id="workoutRoot"></div></section>
 
  <!-- NUOVA SEZIONE SCHEDA 1RM • PROGRAMMI DI ALLENAMENTO -->
@@ -125,8 +265,8 @@
   <div class="rm-sheet">
     <div class="row" style="justify-content:space-between;align-items:flex-start">
       <div>
-        <span class="eyebrow" style="color:#1b2852">SCHEDA 1RM • PROGRAMMI DI ALLENAMENTO</span>
-        <h2 style="margin:4px 0 6px;color:#11244d">Calcolatore Massimale & Carichi di Lavoro</h2>
+        <span class="eyebrow">SCHEDA 1RM • PROGRAMMI DI ALLENAMENTO</span>
+        <h2 style="margin:4px 0 6px">Calcolatore Massimale & Carichi di Lavoro</h2>
         <p class="muted small" style="margin:0">Inserisci carico sollevato e ripetizioni (1–12): il massimale 1RM medio (Epley, Brzycki, Lombardi) e i carichi per Forza, Ipertrofia e Resistenza si aggiornano automaticamente.</p>
       </div>
       <button class="btn-soft btn-small" onclick="open1RMInfo()">ℹ️ Criteri di calcolo</button>
@@ -177,15 +317,15 @@
 
  <section id="library" class="page"><div class="section-head" style="margin-top:0"><div><h2>I miei attrezzi ed esercizi</h2><p class="muted small">La tua raccolta personale, con foto e dettagli modificabili.</p></div><button onclick="newCustomExercise()">＋ Personalizzato</button></div><input id="libSearch" placeholder="Cerca nella tua libreria…" oninput="renderLibrary()"><div id="libraryList" style="margin-top:12px"></div></section>
  <section id="progress" class="page"><div class="grid grid-3"><div class="card"><div class="muted small">Allenamenti completati</div><strong style="font-size:28px" id="pCount">0</strong></div><div class="card"><div class="muted small">Tempo totale registrato</div><strong style="font-size:28px" id="pTime">0 min</strong></div><div class="card"><div class="muted small">Peso corporeo più recente</div><strong style="font-size:28px" id="pWeight">—</strong></div></div><div class="grid grid-2" style="margin-top:16px"><div class="card"><div class="section-head" style="margin-top:0"><h2>Andamento peso</h2><button class="btn-soft btn-small" onclick="addMeasurement()">＋ Registra</button></div><div id="weightChart"></div></div><div class="card"><div class="section-head" style="margin-top:0"><h2>Volume allenamento</h2></div><div id="volumeChart"></div></div></div><div class="section-head"><h2>Storico allenamenti</h2></div><div id="historyList"></div></section>
- <section id="settings" class="page"><div class="grid grid-2"><div class="card"><h3>⏱️ Recupero predefinito</h3><p class="muted small">Puoi comunque cambiare il recupero in ogni esercizio.</p><div class="field"><label>Secondi di recupero</label><select id="defaultRest" onchange="saveSettings()"><option>30</option><option>45</option><option>60</option><option>75</option><option>90</option><option>120</option><option>150</option><option>180</option></select></div><div class="field"><label>Unità di peso</label><select id="weightUnit" onchange="saveSettings()"><option value="kg">Chilogrammi (kg)</option><option value="lb">Libbre (lb)</option></select></div></div><div class="card"><h3>☁️ Cloud Sync & Backup</h3><p class="muted small">I tuoi dati sono salvati automaticamente sul tuo Cloud Firebase (<code>titan_gym</code>) così non vanno mai persi e sono sempre aggiornati su PC e cellulare.</p><div class="row"><button class="btn-green" onclick="syncFromCloud(true)">🔄 Sincronizza ora con il Cloud</button><button class="btn-soft" onclick="openBackup()">Esporta JSON</button></div><div class="field"><label>Ripristina un backup JSON</label><input type="file" id="restoreFile" accept=".json,application/json" onchange="restoreBackup(event)"></div></div><div class="card"><h3>📲 Installazione su Smartphone e PC</h3><p class="muted small">Apri il link di TITAN GYM sul telefono o PC e premi "Installa app" (o "Aggiungi a schermata Home" dal menu del browser).</p><button class="btn-soft" id="installBtn" onclick="installApp()" disabled>Installa app</button><p class="small muted" id="installHelp">Disponibile quando il browser riconosce l'app installabile.</p></div><div class="card"><h3>ℹ️ Informazioni</h3><p class="muted small">TITAN GYM è collegata al Cloud esattamente come Apollo Events: ogni modifica fatta da qui o da qualsiasi dispositivo è salvata in tempo reale.</p><span class="pill green">TITAN GYM Cloud</span><span class="pill orange">1RM Forza · Ipertrofia · Resistenza</span></div></div></section>
+ <section id="settings" class="page"><div class="grid grid-2"><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-cronos"/></svg></span> Recupero, Unità & Tema Palestra</h3><p class="muted small">Personalizza il recupero, l'unità di misura e la Modalità Dark Palestra.</p><div class="field"><label>Tema interfaccia</label><select id="themeSelect" onchange="saveSettings()"><option value="light">☀️ Chiaro (Classico)</option><option value="dark">🌙 Dark Palestra (Olimpo Scuro)</option></select></div><div class="field"><label>Secondi di recupero</label><select id="defaultRest" onchange="saveSettings()"><option>30</option><option>45</option><option>60</option><option>75</option><option>90</option><option>120</option><option>150</option><option>180</option></select></div><div class="field"><label>Unità di peso</label><select id="weightUnit" onchange="saveSettings()"><option value="kg">Chilogrammi (kg)</option><option value="lb">Libbre (lb)</option></select></div></div><div class="card"><h3>☁️ Cloud Sync & Backup</h3><p class="muted small">I tuoi dati sono salvati automaticamente sul tuo Cloud Firebase (<code>titan_gym</code>) così non vanno mai persi e sono sempre aggiornati su PC e cellulare.</p><div class="row"><button class="btn-green" onclick="syncFromCloud(true)">🔄 Sincronizza ora con il Cloud</button><button class="btn-soft" onclick="openBackup()">Esporta JSON</button></div><div class="field"><label>Ripristina un backup JSON</label><input type="file" id="restoreFile" accept=".json,application/json" onchange="restoreBackup(event)"></div></div><div class="card"><h3>📲 Installazione su Smartphone e PC</h3><p class="muted small">Apri il link di TITAN GYM sul telefono o PC e premi "Installa app" (o "Aggiungi a schermata Home" dal menu del browser).</p><button class="btn-soft" id="installBtn" onclick="installApp()" disabled>Installa app</button><p class="small muted" id="installHelp">Disponibile quando il browser riconosce l'app installabile.</p></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-temple"/></svg></span> TITAN GYM Olimpo</h3><p class="muted small">TITAN GYM è collegata al Cloud esattamente come Apollo Events: ogni modifica fatta da qui o da qualsiasi dispositivo è salvata in tempo reale.</p><span class="pill green">TITAN GYM Cloud</span><span class="pill orange">1RM Forza · Ipertrofia · Resistenza</span></div></div></section>
 </main>
 <nav class="mobilebar">
-  <button class="active" data-page="home" onclick="go('home')"><span>⌂</span>Home</button>
-  <button data-page="catalog" onclick="go('catalog')"><span>▦</span>Esercizi</button>
-  <button data-page="plans" onclick="go('plans')"><span>▤</span>Schede</button>
-  <button data-page="workout" onclick="go('workout')"><span>▶</span>Workout</button>
-  <button data-page="maxes" onclick="go('maxes')"><span>🎯</span>1RM</button>
-  <button data-page="progress" onclick="go('progress')"><span>↗</span>Progressi</button>
+  <button class="active" data-page="home" onclick="go('home')"><span class="olymp-ico" style="margin:0 auto 2px"><svg><use href="#ico-temple"/></svg></span>Home</button>
+  <button data-page="catalog" onclick="go('catalog')"><span class="olymp-ico" style="margin:0 auto 2px"><svg><use href="#ico-athena"/></svg></span>Esercizi</button>
+  <button data-page="plans" onclick="go('plans')"><span class="olymp-ico" style="margin:0 auto 2px"><svg><use href="#ico-ares"/></svg></span>Schede</button>
+  <button data-page="workout" onclick="go('workout')"><span class="olymp-ico" style="margin:0 auto 2px"><svg><use href="#ico-zeus"/></svg></span>Workout</button>
+  <button data-page="maxes" onclick="go('maxes')"><span class="olymp-ico" style="margin:0 auto 2px"><svg><use href="#ico-poseidon"/></svg></span>1RM</button>
+  <button data-page="progress" onclick="go('progress')"><span class="olymp-ico" style="margin:0 auto 2px"><svg><use href="#ico-hermes"/></svg></span>Progressi</button>
 </nav>
 </div>
 <div class="modal" id="modal" onclick="window.planEditorOpen?closePlanEditor():closeModal()"><div class="modal-box" onclick="event.stopPropagation()"><div class="modal-head"><h2 id="modalTitle"></h2><button class="btn-light btn-small" onclick="window.planEditorOpen?closePlanEditor():closeModal()">Chiudi ✕</button></div><div id="modalBody"></div></div></div><div class="toast" id="toast"></div>
@@ -860,7 +1000,7 @@ const CLOUD_URL='https://firestore.googleapis.com/v1/projects/apollo-evens-2be21
 
 let db=loadDB(),currentPage='home',deferredInstall=null,workState=loadWorkState(),timerHandle=null,restSecondsLeft=0,restNextIdx=0;
 
-function blankDB(){return {plans:[],activePlan:null,custom:[],history:[],measurements:[],maxes:{},exerciseNotes:{},seededImperiumV1:false,settings:{rest:60,unit:'kg',sound:true},updatedAt:0}}
+function blankDB(){return {plans:[],activePlan:null,custom:[],history:[],measurements:[],maxes:{},exerciseNotes:{},exerciseRpe:{},seededImperiumV1:false,settings:{rest:60,unit:'kg',sound:true,theme:'light'},updatedAt:0}}
 function loadDB(){
   try{
     let fresh=localStorage.getItem(KEY);
@@ -869,7 +1009,8 @@ function loadDB(){
       return Object.assign(blankDB(),parsed,{
         maxes:parsed.maxes||{},
         exerciseNotes:parsed.exerciseNotes||{},
-        settings:Object.assign({rest:60,unit:'kg',sound:true}, parsed.settings||{})
+        exerciseRpe:parsed.exerciseRpe||{},
+        settings:Object.assign({rest:60,unit:'kg',sound:true,theme:'light'}, parsed.settings||{})
       });
     }
     let legacy=JSON.parse(localStorage.getItem('mygym-v4')||'null');
@@ -888,6 +1029,30 @@ function loadDB(){
     }
     return blankDB();
   }catch(e){return blankDB()}
+}
+
+function olympIco(id, cls=''){
+  return `<span class="olymp-ico ${cls}"><svg><use href="#ico-${id}"/></svg></span>`;
+}
+
+function applyTheme(){
+  const isDark = db.settings?.theme === 'dark';
+  if(document.body && document.body.classList){
+    document.body.classList.toggle('dark-mode', isDark);
+  }
+  const btn = document.getElementById('themeToggleBtn');
+  if(btn) btn.textContent = isDark ? '☀️ Chiaro' : '🌙 Dark Palestra';
+  const sel = document.getElementById('themeSelect');
+  if(sel) sel.value = isDark ? 'dark' : 'light';
+  const meta = document.getElementById('metaThemeColor');
+  if(meta) meta.setAttribute('content', isDark ? '#090d16' : '#111a3a');
+}
+
+function toggleTheme(){
+  db.settings.theme = db.settings?.theme === 'dark' ? 'light' : 'dark';
+  applyTheme();
+  persist();
+  toast(db.settings.theme === 'dark' ? '🌙 Modalità Dark Palestra (Olimpo) attivata!' : '☀️ Modalità Chiara attivata');
 }
 
 function ensureImperiumPlans(shouldPersist=false){
@@ -976,9 +1141,9 @@ function getWeeklyImperiumStats(){
 function renderImperiumHubHtml(){
   const stats = getWeeklyImperiumStats();
   const days = [
-    { id: 'plan-imperium-g1', label: 'GIORNO 1', focus: 'Dorso, Bicipiti & Addome', icon: '🦍' },
-    { id: 'plan-imperium-g2', label: 'GIORNO 2', focus: 'Gambe, Spalle & Addome', icon: '🦵' },
-    { id: 'plan-imperium-g3', label: 'GIORNO 3', focus: 'Petto, Tricipiti & Addome', icon: '🦁' }
+    { id: 'plan-imperium-g1', label: 'GIORNO 1', deity: 'Poseidone', focus: 'Dorso, Bicipiti & Addome', icon: 'poseidon' },
+    { id: 'plan-imperium-g2', label: 'GIORNO 2', deity: 'Zeus', focus: 'Gambe, Spalle & Addome', icon: 'zeus' },
+    { id: 'plan-imperium-g3', label: 'GIORNO 3', deity: 'Ares', focus: 'Petto, Tricipiti & Addome', icon: 'ares' }
   ];
   const anyExists = days.some(d => stats.dayStatus[d.id]?.exists);
   if(!anyExists) return '';
@@ -986,7 +1151,7 @@ function renderImperiumHubHtml(){
     <div class="imperium-hub">
       <div class="row" style="justify-content:space-between;align-items:flex-start;gap:12px">
         <div>
-          <span class="eyebrow" style="color:#fbbf24">🔥 PROGRAMMA ATTIVO · 3 GIORNI A SETTIMANA</span>
+          <span class="eyebrow" style="color:#fbbf24">${olympIco('olympus-crest','olymp-gold')} PROGRAMMA ATTIVO · 3 GIORNI A SETTIMANA</span>
           <h3>Scheda Imperium — Massa Muscolare (3 Giorni)</h3>
           <div class="small muted">${stats.completedExercises}/${stats.totalExercises} esercizi completati questa settimana · <b>${stats.completedDays}/3 giorni completati</b></div>
         </div>
@@ -1002,7 +1167,7 @@ function renderImperiumHubHtml(){
           return `
             <div class="day-card ${isActive?'active-day':''} ${st.doneThisWeek?'done-day':''}">
               <div class="day-card-head">
-                <span class="day-card-title">${d.icon} ${d.label}</span>
+                <span class="day-card-title">${olympIco(d.icon,'olymp-gold')} ${d.label} <span class="small muted" style="font-weight:700">· ${d.deity}</span></span>
                 ${st.doneThisWeek ? '<span class="pill green">✓ Fatto</span>' : (isActive ? '<span class="pill orange">PROSSIMO</span>' : `<span class="small muted">${st.total} es.</span>`)}
               </div>
               <div class="day-card-sub">${d.focus}${st.lastDate ? `<br><span style="color:#86efac">Ultimo: ${dateFmt(st.lastDate)}</span>` : ''}</div>
@@ -1083,17 +1248,20 @@ async function syncFromCloud(manual=false){
       const mergedHistory = mergeById(db.history, remoteDB.history);
       const mergedMaxes = Object.assign({}, db.maxes||{}, remoteDB.maxes||{});
       const mergedNotes = Object.assign({}, db.exerciseNotes||{}, remoteDB.exerciseNotes||{});
+      const mergedRpe = Object.assign({}, db.exerciseRpe||{}, remoteDB.exerciseRpe||{});
       db = Object.assign(blankDB(), remoteDB, {
         plans: mergedPlans,
         custom: mergedCustom,
         history: mergedHistory,
         maxes: mergedMaxes,
         exerciseNotes: mergedNotes,
+        exerciseRpe: mergedRpe,
         seededImperiumV1: Boolean(remoteDB.seededImperiumV1 || db.seededImperiumV1),
-        settings: Object.assign({rest:60,unit:'kg',sound:true}, db.settings||{}, remoteDB.settings||{}),
+        settings: Object.assign({rest:60,unit:'kg',sound:true,theme:'light'}, db.settings||{}, remoteDB.settings||{}),
         activePlan: remoteDB.activePlan || db.activePlan || mergedPlans[0]?.id || null,
         updatedAt: Math.max(remoteTime, localTime)
       });
+      applyTheme();
       const seededNow = ensureImperiumPlans(false);
       localStorage.setItem(KEY, JSON.stringify(db));
       if(seededNow) await pushToCloud();
@@ -1203,7 +1371,7 @@ function renderProgramBoxesHtml(c, exId=''){
     <div class="rm-prog-grid">
       <div class="rm-prog-box forza">
         <div>
-          <h4>💪 FORZA</h4>
+          <h4>${olympIco('zeus','olymp-gold')} FORZA · ZEUS</h4>
           <div class="small muted" style="margin-top:4px"><b>85–95% 1RM</b> • 3–5 ripetizioni<br>Recupero: 3–5 minuti • Serie: 3–5</div>
         </div>
         <div class="rm-prog-weight">
@@ -1214,7 +1382,7 @@ function renderProgramBoxesHtml(c, exId=''){
       </div>
       <div class="rm-prog-box ipertrofia">
         <div>
-          <h4>🔥 IPERTROFIA</h4>
+          <h4>${olympIco('ares','olymp-gold')} IPERTROFIA · ARES</h4>
           <div class="small muted" style="margin-top:4px"><b>75–85% 1RM</b> • 8–12 ripetizioni<br>Recupero: 90 secondi • Serie: 3–5</div>
         </div>
         <div class="rm-prog-weight">
@@ -1225,7 +1393,7 @@ function renderProgramBoxesHtml(c, exId=''){
       </div>
       <div class="rm-prog-box resistenza">
         <div>
-          <h4>⚡ RESISTENZA</h4>
+          <h4>${olympIco('hermes','olymp-gold')} RESISTENZA · ERMES</h4>
           <div class="small muted" style="margin-top:4px"><b>65–75% 1RM</b> • >12 ripetizioni<br>Recupero: 90 secondi • Serie: da 3 in poi</div>
         </div>
         <div class="rm-prog-weight">
@@ -1371,16 +1539,16 @@ function renderMaxesList(){
         </div>
         <div class="rm-prog-grid" style="margin-top:12px">
           <div class="rm-prog-box forza" style="padding:10px 12px">
-            <div class="row" style="justify-content:space-between"><b>💪 FORZA (85–95%)</b><span class="small muted">3–5×3–5 · Rec 3–5m</span></div>
-            <strong style="font-size:17px;color:#b91c1c">${fmtKg(rec.forza.min)} – ${fmtKg(rec.forza.max)} ${unit}</strong>
+            <div class="row" style="justify-content:space-between"><b>${olympIco('zeus','olymp-gold')} FORZA · ZEUS (85–95%)</b><span class="small muted">3–5×3–5 · Rec 3–5m</span></div>
+            <strong style="font-size:17px;color:#ef4444">${fmtKg(rec.forza.min)} – ${fmtKg(rec.forza.max)} ${unit}</strong>
           </div>
           <div class="rm-prog-box ipertrofia" style="padding:10px 12px">
-            <div class="row" style="justify-content:space-between"><b>🔥 IPERTROFIA (75–85%)</b><span class="small muted">3–5×8–12 · Rec 90s</span></div>
-            <strong style="font-size:17px;color:#3e50cf">${fmtKg(rec.ipertrofia.min)} – ${fmtKg(rec.ipertrofia.max)} ${unit}</strong>
+            <div class="row" style="justify-content:space-between"><b>${olympIco('ares','olymp-gold')} IPERTROFIA · ARES (75–85%)</b><span class="small muted">3–5×8–12 · Rec 90s</span></div>
+            <strong style="font-size:17px;color:#6366f1">${fmtKg(rec.ipertrofia.min)} – ${fmtKg(rec.ipertrofia.max)} ${unit}</strong>
           </div>
           <div class="rm-prog-box resistenza" style="padding:10px 12px">
-            <div class="row" style="justify-content:space-between"><b>⚡ RESISTENZA (65–75%)</b><span class="small muted">3+×12–15 · Rec 90s</span></div>
-            <strong style="font-size:17px;color:#0f6848">${fmtKg(rec.resistenza.min)} – ${fmtKg(rec.resistenza.max)} ${unit}</strong>
+            <div class="row" style="justify-content:space-between"><b>${olympIco('hermes','olymp-gold')} RESISTENZA · ERMES (65–75%)</b><span class="small muted">3+×12–15 · Rec 90s</span></div>
+            <strong style="font-size:17px;color:#16a679">${fmtKg(rec.resistenza.min)} – ${fmtKg(rec.resistenza.max)} ${unit}</strong>
           </div>
         </div>
       </div>
@@ -1636,9 +1804,9 @@ function filterPlanChoices(){
       <div style="flex:1;min-width:0"><b>${esc(x.name)}</b> <span class="small muted">(${esc(x.zone)} · ${esc(x.tool)})</span> ${rmRec?`<span class="pill orange">1RM: ${fmtKg(rmRec.oneRM)} ${unit}</span>`:''}
       ${picked.has(x.id)?`
         ${isStrength?`<div class="row" style="gap:5px;margin-top:6px">
-          <button type="button" class="btn-small ${c.goal==='forza'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyPlanGoal('${x.id}','forza')">💪 Forza ${rmRec?`(${fmtKg(rmRec.forza.target)}${unit})`:'(3-5 rip)'}</button>
-          <button type="button" class="btn-small ${c.goal==='ipertrofia'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyPlanGoal('${x.id}','ipertrofia')">🔥 Ipertrofia ${rmRec?`(${fmtKg(rmRec.ipertrofia.target)}${unit})`:'(8-12 rip)'}</button>
-          <button type="button" class="btn-small ${c.goal==='resistenza'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyPlanGoal('${x.id}','resistenza')">⚡ Resistenza ${rmRec?`(${fmtKg(rmRec.resistenza.target)}${unit})`:'(15 rip)'}</button>
+          <button type="button" class="btn-small ${c.goal==='forza'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyPlanGoal('${x.id}','forza')">⚡ Forza ${rmRec?`(${fmtKg(rmRec.forza.target)}${unit})`:'(3-5 rip)'}</button>
+          <button type="button" class="btn-small ${c.goal==='ipertrofia'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyPlanGoal('${x.id}','ipertrofia')">🛡️ Ipertrofia ${rmRec?`(${fmtKg(rmRec.ipertrofia.target)}${unit})`:'(8-12 rip)'}</button>
+          <button type="button" class="btn-small ${c.goal==='resistenza'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyPlanGoal('${x.id}','resistenza')">🪶 Resistenza ${rmRec?`(${fmtKg(rmRec.resistenza.target)}${unit})`:'(15 rip)'}</button>
         </div>`:''}
         <div class="row" style="gap:8px;margin-top:7px">
           <label class="small">Serie <input type="number" min="1" max="20" value="${c.sets}" style="width:58px" oninput="setPlanExerciseConfig('${x.id}','sets',this.value)"></label>
@@ -1853,6 +2021,159 @@ function saveExerciseNote(exId, value){
   window.__noteSaveTimer = setTimeout(() => persist(), 600);
 }
 
+// --- RPE / SFORZO PERCEPITO (PUNTO 4) ---
+function rpeMeta(code){
+  if(code === 'easy') return { label: '😌 Facile', pill: 'green', desc: '3+ rip. di margine' };
+  if(code === 'good') return { label: '💪 Giusto', pill: '', desc: '1–2 rip. di riserva' };
+  if(code === 'hard') return { label: '🔥 Al limite', pill: 'red', desc: 'Quasi a cedimento' };
+  return null;
+}
+
+function getLastExerciseRpe(exId){
+  const ex = getExercise(exId);
+  const targetName = (ex?.name || '').toLowerCase();
+  for(let i = (db.history || []).length - 1; i >= 0; i--){
+    const h = db.history[i];
+    const item = (h.items || []).find(it => it.id === exId || (targetName && (it.name || '').toLowerCase() === targetName));
+    if(item && item.rpe) return { rpe: item.rpe, date: h.date };
+  }
+  const saved = db.exerciseRpe?.[exId];
+  if(saved && typeof saved === 'object' && saved.rpe) return saved;
+  if(typeof saved === 'string' && saved) return { rpe: saved, date: '' };
+  return null;
+}
+
+function setExerciseRpe(rpeVal){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  if(!cur) return;
+  cur.rpe = cur.rpe === rpeVal ? '' : rpeVal;
+  if(!db.exerciseRpe) db.exerciseRpe = {};
+  if(cur.rpe){
+    db.exerciseRpe[cur.id] = { rpe: cur.rpe, date: new Date().toISOString() };
+  } else {
+    delete db.exerciseRpe[cur.id];
+  }
+  persistWorkState();
+  persist();
+  renderWorkout();
+  if(cur.rpe === 'easy') toast('😌 Segnato FACILE — alla prossima seduta ti proporrò +2,5 kg!');
+  else if(cur.rpe === 'good') toast('💪 Segnato GIUSTO — ottimo equilibrio di crescita!');
+  else if(cur.rpe === 'hard') toast('🔥 Segnato AL LIMITE — la prossima volta consolideremo questo peso!');
+}
+
+// --- SOSTITUZIONE RAPIDA MACCHINARIO OCCUPATO (PUNTO 3) ---
+function getSwapCandidates(ex, query=''){
+  const q = query.trim().toLowerCase();
+  const mainWords = (ex.main || '').toLowerCase().split(/[\s,\/]+/).filter(w => w.length > 3);
+  const curTool = (ex.tool || '').toLowerCase();
+  const inSession = new Set((workState?.exercises || []).map(e => e.id));
+  const list = allExercises().filter(x => {
+    if(x.id === ex.id) return false;
+    if(q) return [x.name, x.zone, x.tool, x.main].join(' ').toLowerCase().includes(q);
+    return x.zone === ex.zone;
+  });
+  return list.map(x => {
+    let score = 0;
+    if(x.zone === ex.zone) score += 10;
+    const xMain = (x.main || '').toLowerCase();
+    mainWords.forEach(w => { if(xMain.includes(w)) score += 4; });
+    if((x.tool || '').toLowerCase() !== curTool) score += 5; // privilegia attrezzo alternativo (es. manubri/cavi se macchina occupata)
+    if(!inSession.has(x.id)) score += 6; // privilegia esercizi non già presenti nella seduta di oggi
+    return { ex: x, score };
+  }).sort((a,b) => b.score - a.score).map(x => x.ex);
+}
+
+function openSwapExerciseModal(){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  const ex = getExercise(cur?.id);
+  if(!ex) return;
+  modal('⇄ Macchinario occupato? Sostituisci', `
+    <p class="small muted" style="margin-top:0">Scegli un esercizio alternativo per <b>${esc(ex.zone)}</b> (solo per questa sessione: la tua scheda salvata resta intatta).</p>
+    <input id="swapSearch" placeholder="⌕ Cerca alternativa o altro attrezzo (es. manubri, cavi, panca)…" oninput="renderSwapCandidates()">
+    <div id="swapList" style="max-height:55vh;overflow-y:auto;margin-top:10px"></div>
+  `);
+  renderSwapCandidates();
+}
+
+function renderSwapCandidates(){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  const ex = getExercise(cur?.id);
+  const el = document.getElementById('swapList');
+  if(!ex || !el) return;
+  const q = document.getElementById('swapSearch')?.value || '';
+  const unit = esc(db.settings.unit || 'kg');
+  const candidates = getSwapCandidates(ex, q).slice(0, 20);
+  if(!candidates.length){
+    el.innerHTML = '<div class="empty">Nessun esercizio alternativo trovato con questi filtri.</div>';
+    return;
+  }
+  el.innerHTML = candidates.map(alt => {
+    const thumb = alt.image || alt.remoteImage || '';
+    const log = getLastExerciseLog(alt.id);
+    return `
+      <div class="machine-row" style="justify-content:space-between">
+        <div class="row" style="flex:1;min-width:0;gap:10px">
+          ${thumb ? `<img src="${esc(thumb)}" data-fb="${esc(alt.remoteImage||'')}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb}" style="width:62px;height:52px;object-fit:cover;border-radius:9px">` : ''}
+          <div style="flex:1;min-width:0">
+            <b>${esc(alt.name)}</b>
+            <div class="small muted">${esc(alt.zone)} · <b>${esc(alt.tool)}</b></div>
+            <div class="small muted">${esc(alt.main)}${log?.lastKg ? ` · <span style="color:var(--green);font-weight:700">Ultimo: ${fmtKg(log.lastKg)} ${unit}</span>` : ''}</div>
+          </div>
+        </div>
+        <button class="btn-green btn-small" onclick="applySwapExercise('${esc(alt.id)}')">⇄ Usa oggi</button>
+      </div>
+    `;
+  }).join('');
+}
+
+function applySwapExercise(newExId){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  const alt = getExercise(newExId);
+  if(!cur || !alt) return;
+  if(!cur.originalId) cur.originalId = cur.id;
+  cur.id = newExId;
+  cur.rpe = '';
+  const altLog = getLastExerciseLog(newExId);
+  const fallbackKg = altLog?.lastKg ? String(altLog.lastKg) : lastKnownKg(newExId);
+  cur.sets.forEach((st, idx) => {
+    if(!st.done){
+      const perSet = altLog?.sets?.[idx]?.kg;
+      st.kg = (perSet !== undefined && perSet !== '' && +perSet > 0) ? String(perSet) : fallbackKg;
+    }
+  });
+  persistWorkState();
+  closeModal();
+  renderWorkout();
+  toast(`⇄ Sostituito per oggi con: ${alt.name}`);
+}
+
+function restoreOriginalExercise(){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  if(!cur || !cur.originalId) return;
+  const orig = getExercise(cur.originalId);
+  cur.id = cur.originalId;
+  delete cur.originalId;
+  cur.rpe = '';
+  const origLog = getLastExerciseLog(cur.id);
+  const plan = db.plans.find(p => p.id === workState.planId);
+  const cfgKg = plan?.exerciseConfig?.[cur.id]?.kg || '';
+  const fallbackKg = origLog?.lastKg ? String(origLog.lastKg) : (cfgKg || lastKnownKg(cur.id));
+  cur.sets.forEach((st, idx) => {
+    if(!st.done){
+      const perSet = origLog?.sets?.[idx]?.kg;
+      st.kg = (perSet !== undefined && perSet !== '' && +perSet > 0) ? String(perSet) : fallbackKg;
+    }
+  });
+  persistWorkState();
+  renderWorkout();
+  toast(`↺ Ripristinato esercizio originale: ${orig?.name || ''}`);
+}
+
 function renderWorkout(){
   let root=document.getElementById('workoutRoot');
   if(!workState){
@@ -1875,6 +2196,7 @@ function renderWorkout(){
   const isStrength = isStrengthZone(ex.zone);
   const rmRec = isStrength ? getBestRMRecord(ex.id) : null;
   const lastLog = getLastExerciseLog(ex.id);
+  const lastRpe = !isCardio ? getLastExerciseRpe(ex.id) : null;
   const unit = esc(db.settings.unit || 'kg');
 
   // Calcolo riferimento "ultimo peso" e delta live rispetto al peso attualmente impostato
@@ -1887,18 +2209,27 @@ function renderWorkout(){
 
   let deltaHtml = '';
   if(isNewPR){
-    deltaHtml = `<span class="delta-badge up">🏆 NUOVO RECORD (+${fmtKg(activeKg - lastLog.personalBest)} ${unit})</span>`;
+    deltaHtml = `<span class="delta-badge up">${olympIco('laurel')} NUOVO RECORD (+${fmtKg(activeKg - lastLog.personalBest)} ${unit})</span>`;
   } else if(refKg > 0 && activeKg > 0){
-    if(diffKg > 0) deltaHtml = `<span class="delta-badge up">🔥 +${fmtKg(diffKg)} ${unit} rispetto all'ultima volta</span>`;
+    if(diffKg > 0) deltaHtml = `<span class="delta-badge up">${olympIco('prometheus')} +${fmtKg(diffKg)} ${unit} rispetto all'ultima volta</span>`;
     else if(diffKg < 0) deltaHtml = `<span class="delta-badge down">↓ ${fmtKg(diffKg)} ${unit} rispetto all'ultima volta</span>`;
     else deltaHtml = `<span class="delta-badge same">= Stesso carico dell'ultima volta</span>`;
+  }
+
+  let rpeTipHtml = '';
+  if(lastRpe?.rpe === 'easy'){
+    rpeTipHtml = `<div class="rpe-tip tip-easy"><span>${olympIco('zeus')} <b>Consiglio Olimpo:</b> L'ultima volta era <b>FACILE</b> — sei pronto a salire di <b>+2,5 ${unit}</b>!</span><button type="button" class="btn-green btn-small" onclick="adjustWorkoutWeight(2.5)">⚡ Applica +2,5 ${unit}</button></div>`;
+  } else if(lastRpe?.rpe === 'good'){
+    rpeTipHtml = `<div class="rpe-tip tip-good"><span>${olympIco('ares')} <b>Consiglio Olimpo:</b> L'ultima volta sforzo <b>GIUSTO</b> — conferma il carico o prova <b>+1 ${unit}</b>.</span><button type="button" class="btn-soft btn-small" onclick="adjustWorkoutWeight(1)">＋1 ${unit}</button></div>`;
+  } else if(lastRpe?.rpe === 'hard'){
+    rpeTipHtml = `<div class="rpe-tip tip-hard"><span>${olympIco('temple')} <b>Consiglio Olimpo:</b> L'ultima volta eri <b>AL LIMITE</b> — mantieni ${refKg>0?fmtKg(refKg)+' '+unit:'il carico'} e cura tecnica e controllo.</span></div>`;
   }
 
   const lastWeightCardHtml = !isCardio ? `
     <div class="last-weight-card">
       <div class="last-weight-top">
         <div>
-          <div class="small" style="font-weight:800;color:#3e50cf;text-transform:uppercase;letter-spacing:.6px">🏋️ Ultimo peso sollevato</div>
+          <div class="small" style="font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.6px">${olympIco('poseidon')} Ultimo peso sollevato</div>
           ${lastLog
             ? `<div class="last-weight-val">${fmtKg(lastLog.lastKg)} ${unit} <span class="small muted" style="font-weight:700">× ${esc(lastLog.bestSet?.reps||'-')} rip. · ${dateFmt(lastLog.date)}</span></div>
                <div class="small muted">Max storico: <b>${fmtKg(lastLog.personalBest)} ${unit}</b>${lastLog.maxKg !== lastLog.lastKg ? ` · Picco ultima seduta: <b>${fmtKg(lastLog.maxKg)} ${unit}</b>` : ''}</div>`
@@ -1912,8 +2243,9 @@ function renderWorkout(){
         </div>
         <div id="liveDeltaWrap">${deltaHtml}</div>
       </div>
+      ${rpeTipHtml}
       <div class="quick-inc-bar">
-        <span class="small" style="font-weight:800;color:#475569">Regola carico:</span>
+        <span class="small muted" style="font-weight:800">Regola carico:</span>
         <button type="button" class="quick-inc-btn" onclick="adjustWorkoutWeight(-2.5)">−2,5 ${unit}</button>
         <button type="button" class="quick-inc-btn" onclick="adjustWorkoutWeight(-1)">−1 ${unit}</button>
         <button type="button" class="quick-inc-btn inc-pos" onclick="adjustWorkoutWeight(1)">＋1 ${unit}</button>
@@ -1924,12 +2256,34 @@ function renderWorkout(){
     </div>
   ` : '';
 
+  const origEx = cur.originalId ? getExercise(cur.originalId) : null;
+  const swapBannerHtml = origEx ? `
+    <div class="swap-banner">
+      <span>⇄ Sostituito temporaneamente al posto di <b>${esc(origEx.name)}</b> (la scheda resta invariata)</span>
+      <button type="button" class="btn-light btn-small" onclick="restoreOriginalExercise()">↺ Ripristina originale</button>
+    </div>
+  ` : '';
+
+  const rpeSelectorHtml = !isCardio ? `
+    <div class="rpe-card">
+      <div class="row" style="justify-content:space-between">
+        <b class="small" style="text-transform:uppercase;letter-spacing:.5px">${olympIco('prometheus','olymp-gold')} Sforzo percepito (RPE) · Guida per la prossima seduta</b>
+        ${cur.rpe ? `<span class="pill ${rpeMeta(cur.rpe)?.pill||''}">${rpeMeta(cur.rpe)?.label}</span>` : '<span class="small muted">Opzionale</span>'}
+      </div>
+      <div class="rpe-grid">
+        <button type="button" class="rpe-btn ${cur.rpe==='easy'?'sel-easy':''}" onclick="setExerciseRpe('easy')">😌 Facile<small>Prossima volta +2,5 ${unit}</small></button>
+        <button type="button" class="rpe-btn ${cur.rpe==='good'?'sel-good':''}" onclick="setExerciseRpe('good')">💪 Giusto<small>Carico ideale / +1 ${unit}</small></button>
+        <button type="button" class="rpe-btn ${cur.rpe==='hard'?'sel-hard':''}" onclick="setExerciseRpe('hard')">🔥 Al limite<small>Mantieni e consolida</small></button>
+      </div>
+    </div>
+  ` : '';
+
   const personalNote = db.exerciseNotes?.[cur.id] || '';
   let done=exs.filter(x=>x.completed).length,all=exs.length,finishedSets=exs.reduce((n,x)=>n+x.sets.filter(s=>s.done).length,0),totalSets=exs.reduce((n,x)=>n+x.sets.length,0);
   root.innerHTML=`
   <div class="row" style="justify-content:space-between;align-items:center">
     <div>
-      <span class="eyebrow">SESSIONE IN CORSO</span>
+      <span class="eyebrow">${olympIco('zeus','olymp-gold')} ARENA DI ALLENAMENTO</span>
       <h2 style="margin:4px 0">${esc(plan?.name||'Allenamento')}</h2>
       <p class="muted small">${done} di ${all} esercizi completati · ${finishedSets}/${totalSets} serie</p>
     </div>
@@ -1946,11 +2300,18 @@ function renderWorkout(){
       return `<button type="button" class="ex-chip ${cls}" onclick="jumpToExercise(${idx})" title="${esc(itemEx?.name||'')}">${item.completed?'✓ ':''}${String(idx+1).padStart(2,'0')}</button>`;
     }).join('')}
   </div>
-  <div class="section-head" style="margin-top:8px"><h2>${String(workState.index+1).padStart(2,'0')} · ${esc(ex.name)}</h2><span class="pill">Esercizio ${workState.index+1} / ${all}</span></div>
+  <div class="section-head" style="margin-top:8px">
+    <h2>${String(workState.index+1).padStart(2,'0')} · ${esc(ex.name)}</h2>
+    <div class="row">
+      <button type="button" class="btn-soft btn-small" onclick="openSwapExerciseModal()">⇄ Macchinario occupato?</button>
+      <span class="pill">Esercizio ${workState.index+1} / ${all}</span>
+    </div>
+  </div>
+  ${swapBannerHtml}
   <div class="card work-card">
     ${imageHtml(ex,'work-photo')}
     <div class="work-content">
-      <div class="row"><span class="pill ${isCardio?'cyan':''}">${esc(ex.zone)}</span><span class="pill">${esc(ex.tool)}</span>${rmRec?`<span class="pill orange">🎯 1RM: ${fmtKg(rmRec.oneRM)} ${unit} (Forza: ${fmtKg(rmRec.forza.target)}${unit} · Ipertrofia: ${fmtKg(rmRec.ipertrofia.target)}${unit} · Resistenza: ${fmtKg(rmRec.resistenza.target)}${unit})</span>`:''}</div>
+      <div class="row"><span class="pill ${isCardio?'cyan':''}">${esc(ex.zone)}</span><span class="pill">${esc(ex.tool)}</span>${rmRec?`<span class="pill orange">${olympIco('poseidon')} 1RM: ${fmtKg(rmRec.oneRM)} ${unit} (Forza: ${fmtKg(rmRec.forza.target)}${unit} · Ipertrofia: ${fmtKg(rmRec.ipertrofia.target)}${unit} · Resistenza: ${fmtKg(rmRec.resistenza.target)}${unit})</span>`:''}</div>
       ${coachNote ? `<div class="coach-note-box">📋 ${esc(coachNote)}</div>` : ''}
       <p class="small"><b>Muscolo:</b> ${esc(ex.main)} · <b>Secondari:</b> ${esc(ex.secondary)}</p>
       <details><summary style="cursor:pointer;font-weight:700;margin:8px 0">📖 Come si esegue · Tecnica e regolazioni</summary><p class="small">${esc(ex.how)}</p><p class="small"><b>Preparazione:</b> ${esc(ex.setup)}</p><p class="small"><b>Errori da evitare:</b> ${esc(ex.mistakes)}</p></details>
@@ -1990,6 +2351,7 @@ function renderWorkout(){
           </div>`;
         }).join('')}
       </div>
+      ${rpeSelectorHtml}
       <div class="user-note-box">
         <label>📝 La tua nota personale (es. altezza sedile, presa, sensazioni — salvata in Cloud)</label>
         <input type="text" value="${esc(personalNote)}" placeholder="Aggiungi una nota che ritroverai al prossimo allenamento…" oninput="saveExerciseNote('${esc(cur.id)}',this.value)">
@@ -2008,7 +2370,7 @@ function renderWorkout(){
     </div>
   </div>
   <div class="notice" style="margin-top:12px">
-    <b>Flusso automatico attivo:</b> Premi <b>▶ INIZIA SERIE 1</b> e poi <b>⏹ FINE SERIE 1</b>. Parte subito il recupero e, allo scadere del timer, la <b>serie successiva parte in automatico!</b> Ogni nuovo carico sollevato viene salvato per la volta successiva e aggiorna il tuo Massimale 1RM.
+    <b>Flusso automatico attivo:</b> Premi <b>▶ INIZIA SERIE 1</b> e poi <b>⏹ FINE SERIE 1</b>. Parte subito il recupero e, allo scadere del timer, la <b>serie successiva parte in automatico!</b> Segna lo sforzo (<b>RPE</b>) per ricevere il consiglio di incremento alla prossima seduta.
   </div>`;
 }
 
@@ -2176,7 +2538,12 @@ function finishExercise(){
   cur.resting=false;
   if(cur.sets.some(s=>!s.done))return toast('Completa tutte le serie prima di passare oltre');
   const plan=db.plans.find(p=>p.id===workState.planId);
-  if(plan){
+  if(cur.rpe){
+    if(!db.exerciseRpe) db.exerciseRpe = {};
+    db.exerciseRpe[cur.id] = { rpe: cur.rpe, date: new Date().toISOString() };
+  }
+  // Aggiorna la scheda solo se l'esercizio NON era una sostituzione temporanea da "Macchinario occupato"
+  if(plan && !cur.originalId){
     if(!plan.exerciseConfig) plan.exerciseConfig={};
     const prevCfg = plan.exerciseConfig[cur.id] || {};
     const lastSet = cur.sets.at(-1);
@@ -2218,7 +2585,13 @@ function finishWorkout(){
   clearInterval(timerHandle);timerHandle=null;
   let duration=Math.max(1,Math.round((Date.now()-workState.started)/60000));
   let planObj = db.plans.find(p=>p.id===workState.planId);
-  let items=workState.exercises.map(e=>({id:e.id,name:getExercise(e.id)?.name||'Esercizio',sets:e.sets.map(s=>({...s}))}));
+  let items=workState.exercises.map(e=>({
+    id:e.id,
+    name:getExercise(e.id)?.name||'Esercizio',
+    rpe:e.rpe||'',
+    swappedFrom:e.originalId ? (getExercise(e.originalId)?.name||'') : '',
+    sets:e.sets.map(s=>({...s}))
+  }));
   db.history.push({id:'hist-'+Date.now(),date:new Date().toISOString(),planId:workState.planId||'',plan:planObj?.name||'Allenamento',minutes:duration,items});
   // Se era un giorno della Scheda Imperium 3 Giorni, prepara automaticamente il giorno successivo come attivo!
   const cycle = ['plan-imperium-g1','plan-imperium-g2','plan-imperium-g3'];
@@ -2228,17 +2601,17 @@ function finishWorkout(){
     if(db.plans.some(p => p.id === nextPlanId)) db.activePlan = nextPlanId;
   }
   workState=null;persistWorkState();persist();
-  modal('Allenamento completato!',`<div class="empty"><b>Ottimo lavoro! 💪</b>Hai registrato il tuo allenamento in ${duration} minuti (salvato anche in Cloud insieme agli ultimi carichi sollevati e agli eventuali nuovi Massimali 1RM).</div><br><div class="row"><button onclick="closeModal();go('progress')">Visualizza progressi</button><button class="btn-soft" onclick="closeModal();go('maxes')">🎯 Vedi Massimali 1RM</button><button class="btn-light" onclick="closeModal();go('home')">Torna alla Home</button></div>`);
+  modal('Allenamento completato!',`<div class="empty"><b>${olympIco('laurel','olymp-gold')} Vittoria nell'Arena!</b>Hai registrato il tuo allenamento in ${duration} minuti (salvato anche in Cloud insieme agli ultimi carichi, allo sforzo RPE e agli eventuali nuovi Massimali 1RM).</div><br><div class="row"><button onclick="closeModal();go('progress')">Visualizza progressi</button><button class="btn-soft" onclick="closeModal();go('maxes')">${olympIco('poseidon')} Vedi Massimali 1RM</button><button class="btn-light" onclick="closeModal();go('home')">Torna alla Home</button></div>`);
 }
 function renderProgress(){let count=db.history.length,minutes=db.history.reduce((s,h)=>s+(h.minutes||0),0),w=db.measurements.at(-1);document.getElementById('pCount').textContent=count;document.getElementById('pTime').textContent=minutes+' min';document.getElementById('pWeight').textContent=w?w.value+' '+(w.unit||'kg'):'—';let ms=db.measurements.slice(-8),max=Math.max(...ms.map(x=>x.value),1),min=Math.min(...ms.map(x=>x.value),0);document.getElementById('weightChart').innerHTML=ms.length?`<div class="chart">${ms.map(x=>`<div class="bar" title="${x.value} ${x.unit}" style="height:${Math.max(8,(x.value-min+1)/(max-min+1)*100)}%"><small>${dateFmt(x.date).slice(0,5)}</small></div>`).join('')}</div>`:'<p class="muted small">Registra il peso corporeo per visualizzare l’andamento.</p>';let hs=db.history.slice(-8),vol=hs.map(h=>h.items.reduce((s,e)=>s+e.sets.reduce((n,x)=>n+(+x.kg||0)*(+x.reps||0),0),0)),vmax=Math.max(...vol,1);document.getElementById('volumeChart').innerHTML=hs.length?`<div class="chart">${vol.map((x,i)=>`<div class="bar" title="Volume ${Math.round(x)}" style="height:${Math.max(8,x/vmax*100)}%"><small>${i+1}</small></div>`).join('')}</div><p class="small muted">Volume indicativo: kg × ripetizioni registrate.</p>`:'<p class="muted small">Completa gli allenamenti e registra carichi e ripetizioni.</p>';document.getElementById('historyList').innerHTML=db.history.slice().reverse().map(h=>`<div class="card" style="margin:8px 0"><div class="row" style="justify-content:space-between"><div><b>${esc(h.plan)}</b><div class="muted small">${dateFmt(h.date)} · ${h.minutes||0} min · ${h.items.length} esercizi</div></div><button class="btn-soft btn-small" onclick="viewHistory('${h.id}')">Dettagli</button></div></div>`).join('')||'<div class="empty">Ancora nessun allenamento registrato.</div>'}
-function viewHistory(id){let h=db.history.find(x=>x.id===id);if(!h)return;modal('Dettaglio allenamento',`<p>${esc(h.plan)} · ${dateFmt(h.date)} · ${h.minutes||0} min</p>${h.items.map(e=>`<div class="card"><b>${esc(e.name)}</b><table class="table"><tr><th>Serie</th><th>Kg</th><th>Rip.</th><th>Stato</th></tr>${e.sets.map((s,i)=>`<tr><td>${i+1}</td><td>${esc(s.kg||'—')}</td><td>${esc(s.reps||'—')}</td><td>${s.done?'✓':'—'}</td></tr>`).join('')}</table></div>`).join('')}`)}
+function viewHistory(id){let h=db.history.find(x=>x.id===id);if(!h)return;modal('Dettaglio allenamento',`<p>${esc(h.plan)} · ${dateFmt(h.date)} · ${h.minutes||0} min</p>${h.items.map(e=>{const rm=rpeMeta(e.rpe);return `<div class="card" style="margin-bottom:10px"><div class="row" style="justify-content:space-between"><b>${esc(e.name)}</b><div class="row">${e.swappedFrom?`<span class="pill violet">⇄ al posto di ${esc(e.swappedFrom)}</span>`:''}${rm?`<span class="pill ${rm.pill}">${rm.label}</span>`:''}</div></div><table class="table"><tr><th>Serie</th><th>Kg</th><th>Rip.</th><th>Stato</th></tr>${e.sets.map((s,i)=>`<tr><td>${i+1}</td><td>${esc(s.kg||'—')}</td><td>${esc(s.reps||'—')}</td><td>${s.done?'✓':'—'}</td></tr>`).join('')}</table></div>`}).join('')}`)}
 function addMeasurement(){modal('Registra il peso corporeo',`<div class="field"><label>Peso (${esc(db.settings.unit)})</label><input type="number" id="measureValue" step=".1" min="0" placeholder="Es. 78.5"></div><div class="field"><label>Data</label><input type="date" id="measureDate" value="${new Date().toISOString().slice(0,10)}"></div><button onclick="saveMeasurement()">Salva misurazione</button>`)}
 function saveMeasurement(){let value=+measureValue.value;if(!value)return toast('Inserisci un peso valido');db.measurements.push({value,unit:db.settings.unit,date:measureDate.value||new Date().toISOString()});db.measurements.sort((a,b)=>a.date.localeCompare(b.date));persist();closeModal();renderProgress()}
-function syncSettings(){document.getElementById('defaultRest').value=db.settings.rest;document.getElementById('weightUnit').value=db.settings.unit}
-function saveSettings(){db.settings.rest=+defaultRest.value;db.settings.unit=weightUnit.value;persist();toast('Impostazioni salvate in Cloud')}
+function syncSettings(){document.getElementById('defaultRest').value=db.settings.rest;document.getElementById('weightUnit').value=db.settings.unit;const ts=document.getElementById('themeSelect');if(ts)ts.value=db.settings.theme||'light';}
+function saveSettings(){db.settings.rest=+defaultRest.value;db.settings.unit=weightUnit.value;const ts=document.getElementById('themeSelect');if(ts)db.settings.theme=ts.value;applyTheme();persist();toast('Impostazioni salvate in Cloud')}
 function openBackup(){modal('Cloud Sync & Backup',`<p class="muted small">I tuoi dati sono già sincronizzati automaticamente nel Cloud (Firebase <code>titan_gym</code>). Puoi anche scaricare o ripristinare una copia su file JSON.</p><div class="row"><button class="btn-green" onclick="syncFromCloud(true)">🔄 Sincronizza ora col Cloud</button><button onclick="exportBackup()">⇩ Scarica backup JSON</button></div><div class="field"><label>Ripristina un file JSON</label><input type="file" id="backupImport" accept=".json,application/json" onchange="restoreBackup(event)"></div><div class="notice">Qualsiasi scheda, massimale 1RM o allenamento salvato viene replicato automaticamente sul Cloud.</div>`)}
-function exportBackup(){let blob=new Blob([JSON.stringify({app:'TITAN GYM',version:10.0,exported:new Date().toISOString(),data:db},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='titan-gym-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparato')}
-function restoreBackup(e){let f=e.target.files?.[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let o=JSON.parse(r.result),next=o.data||o;if(!Array.isArray(next.plans)||!Array.isArray(next.history))throw Error();if(!confirm('Il ripristino sostituirà i dati attuali. Continuare?'))return;db=Object.assign(blankDB(),next);persist();closeModal();renderAll();toast('Backup ripristinato e salvato in Cloud')}catch(err){toast('File di backup non valido')}};r.readAsText(f)}
+function exportBackup(){let blob=new Blob([JSON.stringify({app:'TITAN GYM',version:11.0,exported:new Date().toISOString(),data:db},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='titan-gym-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href);toast('Backup preparato')}
+function restoreBackup(e){let f=e.target.files?.[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let o=JSON.parse(r.result),next=o.data||o;if(!Array.isArray(next.plans)||!Array.isArray(next.history))throw Error();if(!confirm('Il ripristino sostituirà i dati attuali. Continuare?'))return;db=Object.assign(blankDB(),next);applyTheme();persist();closeModal();renderAll();toast('Backup ripristinato e salvato in Cloud')}catch(err){toast('File di backup non valido')}};r.readAsText(f)}
 function installApp(){if(deferredInstall){deferredInstall.prompt();deferredInstall.userChoice.finally(()=>{deferredInstall=null;installBtn.disabled=true})}else toast('Apri il menu del browser e scegli “Aggiungi a schermata Home”')}
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;installBtn.disabled=false;installHelp.textContent='Il dispositivo supporta l’installazione.'});
 window.addEventListener('online',()=>{renderAll();syncFromCloud(false);});
@@ -2250,6 +2623,7 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')){
   navigator.serviceWorker.register('./sw.js').catch(()=>{});
 }
 ensureImperiumPlans(false);
+applyTheme();
 renderAll();
 syncFromCloud(false);
 </script></body></html>

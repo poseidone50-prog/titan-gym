@@ -1,4 +1,4 @@
-const CACHE_NAME = 'titangym-v10.0-nocache';
+const CACHE_NAME = 'titangym-v11.0-nocache';
 
 self.addEventListener('install', event => {
   self.skipWaiting();
