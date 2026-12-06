@@ -128,7 +128,24 @@ body.dark-mode .delta-badge.down{background:#332209;color:#fcd34d}
 .kg-stepper{display:flex;align-items:center;gap:4px}
 .kg-stepper button{padding:7px 9px;min-width:30px;border-radius:9px;font-size:14px;font-weight:900;line-height:1;background:#eef1f7;color:#1e293b}
 .kg-stepper button:hover{background:#5267f2;color:#fff}
-.kg-stepper input{text-align:center;min-width:52px;padding:8px 4px!important}
+.kg-stepper input{text-align:center;min-width:48px;width:100%;padding:8px 4px!important;font-weight:800;font-size:15px}
+.target-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.target-tile{background:#f3f6fb;border:1px solid var(--line);border-radius:14px;padding:11px 10px;text-align:center}
+.target-tile strong{display:block;font-size:24px;line-height:1.1;color:var(--ink)}
+.target-tile small{display:block;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-top:3px;letter-spacing:.5px}
+body.dark-mode .target-tile{background:#0d1322;border-color:#263252}
+body.dark-mode .target-tile strong{color:#fbbf24}
+.set-field-lbl{display:none;font-size:10px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:4px;letter-spacing:.4px}
+.prog-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.prog-tab{padding:8px 12px;border-radius:11px;font-size:12px;font-weight:800;background:#eef1f7;color:#334155;border:1px solid var(--line)}
+.prog-tab.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+body.dark-mode .prog-tab{background:#182136;color:#cbd5e1;border-color:#2a3759}
+body.dark-mode .prog-tab.active{background:#f5b942;color:#090d16;border-color:#f5b942}
+.prog-switch-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.prog-switch-pill{padding:6px 12px;border-radius:20px;font-size:12px;font-weight:800;background:#ffffff16;color:#e2e8f0;border:1px solid #ffffff2b}
+.prog-switch-pill.active{background:#f5b942;color:#090d16;border-color:#fbbf24}
+.picked-order-item{border:1px solid var(--line);border-radius:13px;padding:10px;margin:7px 0;background:#f8fafc}
+body.dark-mode .picked-order-item{background:#0d1322;border-color:#263252}
 .set-prev-hint{font-size:10px;color:#64748b;font-weight:700;margin-top:3px;display:block}
 .coach-note-box{background:#fff1f2;border:1px solid #fecdd3;border-left:4px solid #e11d48;color:#9f1239;border-radius:12px;padding:10px 13px;margin:10px 0;font-size:13px;font-weight:700}
 .ex-nav-strip{display:flex;gap:6px;overflow-x:auto;padding:6px 2px 10px;margin:6px 0;-webkit-overflow-scrolling:touch}
@@ -141,8 +158,8 @@ body.dark-mode .delta-badge.down{background:#332209;color:#fcd34d}
 .exercise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.exercise-card{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}.exercise-card:hover{transform:translateY(-2px);box-shadow:0 16px 38px #17234a17}.exercise-img{height:190px;background:#f8fafc;display:grid;place-items:center;color:#7a87b7;font-size:35px;overflow:hidden;position:relative;border-bottom:1px solid var(--line)}.exercise-img img{width:100%;height:100%;object-fit:cover;transition:opacity .2s}.exercise-img .photo-tag{position:absolute;bottom:8px;left:8px;background:#111a3acc;backdrop-filter:blur(4px);color:white;padding:4px 8px;border-radius:7px;font-size:10px;font-weight:700;pointer-events:none}.exercise-img .phase-btn{position:absolute;bottom:8px;right:8px;background:#ffffffeb;color:#111a3a;border:1px solid #cbd5e1;padding:4px 9px;border-radius:8px;font-size:11px;font-weight:700;box-shadow:0 2px 8px #0002;cursor:pointer}.exercise-img .phase-btn:hover{background:#5267f2;color:#fff;border-color:#5267f2}.exercise-body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}.exercise-body h3{font-size:16px;margin:0}.exercise-body p{font-size:12px;line-height:1.45;color:var(--muted);margin:0}.exercise-actions{display:flex;gap:7px;margin-top:auto;padding-top:5px}.exercise-actions button{flex:1}
 .machine-row{display:flex;gap:12px;align-items:center;border:1px solid var(--line);padding:10px;border-radius:13px;background:#fff;margin:8px 0}.machine-row img{width:78px;height:66px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}.machine-row .placeholder{width:78px;height:66px;display:grid;place-items:center;background:#eef1ff;border-radius:10px;font-size:24px}
 .work-card{padding:0;overflow:hidden}.work-photo{height:260px;background:#f8fafc;display:grid;place-items:center;overflow:hidden;position:relative;border-bottom:1px solid var(--line)}.work-photo img{width:100%;height:100%;object-fit:contain;background:#f8fafc}.work-photo .photo-tag{position:absolute;bottom:10px;left:10px;background:#111a3acc;color:white;padding:5px 9px;border-radius:8px;font-size:11px;font-weight:700}.work-photo .phase-btn{position:absolute;bottom:10px;right:10px;background:#ffffffeb;color:#111a3a;border:1px solid #cbd5e1;padding:6px 11px;border-radius:9px;font-size:12px;font-weight:700;cursor:pointer}.work-content{padding:20px}
-.sethead{display:grid;grid-template-columns:42px 1fr 1fr 165px;gap:8px;padding:0 0 6px;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line)}
-.setline{display:grid;grid-template-columns:42px 1fr 1fr 165px;gap:8px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--line);border-radius:12px;transition:background .2s}.setline:last-child{border-bottom:0}.setline.active-set{background:#eef4ff;border:1px solid #93afff;padding:10px 8px;margin:4px 0}.setline.done-set{background:#f7fcf9}.setnum{width:32px;height:32px;border-radius:10px;background:#edf0ff;color:#4658d0;display:grid;place-items:center;font-weight:800}.setline.active-set .setnum{background:var(--blue);color:#fff}.setline.done-set .setnum{background:var(--green);color:#fff}.setline input{padding:9px;font-weight:600}
+.sethead{display:grid;grid-template-columns:38px 1.2fr 1.05fr 165px;gap:10px;padding:0 0 6px;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line)}
+.setline{display:grid;grid-template-columns:38px 1.2fr 1.05fr 165px;gap:10px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--line);border-radius:12px;transition:background .2s}.setline:last-child{border-bottom:0}.setline.active-set{background:#eef4ff;border:1px solid #93afff;padding:10px 8px;margin:4px 0}.setline.done-set{background:#f7fcf9}.setnum{width:32px;height:32px;border-radius:10px;background:#edf0ff;color:#4658d0;display:grid;place-items:center;font-weight:800}.setline.active-set .setnum{background:var(--blue);color:#fff}.setline.done-set .setnum{background:var(--green);color:#fff}.setline input{padding:9px;font-weight:700}
 .timerbox{border-radius:16px;background:linear-gradient(120deg,#141f47,#344da8);color:white;padding:18px;text-align:center;margin:14px 0;box-shadow:0 12px 28px #1e2f6f33}.timerbox strong{font-size:42px;display:block;font-variant-numeric:tabular-nums;margin:4px 0}.timerbox small{color:#d4ddff;font-weight:700;letter-spacing:.6px}.progressbar{height:8px;border-radius:20px;background:#e9edf6;overflow:hidden}.progressbar span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));width:0;transition:width .3s}
 /* Stili Scheda 1RM & Programmi (isp. PDF) */
 .rm-sheet{background:linear-gradient(180deg,#eaf0f8,#f5f8fc);border:1px solid #cfdbe8;border-radius:20px;padding:20px;margin-bottom:18px}
@@ -161,7 +178,7 @@ body.dark-mode .delta-badge.down{background:#332209;color:#fcd34d}
 .dual-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.dual-photos figure{margin:0;background:#f8fafc;border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}.dual-photos img{width:100%;height:200px;object-fit:cover;display:block}.dual-photos figcaption{padding:6px 10px;font-size:11px;font-weight:700;color:var(--muted);text-align:center;background:#fff;border-top:1px solid var(--line)}
 .mobilebar{display:none}.hidden{display:none!important}.notice{background:#fff8e8;border:1px solid #f6e2b6;color:#77530c;border-radius:13px;padding:12px;font-size:12px;line-height:1.45}
 @media(max-width:1100px){.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.rm-prog-grid,.day-cards{grid-template-columns:1fr}}
-@media(max-width:760px){.sidebar{display:none}.main{margin:0;padding:17px 14px 95px}.topbar{margin-bottom:17px}.topbar h1{font-size:22px}.online{display:none}.mobilebar{display:grid;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);grid-template-columns:repeat(6,1fr);padding:5px 2px calc(5px + env(safe-area-inset-bottom));z-index:20;box-shadow:0 -5px 18px #17234a0a}.mobilebar button{background:transparent;color:#65708a;padding:6px 1px;border-radius:9px;font-size:10px}.mobilebar button.active{color:var(--blue);background:#f0f2ff}.mobilebar span{display:block;font-size:17px;margin-bottom:2px}.grid-2,.grid-3,.day-cards{grid-template-columns:1fr}.exercise-grid{grid-template-columns:1fr 1fr;gap:9px}.exercise-img{height:135px}.exercise-body{padding:10px}.exercise-body h3{font-size:14px}.exercise-body p{font-size:11px}.exercise-actions{flex-direction:column}.filters{grid-template-columns:1fr}.hero{padding:20px}.hero h2{font-size:21px}.card{padding:15px}.sethead{grid-template-columns:28px 1.35fr 0.7fr 112px;gap:5px}.setline{grid-template-columns:28px 1.35fr 0.7fr 112px;gap:5px}.setline input{padding:7px 4px;font-size:13px}.kg-stepper button{padding:6px 7px;min-width:26px;font-size:13px}.work-photo{height:200px}.dual-photos{grid-template-columns:1fr}}
+@media(max-width:760px){.sidebar{display:none}.main{margin:0;padding:17px 14px 95px}.topbar{margin-bottom:17px}.topbar h1{font-size:22px}.online{display:none}.mobilebar{display:grid;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);grid-template-columns:repeat(6,1fr);padding:5px 2px calc(5px + env(safe-area-inset-bottom));z-index:20;box-shadow:0 -5px 18px #17234a0a}.mobilebar button{background:transparent;color:#65708a;padding:6px 1px;border-radius:9px;font-size:10px}.mobilebar button.active{color:var(--blue);background:#f0f2ff}.mobilebar span{display:block;font-size:17px;margin-bottom:2px}.grid-2,.grid-3,.day-cards{grid-template-columns:1fr}.exercise-grid{grid-template-columns:1fr 1fr;gap:9px}.exercise-img{height:135px}.exercise-body{padding:10px}.exercise-body h3{font-size:14px}.exercise-body p{font-size:11px}.exercise-actions{flex-direction:column}.filters{grid-template-columns:1fr}.hero{padding:20px}.hero h2{font-size:21px}.card{padding:15px}.work-content{padding:14px}.sethead{display:none}.set-field-lbl{display:block}.setline{grid-template-columns:30px minmax(0,1fr) minmax(0,1fr);gap:8px;padding:11px 10px;margin:8px 0;border:1px solid var(--line);border-radius:14px}.setline .set-action-cell{grid-column:1 / -1;display:flex}.setline .set-action-cell > *{width:100%;justify-content:center;padding:10px 12px;font-size:13px}.setline input{padding:8px 4px;font-size:15px;min-width:0}.kg-stepper button{padding:7px 8px;min-width:28px;font-size:14px}.work-photo{height:200px}.dual-photos{grid-template-columns:1fr}.target-tile strong{font-size:21px}}
 .photo-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;min-height:130px;padding:18px;color:#64748b;font-size:13px;font-weight:700;background:linear-gradient(135deg,#edf2f7,#dce5ef);border-radius:12px}
 </style></head>
 <body>
@@ -251,13 +268,13 @@ body.dark-mode .delta-badge.down{background:#332209;color:#fcd34d}
    <div class="card stat"><div class="stat-icon"><svg><use href="#ico-cronos"/></svg></div><div><strong id="statMinutes">0</strong><small>Minuti allenati</small></div></div>
   </div>
   <div class="grid grid-2" style="margin-top:16px"><div class="card"><div class="section-head" style="margin-top:0"><h2>La tua scheda attiva</h2><button class="btn-soft btn-small" onclick="go('plans')">Gestisci</button></div><div id="activePlanBox"></div></div><div class="card"><div class="section-head" style="margin-top:0"><h2>Ultimo allenamento</h2><button class="btn-soft btn-small" onclick="go('progress')">Progressi</button></div><div id="lastWorkout"></div></div></div>
-  <div class="section-head"><h2>Accesso rapido · Pantheon</h2></div><div class="grid grid-4"><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-hermes"/></svg></span> Cardio & Bici · Ermes</h3><p class="muted small">Cyclette, bici recumbent, spinning, tapis roulant, ellittica, vogatore, stairmaster e funi.</p><button class="btn-soft" onclick="openZoneQuick('Cardio')">Esplora Cardio</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-poseidon"/></svg></span> Massimali 1RM · Poseidone</h3><p class="muted small">Inserisci carico e ripetizioni: calcola 1RM e i pesi per Forza, Ipertrofia e Resistenza.</p><button class="btn-soft" onclick="go('maxes')">Apri Scheda 1RM</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-apollo"/></svg></span> Posturali & Stretching · Apollo</h3><p class="muted small">35 esercizi specifici per postura, schiena, cervicale, psoas e mobilità.</p><button class="btn-soft" onclick="openZoneQuick('Posturale')">Esplora Posturali</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-hephaestus"/></svg></span> Forgia Scheda · Efesto</h3><p class="muted small">Imposta serie, ripetizioni o applica direttamente i carichi 1RM.</p><button class="btn-soft" onclick="newPlan()">Nuova scheda</button></div></div>
+  <div class="section-head"><h2>Accesso rapido · Pantheon</h2></div><div class="grid grid-4"><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-hermes"/></svg></span> Cardio & Bici · Ermes</h3><p class="muted small">Cyclette, bici recumbent, spinning, tapis roulant, ellittica, vogatore, stairmaster e funi.</p><button class="btn-soft" onclick="openZoneQuick('Cardio')">Esplora Cardio</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-poseidon"/></svg></span> Massimali 1RM · Poseidone</h3><p class="muted small">Inserisci carico e ripetizioni: calcola 1RM e i pesi per Forza, Ipertrofia e Resistenza.</p><button class="btn-soft" onclick="go('maxes')">Apri Scheda 1RM</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-apollo"/></svg></span> Posturali & Stretching · Apollo</h3><p class="muted small">35 esercizi specifici per postura, schiena, cervicale, psoas e mobilità.</p><button class="btn-soft" onclick="openZoneQuick('Posturale')">Esplora Posturali</button></div><div class="card"><h3><span class="olymp-ico olymp-gold"><svg><use href="#ico-hephaestus"/></svg></span> Forgia Programma · Efesto</h3><p class="muted small">Crea una nuova scheda su 2–6 giorni (es. 3 giorni) oppure un allenamento singolo con i carichi 1RM.</p><div class="row"><button class="btn-green btn-small" onclick="openProgramBuilder()">＋ Programma 2–6 gg</button><button class="btn-soft btn-small" onclick="newPlan()">Singolo giorno</button></div></div></div>
  </section>
  <section id="catalog" class="page">
   <div class="card"><p class="muted small" style="margin-top:0">Catalogo completo organizzato per distretto muscolare, <b>Cardio & Bici</b>, <b>Posturale</b> e <b>Stretching</b>. Ogni scheda include le foto reali (premi <b>⇄ Fase 2</b> sulla foto per vedere il movimento finale, oppure apri <b>Dettagli</b> per vedere entrambe le fasi e il calcolo 1RM).</p><div class="filters"><input id="catSearch" placeholder="⌕ Cerca esercizio, bici, cyclette, tapis roulant, postura, muscolo, attrezzo…" oninput="renderCatalog()"><select id="catZone" onchange="renderCatalog()"><option value="">Tutti i gruppi (Pesi, Cardio & Bici, Posturale, Stretching)</option></select><select id="catTool" onchange="renderCatalog()"><option value="">Tutte le attrezzature</option></select></div></div>
   <div class="section-head"><h2 id="catalogCount">Esercizi</h2><span class="muted small">Clicca su ⇄ Fase 2 per vedere l'esecuzione o su Dettagli</span></div><div class="exercise-grid" id="catalogGrid"></div>
  </section>
- <section id="plans" class="page"><div class="section-head" style="margin-top:0"><div><h2>Le tue schede</h2><p class="muted small">Sincronizzate automaticamente in Cloud tra PC e telefono. Serie, ripetizioni e recuperi sono già pronti quando avvii l'allenamento.</p></div><div class="row"><button class="btn-soft btn-small" onclick="restoreImperiumPlans()"><span class="olymp-ico"><svg><use href="#ico-temple"/></svg></span> Ripristina Scheda 3 Giorni</button><button onclick="newPlan()">＋ Nuova scheda</button></div></div><div id="imperiumHubPlans"></div><div id="plansList"></div></section>
+ <section id="plans" class="page"><div class="section-head" style="margin-top:0"><div><h2>I tuoi programmi e schede</h2><p class="muted small">Crea programmi completi su più giorni (2–6 giorni) o schede singole, sincronizzati automaticamente in Cloud tra PC e smartphone.</p></div><div class="row"><button class="btn-green" onclick="openProgramBuilder()"><span class="olymp-ico"><svg><use href="#ico-hephaestus"/></svg></span> ＋ Nuovo Programma Multi-Giorno</button><button class="btn-soft btn-small" onclick="newPlan()">＋ Singolo giorno</button><button class="btn-light btn-small" onclick="restoreImperiumPlans()" title="Ripristina la scheda Imperium 3 giorni"><span class="olymp-ico"><svg><use href="#ico-temple"/></svg></span> Imperium 3gg</button></div></div><div id="imperiumHubPlans"></div><div id="plansList"></div></section>
  <section id="workout" class="page"><div id="workoutRoot"></div></section>
 
  <!-- NUOVA SEZIONE SCHEDA 1RM • PROGRAMMI DI ALLENAMENTO -->
@@ -899,7 +916,12 @@ function buildImperiumPlans(){
     });
     return {
       id: d.id,
+      programId: 'prog-imperium',
+      programName: 'Scheda Imperium — Massa Muscolare',
+      programGoal: '3 giorni a settimana · Obiettivo massa muscolare',
       dayNumber: d.dayNumber,
+      dayTitle: d.dayNumber===1 ? 'Dorso, Bicipiti & Addome' : d.dayNumber===2 ? 'Gambe, Spalle & Addome' : 'Petto, Tricipiti & Addome',
+      dayDeity: d.dayNumber===1 ? 'poseidon' : d.dayNumber===2 ? 'zeus' : 'ares',
       group: d.group,
       name: d.name,
       description: d.description,
@@ -1000,7 +1022,7 @@ const CLOUD_URL='https://firestore.googleapis.com/v1/projects/apollo-evens-2be21
 
 let db=loadDB(),currentPage='home',deferredInstall=null,workState=loadWorkState(),timerHandle=null,restSecondsLeft=0,restNextIdx=0,restEndAt=0,lastTickSecond=-1;
 
-function blankDB(){return {plans:[],activePlan:null,custom:[],history:[],measurements:[],maxes:{},exerciseNotes:{},exerciseRpe:{},seededImperiumV1:false,settings:{rest:60,unit:'kg',sound:true,theme:'light'},updatedAt:0}}
+function blankDB(){return {plans:[],activePlan:null,activeProgram:null,custom:[],history:[],measurements:[],maxes:{},exerciseNotes:{},exerciseRpe:{},seededImperiumV1:false,settings:{rest:60,unit:'kg',sound:true,theme:'light'},updatedAt:0}}
 function loadDB(){
   try{
     let fresh=localStorage.getItem(KEY);
@@ -1108,27 +1130,70 @@ function getWeekStartTimestamp(){
   return d.getTime();
 }
 
-function getWeeklyImperiumStats(){
+const DEITY_LIST = [
+  { id: 'poseidon', label: 'Poseidone' },
+  { id: 'zeus', label: 'Zeus' },
+  { id: 'ares', label: 'Ares' },
+  { id: 'athena', label: 'Atena' },
+  { id: 'hermes', label: 'Ermes' },
+  { id: 'apollo', label: 'Apollo' }
+];
+function deityLabel(id){ return DEITY_LIST.find(d => d.id === id)?.label || 'Olimpo'; }
+function defaultDeityForDay(dayNum){ return DEITY_LIST[(dayNum - 1) % DEITY_LIST.length].id; }
+
+function planProgramId(p){
+  if(!p) return '';
+  if(p.programId) return p.programId;
+  if(p.id && p.id.startsWith('plan-imperium-g')) return 'prog-imperium';
+  if(p.group === 'Scheda Imperium 3 Giorni') return 'prog-imperium';
+  return '';
+}
+
+function getPrograms(){
+  const map = new Map();
+  (db.plans || []).forEach(p => {
+    const pid = planProgramId(p);
+    if(!pid) return;
+    if(!map.has(pid)){
+      map.set(pid, {
+        id: pid,
+        name: p.programName || (pid === 'prog-imperium' ? 'Scheda Imperium — Massa Muscolare' : (p.group || p.name)),
+        goal: p.programGoal || (pid === 'prog-imperium' ? '3 giorni a settimana · Obiettivo massa muscolare' : ''),
+        days: []
+      });
+    }
+    const dayNum = p.dayNumber || (p.id === 'plan-imperium-g1' ? 1 : p.id === 'plan-imperium-g2' ? 2 : p.id === 'plan-imperium-g3' ? 3 : map.get(pid).days.length + 1);
+    const focus = p.dayTitle || (p.id === 'plan-imperium-g1' ? 'Dorso, Bicipiti & Addome' : p.id === 'plan-imperium-g2' ? 'Gambe, Spalle & Addome' : p.id === 'plan-imperium-g3' ? 'Petto, Tricipiti & Addome' : (p.description || p.name));
+    const deity = p.dayDeity || defaultDeityForDay(dayNum);
+    map.get(pid).days.push({ plan: p, dayNumber: dayNum, dayTitle: focus, dayDeity: deity });
+  });
+  const list = Array.from(map.values()).map(pr => {
+    pr.days.sort((a,b) => a.dayNumber - b.dayNumber);
+    return pr;
+  });
+  return list;
+}
+
+function getWeeklyProgramStats(program){
   const weekStart = getWeekStartTimestamp();
-  const dayIds = ['plan-imperium-g1','plan-imperium-g2','plan-imperium-g3'];
   const dayStatus = {};
   let completedDays = 0;
   let completedExercises = 0;
   let totalExercises = 0;
-  dayIds.forEach(pid => {
-    const plan = db.plans.find(p => p.id === pid);
-    const total = plan ? plan.ids.length : 10;
+  program.days.forEach(d => {
+    const plan = d.plan;
+    const total = plan.ids.length;
     totalExercises += total;
     const weekLogs = (db.history || []).filter(h => {
       const t = new Date(h.date).getTime();
       if(t < weekStart) return false;
-      return h.planId === pid || (plan && h.plan === plan.name);
+      return h.planId === plan.id || h.plan === plan.name;
     });
-    const doneCount = weekLogs.length ? total : 0;
-    if(weekLogs.length) completedDays++;
-    completedExercises += doneCount;
-    dayStatus[pid] = {
-      exists: Boolean(plan),
+    if(weekLogs.length){
+      completedDays++;
+      completedExercises += total;
+    }
+    dayStatus[plan.id] = {
       plan,
       doneThisWeek: weekLogs.length > 0,
       lastDate: weekLogs.at(-1)?.date || '',
@@ -1138,42 +1203,121 @@ function getWeeklyImperiumStats(){
   return { dayStatus, completedDays, completedExercises, totalExercises };
 }
 
+function switchActiveProgram(programId){
+  const progs = getPrograms();
+  const pr = progs.find(x => x.id === programId);
+  if(!pr) return;
+  db.activeProgram = programId;
+  if(!pr.days.some(d => d.plan.id === db.activePlan) && pr.days[0]){
+    db.activePlan = pr.days[0].plan.id;
+  }
+  persist();
+  renderAll();
+  toast(`🏛️ Programma attivo: ${pr.name}`);
+}
+
+function duplicateProgram(programId){
+  const pr = getPrograms().find(x => x.id === programId);
+  if(!pr) return;
+  const newProgId = 'prog-' + Date.now();
+  const newName = pr.name + ' (Copia)';
+  pr.days.forEach((d, idx) => {
+    const clonedCfg = JSON.parse(JSON.stringify(d.plan.exerciseConfig || {}));
+    const dayNum = idx + 1;
+    db.plans.push({
+      id: `${newProgId}-g${dayNum}`,
+      programId: newProgId,
+      programName: newName,
+      programGoal: pr.goal || `${pr.days.length} giorni a settimana`,
+      dayNumber: dayNum,
+      dayTitle: d.dayTitle,
+      dayDeity: d.dayDeity,
+      group: newName,
+      name: `${newName} — Giorno ${dayNum} (${d.dayTitle})`,
+      description: `${pr.goal || `${pr.days.length} giorni`} · Giorno ${dayNum}/${pr.days.length}: ${d.dayTitle}`,
+      ids: [...d.plan.ids],
+      exerciseConfig: clonedCfg
+    });
+  });
+  db.activeProgram = newProgId;
+  db.activePlan = `${newProgId}-g1`;
+  persist();
+  renderAll();
+  toast('📋 Programma duplicato! Ora puoi modificarlo liberamente.');
+  openProgramBuilder(newProgId);
+}
+
+function deleteProgram(programId){
+  const pr = getPrograms().find(x => x.id === programId);
+  if(!pr) return;
+  if(!confirm(`Eliminare l'intero programma "${pr.name}" (${pr.days.length} giorni)? Lo storico allenamenti resterà salvo.`)) return;
+  const idsToRemove = new Set(pr.days.map(d => d.plan.id));
+  db.plans = db.plans.filter(p => !idsToRemove.has(p.id));
+  if(idsToRemove.has(db.activePlan)) db.activePlan = db.plans[0]?.id || null;
+  if(db.activeProgram === programId){
+    const remaining = getPrograms();
+    db.activeProgram = remaining[0]?.id || null;
+  }
+  persist();
+  closeModal();
+  renderAll();
+  toast('Programma eliminato');
+}
+
 function renderImperiumHubHtml(){
-  const stats = getWeeklyImperiumStats();
-  const days = [
-    { id: 'plan-imperium-g1', label: 'GIORNO 1', deity: 'Poseidone', focus: 'Dorso, Bicipiti & Addome', icon: 'poseidon' },
-    { id: 'plan-imperium-g2', label: 'GIORNO 2', deity: 'Zeus', focus: 'Gambe, Spalle & Addome', icon: 'zeus' },
-    { id: 'plan-imperium-g3', label: 'GIORNO 3', deity: 'Ares', focus: 'Petto, Tricipiti & Addome', icon: 'ares' }
-  ];
-  const anyExists = days.some(d => stats.dayStatus[d.id]?.exists);
-  if(!anyExists) return '';
+  const progs = getPrograms();
+  if(!progs.length){
+    return `
+      <div class="imperium-hub">
+        <div class="row" style="justify-content:space-between;align-items:center;gap:12px">
+          <div>
+            <span class="eyebrow" style="color:#fbbf24">${olympIco('olympus-crest','olymp-gold')} PROGRAMMI MULTI-GIORNO</span>
+            <h3>Crea il tuo programma su 2–6 giorni</h3>
+            <div class="small muted">Organizza la tua settimana (es. Giorno 1, Giorno 2, Giorno 3) con progressione automatica dei giorni e dei carichi.</div>
+          </div>
+          <button class="btn-green" onclick="openProgramBuilder()">＋ Crea Programma</button>
+        </div>
+      </div>`;
+  }
+  const activeProg = progs.find(x => x.id === db.activeProgram)
+    || progs.find(x => x.days.some(d => d.plan.id === db.activePlan))
+    || progs[0];
+  const stats = getWeeklyProgramStats(activeProg);
+  const switcherHtml = progs.length > 1 ? `
+    <div class="prog-switch-bar">
+      ${progs.map(pr => `<button type="button" class="prog-switch-pill ${pr.id===activeProg.id?'active':''}" onclick="switchActiveProgram('${esc(pr.id)}')">${esc(pr.name)} (${pr.days.length}gg)</button>`).join('')}
+    </div>` : '';
+  const colsStyle = activeProg.days.length === 2 ? 'grid-template-columns:repeat(2,minmax(0,1fr))' : (activeProg.days.length >= 4 ? 'grid-template-columns:repeat(auto-fit,minmax(220px,1fr))' : '');
   return `
     <div class="imperium-hub">
+      ${switcherHtml}
       <div class="row" style="justify-content:space-between;align-items:flex-start;gap:12px">
         <div>
-          <span class="eyebrow" style="color:#fbbf24">${olympIco('olympus-crest','olymp-gold')} PROGRAMMA ATTIVO · 3 GIORNI A SETTIMANA</span>
-          <h3>Scheda Imperium — Massa Muscolare (3 Giorni)</h3>
-          <div class="small muted">${stats.completedExercises}/${stats.totalExercises} esercizi completati questa settimana · <b>${stats.completedDays}/3 giorni completati</b></div>
+          <span class="eyebrow" style="color:#fbbf24">${olympIco('olympus-crest','olymp-gold')} PROGRAMMA ATTIVO · ${activeProg.days.length} GIORNI A SETTIMANA</span>
+          <h3>${esc(activeProg.name)} (${activeProg.days.length} Giorni)</h3>
+          <div class="small muted">${activeProg.goal ? esc(activeProg.goal) + ' · ' : ''}${stats.completedExercises}/${stats.totalExercises} esercizi questa settimana · <b>${stats.completedDays}/${activeProg.days.length} giorni completati</b></div>
         </div>
         <div class="row">
-          <button class="btn-small" style="background:#ffffff22;color:#fff;border:1px solid #ffffff38" onclick="toggleSound()">${db.settings.sound!==false?'🔊 Bip acceso':'🔇 Bip spento'}</button>
+          <button class="btn-small" style="background:#ffffff22;color:#fff;border:1px solid #ffffff38" onclick="openProgramBuilder()" title="Crea un nuovo programma su 2–6 giorni">＋ Nuovo</button>
+          <button class="btn-small" style="background:#ffffff22;color:#fff;border:1px solid #ffffff38" onclick="openProgramBuilder('${esc(activeProg.id)}')" title="Modifica giorni ed esercizi di questo programma">✏️ Modifica</button>
+          <button class="btn-small" style="background:#ffffff22;color:#fff;border:1px solid #ffffff38" onclick="duplicateProgram('${esc(activeProg.id)}')" title="Duplica questo programma per creare una nuova versione">📋 Duplica</button>
+          <button class="btn-small" style="background:#ffffff22;color:#fff;border:1px solid #ffffff38" onclick="toggleSound()">${db.settings.sound!==false?'🔊 Suono ON':'🔇 Muto'}</button>
         </div>
       </div>
-      <div class="day-cards">
-        ${days.map(d => {
-          const st = stats.dayStatus[d.id];
-          if(!st?.exists) return '';
-          const isActive = db.activePlan === d.id;
+      <div class="day-cards" style="${colsStyle}">
+        ${activeProg.days.map(d => {
+          const st = stats.dayStatus[d.plan.id];
+          const isActive = db.activePlan === d.plan.id;
           return `
             <div class="day-card ${isActive?'active-day':''} ${st.doneThisWeek?'done-day':''}">
               <div class="day-card-head">
-                <span class="day-card-title">${olympIco(d.icon,'olymp-gold')} ${d.label} <span class="small muted" style="font-weight:700">· ${d.deity}</span></span>
+                <span class="day-card-title">${olympIco(d.dayDeity,'olymp-gold')} GIORNO ${d.dayNumber} <span class="small muted" style="font-weight:700">· ${deityLabel(d.dayDeity)}</span></span>
                 ${st.doneThisWeek ? '<span class="pill green">✓ Fatto</span>' : (isActive ? '<span class="pill orange">PROSSIMO</span>' : `<span class="small muted">${st.total} es.</span>`)}
               </div>
-              <div class="day-card-sub">${d.focus}${st.lastDate ? `<br><span style="color:#86efac">Ultimo: ${dateFmt(st.lastDate)}</span>` : ''}</div>
+              <div class="day-card-sub">${esc(d.dayTitle)}${st.lastDate ? `<br><span style="color:#86efac">Ultimo: ${dateFmt(st.lastDate)}</span>` : ''}</div>
               <div class="row" style="margin-top:auto;padding-top:4px">
-                <button class="btn-green btn-small" style="flex:1" onclick="beginWorkout('${d.id}')">▶ Avvia ${d.label}</button>
-                <button class="btn-small" style="background:#ffffff1f;color:#fff" onclick="printPlan('${d.id}')" title="Stampa o salva PDF">🖨️</button>
+                <button class="btn-green btn-small" style="flex:1" onclick="beginWorkout('${esc(d.plan.id)}')">▶ Avvia Giorno ${d.dayNumber}</button>
+                <button class="btn-small" style="background:#ffffff1f;color:#fff" onclick="printPlan('${esc(d.plan.id)}')" title="Stampa o salva PDF">🖨️</button>
               </div>
             </div>
           `;
@@ -1181,6 +1325,283 @@ function renderImperiumHubHtml(){
       </div>
     </div>
   `;
+}
+
+// --- EDITOR PROGRAMMI MULTI-GIORNO (2-6 GIORNI) ---
+let progBuilder = null;
+
+function openProgramBuilder(programId=''){
+  const existing = programId ? getPrograms().find(x => x.id === programId) : null;
+  if(existing){
+    progBuilder = {
+      programId: existing.id,
+      name: existing.name,
+      goal: existing.goal || `${existing.days.length} giorni a settimana`,
+      activeDay: 0,
+      days: existing.days.map(d => ({
+        planId: d.plan.id,
+        dayTitle: d.dayTitle,
+        dayDeity: d.dayDeity,
+        ids: [...d.plan.ids],
+        config: JSON.parse(JSON.stringify(d.plan.exerciseConfig || {}))
+      }))
+    };
+  } else {
+    progBuilder = {
+      programId: '',
+      name: '',
+      goal: '3 giorni a settimana · Massa muscolare',
+      activeDay: 0,
+      days: [
+        { planId: '', dayTitle: 'Dorso, Bicipiti & Addome', dayDeity: 'poseidon', ids: [], config: {} },
+        { planId: '', dayTitle: 'Gambe, Spalle & Addome', dayDeity: 'zeus', ids: [], config: {} },
+        { planId: '', dayTitle: 'Petto, Tricipiti & Addome', dayDeity: 'ares', ids: [], config: {} }
+      ]
+    };
+  }
+  renderProgramBuilderModal();
+}
+
+function setProgramDayCount(n){
+  if(!progBuilder) return;
+  n = Math.max(2, Math.min(6, n));
+  if(n < progBuilder.days.length){
+    const removedHasEx = progBuilder.days.slice(n).some(d => d.ids.length > 0);
+    if(removedHasEx && !confirm(`Ridurre a ${n} giorni rimuoverà gli esercizi dei giorni successivi. Continuare?`)) return;
+    progBuilder.days = progBuilder.days.slice(0, n);
+    if(progBuilder.activeDay >= n) progBuilder.activeDay = n - 1;
+  } else {
+    while(progBuilder.days.length < n){
+      const num = progBuilder.days.length + 1;
+      progBuilder.days.push({ planId: '', dayTitle: `Allenamento Giorno ${num}`, dayDeity: defaultDeityForDay(num), ids: [], config: {} });
+    }
+  }
+  renderProgramBuilderModal();
+}
+
+function selectProgramBuilderDay(idx){
+  if(!progBuilder) return;
+  progBuilder.activeDay = idx;
+  renderProgramBuilderModal();
+}
+
+function progCfgFor(day, exId){
+  const ex = getExercise(exId);
+  const c = (day.config || {})[exId] || {};
+  return {
+    sets: Math.max(1, Math.min(20, cleanNumber(c.sets ?? ex?.sets, 3))),
+    reps: String(cleanNumber(c.reps ?? ex?.reps, 10)),
+    kg: c.kg !== undefined ? String(c.kg) : '',
+    rest: cleanRest(c.rest ?? ex?.rest ?? db.settings.rest, 90),
+    note: c.note || '',
+    goal: c.goal || ''
+  };
+}
+
+function toggleProgExercise(exId, on){
+  if(!progBuilder) return;
+  const day = progBuilder.days[progBuilder.activeDay];
+  if(on){
+    if(!day.ids.includes(exId)) day.ids.push(exId);
+    if(!day.config[exId]) day.config[exId] = progCfgFor(day, exId);
+  } else {
+    day.ids = day.ids.filter(id => id !== exId);
+  }
+  renderProgramBuilderModal(true);
+}
+
+function moveProgExercise(idx, dir){
+  if(!progBuilder) return;
+  const day = progBuilder.days[progBuilder.activeDay];
+  const next = idx + dir;
+  if(next < 0 || next >= day.ids.length) return;
+  [day.ids[idx], day.ids[next]] = [day.ids[next], day.ids[idx]];
+  renderProgramBuilderModal(true);
+}
+
+function setProgExerciseCfg(exId, key, val){
+  if(!progBuilder) return;
+  const day = progBuilder.days[progBuilder.activeDay];
+  if(!day.config[exId]) day.config[exId] = progCfgFor(day, exId);
+  if(key === 'sets') day.config[exId].sets = Math.max(1, Math.min(20, parseInt(val,10) || 3));
+  else if(key === 'reps') day.config[exId].reps = String(cleanNumber(val, 10));
+  else if(key === 'kg') day.config[exId].kg = String(val ?? '');
+  else if(key === 'rest') day.config[exId].rest = cleanRest(val, 90);
+  else if(key === 'note') day.config[exId].note = String(val ?? '');
+}
+
+function applyProgExerciseGoal(exId, goal){
+  if(!progBuilder) return;
+  const day = progBuilder.days[progBuilder.activeDay];
+  const rec = getBestRMRecord(exId);
+  const cfg = progCfgFor(day, exId);
+  cfg.goal = goal;
+  if(goal === 'forza'){ cfg.sets = 4; cfg.reps = '4'; cfg.rest = 180; if(rec) cfg.kg = String(rec.forza.target); }
+  else if(goal === 'ipertrofia'){ cfg.sets = 4; cfg.reps = '10'; cfg.rest = 90; if(rec) cfg.kg = String(rec.ipertrofia.target); }
+  else if(goal === 'resistenza'){ cfg.sets = 3; cfg.reps = '15'; cfg.rest = 90; if(rec) cfg.kg = String(rec.resistenza.target); }
+  day.config[exId] = cfg;
+  renderProgramBuilderModal(true);
+  toast(rec ? `Programma ${goal.toUpperCase()} applicato (${cfg.kg} kg da 1RM)` : `Parametri ${goal.toUpperCase()} applicati`);
+}
+
+function renderProgramBuilderCatalog(){
+  if(!progBuilder) return;
+  const day = progBuilder.days[progBuilder.activeDay];
+  const zone = document.getElementById('pbZone')?.value || '';
+  const q = (document.getElementById('pbSearch')?.value || '').toLowerCase();
+  const el = document.getElementById('pbCatalogList');
+  if(!el) return;
+  const pickedSet = new Set(day.ids);
+  const list = allExercises().filter(x => (!zone || x.zone === zone) && (!q || [x.name, x.zone, x.main, x.tool].join(' ').toLowerCase().includes(q)));
+  el.innerHTML = list.map(x => {
+    const isPicked = pickedSet.has(x.id);
+    const thumb = x.image || x.remoteImage || '';
+    return `
+      <div class="machine-row" style="padding:8px 10px;margin:5px 0">
+        <input type="checkbox" ${isPicked?'checked':''} onchange="toggleProgExercise('${esc(x.id)}',this.checked)" style="width:20px;height:20px;flex:0 0 20px">
+        ${thumb ? `<img src="${esc(thumb)}" data-fb="${esc(x.remoteImage||'')}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb}" style="width:46px;height:40px;object-fit:cover;border-radius:7px">` : ''}
+        <div style="flex:1;min-width:0">
+          <b>${esc(x.name)}</b>
+          <div class="small muted">${esc(x.zone)} · ${esc(x.tool)}</div>
+        </div>
+        <button type="button" class="btn-small ${isPicked?'btn-danger':'btn-soft'}" onclick="toggleProgExercise('${esc(x.id)}',${!isPicked})">${isPicked?'Rimuovi':'＋ Aggiungi'}</button>
+      </div>`;
+  }).join('') || '<p class="muted small">Nessun esercizio trovato.</p>';
+}
+
+function renderProgramBuilderModal(keepSearch=false){
+  if(!progBuilder) return;
+  const prevZone = keepSearch ? (document.getElementById('pbZone')?.value || '') : '';
+  const prevSearch = keepSearch ? (document.getElementById('pbSearch')?.value || '') : '';
+  const day = progBuilder.days[progBuilder.activeDay];
+  const unit = esc(db.settings.unit || 'kg');
+  const zones = [...new Set(allExercises().map(x => x.zone))];
+  const pickedHtml = day.ids.length ? day.ids.map((exId, idx) => {
+    const ex = getExercise(exId);
+    if(!ex) return '';
+    const c = progCfgFor(day, exId);
+    const isStr = isStrengthZone(ex.zone);
+    const rmRec = isStr ? getBestRMRecord(exId) : null;
+    return `
+      <div class="picked-order-item">
+        <div class="row" style="justify-content:space-between;gap:6px">
+          <div><b>${String(idx+1).padStart(2,'0')}. ${esc(ex.name)}</b> <span class="small muted">(${esc(ex.zone)})</span></div>
+          <div class="row" style="gap:4px">
+            <button type="button" class="btn-light btn-small" style="padding:4px 8px" onclick="moveProgExercise(${idx},-1)" ${idx===0?'disabled':''}>↑</button>
+            <button type="button" class="btn-light btn-small" style="padding:4px 8px" onclick="moveProgExercise(${idx},1)" ${idx===day.ids.length-1?'disabled':''}>↓</button>
+            <button type="button" class="btn-danger btn-small" style="padding:4px 8px" onclick="toggleProgExercise('${esc(exId)}',false)">✕</button>
+          </div>
+        </div>
+        ${isStr ? `<div class="row" style="gap:5px;margin-top:6px">
+          <button type="button" class="btn-small ${c.goal==='forza'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyProgExerciseGoal('${esc(exId)}','forza')">⚡ Forza ${rmRec?`(${fmtKg(rmRec.forza.target)}${unit})`:''}</button>
+          <button type="button" class="btn-small ${c.goal==='ipertrofia'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyProgExerciseGoal('${esc(exId)}','ipertrofia')">🛡️ Ipertrofia ${rmRec?`(${fmtKg(rmRec.ipertrofia.target)}${unit})`:''}</button>
+          <button type="button" class="btn-small ${c.goal==='resistenza'?'btn-dark':'btn-light'}" style="padding:4px 8px;font-size:11px" onclick="applyProgExerciseGoal('${esc(exId)}','resistenza')">🪶 Resistenza ${rmRec?`(${fmtKg(rmRec.resistenza.target)}${unit})`:''}</button>
+        </div>` : ''}
+        <div class="row" style="gap:7px;margin-top:7px">
+          <label class="small">Serie <input type="number" min="1" max="20" value="${c.sets}" style="width:58px" oninput="setProgExerciseCfg('${esc(exId)}','sets',this.value)"></label>
+          <label class="small">${ex.zone==='Cardio'?'Min':'Rip.'} <input type="number" min="1" value="${esc(c.reps)}" style="width:62px" oninput="setProgExerciseCfg('${esc(exId)}','reps',this.value)"></label>
+          <label class="small">${ex.zone==='Cardio'?'Liv':'Kg'} <input type="number" min="0" step=".5" value="${esc(c.kg)}" placeholder="${ex.zone==='Cardio'?'liv':'kg'}" style="width:66px" oninput="setProgExerciseCfg('${esc(exId)}','kg',this.value)"></label>
+          <label class="small">Rec(s) <input type="number" min="0" step="15" value="${c.rest}" style="width:64px" oninput="setProgExerciseCfg('${esc(exId)}','rest',this.value)"></label>
+          <label class="small" style="flex:1;min-width:130px">Nota <input type="text" value="${esc(c.note)}" placeholder="Es. 5 minuti / presa stretta" oninput="setProgExerciseCfg('${esc(exId)}','note',this.value)"></label>
+        </div>
+      </div>`;
+  }).join('') : `<div class="empty" style="padding:16px">Nessun esercizio ancora nel <b>Giorno ${progBuilder.activeDay+1}</b>. Aggiungili dal catalogo qui sotto!</div>`;
+
+  modal(progBuilder.programId ? 'Modifica Programma Multi-Giorno' : 'Nuovo Programma Multi-Giorno (2–6 giorni)', `
+    <div class="grid grid-2">
+      <div class="field" style="margin:0">
+        <label>Nome del programma</label>
+        <input id="pbName" value="${esc(progBuilder.name)}" placeholder="Es. Scheda Autunno — Massa 3 Giorni" oninput="progBuilder.name=this.value">
+      </div>
+      <div class="field" style="margin:0">
+        <label>Obiettivo / descrizione</label>
+        <input id="pbGoal" value="${esc(progBuilder.goal)}" placeholder="Es. 3 giorni a settimana · Massa muscolare" oninput="progBuilder.goal=this.value">
+      </div>
+    </div>
+    <div class="field" style="margin-top:10px">
+      <label>Quanti giorni ha il programma?</label>
+      <div class="row">
+        ${[2,3,4,5,6].map(n => `<button type="button" class="btn-small ${progBuilder.days.length===n?'btn-dark':'btn-light'}" onclick="setProgramDayCount(${n})">${n} Giorni</button>`).join('')}
+      </div>
+    </div>
+    <div class="prog-tabs">
+      ${progBuilder.days.map((d, i) => `<button type="button" class="prog-tab ${i===progBuilder.activeDay?'active':''}" onclick="selectProgramBuilderDay(${i})">${olympIco(d.dayDeity)} GIORNO ${i+1} (${d.ids.length})</button>`).join('')}
+    </div>
+    <div class="grid grid-2" style="margin-bottom:10px">
+      <div class="field" style="margin:0">
+        <label>Focus Giorno ${progBuilder.activeDay+1}</label>
+        <input value="${esc(day.dayTitle)}" placeholder="Es. Petto, Tricipiti & Addome" oninput="progBuilder.days[${progBuilder.activeDay}].dayTitle=this.value">
+      </div>
+      <div class="field" style="margin:0">
+        <label>Icona Olimpo del Giorno ${progBuilder.activeDay+1}</label>
+        <select onchange="progBuilder.days[${progBuilder.activeDay}].dayDeity=this.value;renderProgramBuilderModal(true)">
+          ${DEITY_LIST.map(d => `<option value="${d.id}" ${day.dayDeity===d.id?'selected':''}>${d.label}</option>`).join('')}
+        </select>
+      </div>
+    </div>
+    <h3 style="margin:12px 0 6px;font-size:15px">Esercizi del Giorno ${progBuilder.activeDay+1} (${day.ids.length})</h3>
+    <div style="max-height:30vh;overflow-y:auto;padding-right:2px">${pickedHtml}</div>
+    <h3 style="margin:14px 0 6px;font-size:15px">＋ Aggiungi esercizi al Giorno ${progBuilder.activeDay+1}</h3>
+    <div class="grid grid-2" style="margin-bottom:6px">
+      <select id="pbZone" onchange="renderProgramBuilderCatalog()"><option value="">Tutti i gruppi (Pesi, Cardio & Bici, Posturale, Stretching)</option>${zones.map(z=>`<option value="${esc(z)}" ${z===prevZone?'selected':''}>${esc(z)}</option>`).join('')}</select>
+      <input id="pbSearch" value="${esc(prevSearch)}" placeholder="⌕ Cerca esercizio, bici, macchinario…" oninput="renderProgramBuilderCatalog()">
+    </div>
+    <div id="pbCatalogList" style="max-height:28vh;overflow-y:auto"></div>
+    <div class="row" style="justify-content:space-between;margin-top:14px">
+      <div>${progBuilder.programId ? `<button type="button" class="btn-danger btn-small" onclick="deleteProgram('${esc(progBuilder.programId)}')">🗑️ Elimina programma</button>` : ''}</div>
+      <div class="row">
+        <button type="button" class="btn-light" onclick="closeModal()">Annulla</button>
+        <button type="button" class="btn-green" onclick="saveProgramBuilder()">💾 Salva Programma in Cloud</button>
+      </div>
+    </div>
+  `);
+  renderProgramBuilderCatalog();
+}
+
+function saveProgramBuilder(){
+  if(!progBuilder) return;
+  const name = (progBuilder.name || '').trim();
+  if(!name) return toast('Inserisci un nome per il programma (es. Scheda Estate 3 Giorni)');
+  const emptyDayIdx = progBuilder.days.findIndex(d => d.ids.length === 0);
+  if(emptyDayIdx >= 0) return toast(`Aggiungi almeno un esercizio nel Giorno ${emptyDayIdx + 1}`);
+  const progId = progBuilder.programId || ('prog-' + Date.now());
+  const goal = (progBuilder.goal || `${progBuilder.days.length} giorni a settimana`).trim();
+
+  // Rimuovi i vecchi giorni di questo programma (se in modifica) e sostituisci con i nuovi ordinati
+  if(progBuilder.programId){
+    db.plans = db.plans.filter(p => planProgramId(p) !== progId);
+  }
+  const newDayPlans = progBuilder.days.map((d, idx) => {
+    const dayNum = idx + 1;
+    const planId = d.planId || `${progId}-g${dayNum}`;
+    const focus = (d.dayTitle || `Giorno ${dayNum}`).trim();
+    const exerciseConfig = {};
+    d.ids.forEach(exId => { exerciseConfig[exId] = progCfgFor(d, exId); });
+    return {
+      id: planId,
+      programId: progId,
+      programName: name,
+      programGoal: goal,
+      dayNumber: dayNum,
+      dayTitle: focus,
+      dayDeity: d.dayDeity || defaultDeityForDay(dayNum),
+      group: name,
+      name: `${name} — Giorno ${dayNum} (${focus})`,
+      description: `${goal} · Giorno ${dayNum}/${progBuilder.days.length}: ${focus} (${d.ids.length} esercizi)`,
+      ids: [...d.ids],
+      exerciseConfig
+    };
+  });
+  db.plans.push(...newDayPlans);
+  db.activeProgram = progId;
+  if(!newDayPlans.some(p => p.id === db.activePlan)){
+    db.activePlan = newDayPlans[0].id;
+  }
+  progBuilder = null;
+  persist();
+  closeModal();
+  renderAll();
+  toast(`🏛️ Programma "${name}" (${newDayPlans.length} giorni) salvato in Cloud!`);
 }
 
 function setCloudBadge(text, ok=true){
@@ -1259,6 +1680,7 @@ async function syncFromCloud(manual=false){
         seededImperiumV1: Boolean(remoteDB.seededImperiumV1 || db.seededImperiumV1),
         settings: Object.assign({rest:60,unit:'kg',sound:true,theme:'light'}, db.settings||{}, remoteDB.settings||{}),
         activePlan: remoteDB.activePlan || db.activePlan || mergedPlans[0]?.id || null,
+        activeProgram: remoteDB.activeProgram || db.activeProgram || null,
         updatedAt: Math.max(remoteTime, localTime)
       });
       applyTheme();
@@ -2147,6 +2569,17 @@ function adjustWorkoutWeight(delta, singleSetIndex=null){
   toast(`${delta > 0 ? '🔥 Carico aumentato' : 'Carico regolato'} a ${fmtKg(nextVal)} ${unit} sulle serie rimaste`);
 }
 
+function adjustWorkoutReps(delta, setIndex){
+  if(!workState) return;
+  const cur = workState.exercises[workState.index];
+  if(!cur || !cur.sets[setIndex]) return;
+  const s = cur.sets[setIndex];
+  const prev = cleanNumber(s.reps || s.targetReps, 10);
+  s.reps = String(Math.max(1, prev + delta));
+  persistWorkState();
+  renderWorkout();
+}
+
 function resetWeightToLast(){
   if(!workState) return;
   const cur = workState.exercises[workState.index];
@@ -2430,6 +2863,8 @@ function renderWorkout(){
     </div>
   ` : '';
 
+  const restDisplay = cur.rest === 0 ? "0'" : (cur.rest >= 60 && cur.rest % 60 === 0 ? `${cur.rest/60}'` : `${cur.rest}"`);
+  const targetRepsDisplay = String(cleanNumber(planCfg.reps ?? cur.sets[0]?.targetReps ?? ex.reps, 10));
   const personalNote = db.exerciseNotes?.[cur.id] || '';
   let done=exs.filter(x=>x.completed).length,all=exs.length,finishedSets=exs.reduce((n,x)=>n+x.sets.filter(s=>s.done).length,0),totalSets=exs.reduce((n,x)=>n+x.sets.length,0);
   root.innerHTML=`
@@ -2465,14 +2900,19 @@ function renderWorkout(){
     ${imageHtml(ex,'work-photo')}
     <div class="work-content">
       <div class="row"><span class="pill ${isCardio?'cyan':''}">${esc(ex.zone)}</span><span class="pill">${esc(ex.tool)}</span>${rmRec?`<span class="pill orange">${olympIco('poseidon')} 1RM: ${fmtKg(rmRec.oneRM)} ${unit} (Forza: ${fmtKg(rmRec.forza.target)}${unit} · Ipertrofia: ${fmtKg(rmRec.ipertrofia.target)}${unit} · Resistenza: ${fmtKg(rmRec.resistenza.target)}${unit})</span>`:''}</div>
+      <div class="target-strip">
+        <div class="target-tile"><strong>${cur.sets.length}</strong><small>Serie</small></div>
+        <div class="target-tile"><strong>${esc(targetRepsDisplay)}</strong><small>${isCardio ? 'Minuti' : 'Ripetizioni'}</small></div>
+        <div class="target-tile"><strong>${restDisplay}</strong><small>Recupero</small></div>
+      </div>
       ${coachNote ? `<div class="coach-note-box">📋 ${esc(coachNote)}</div>` : ''}
       <p class="small"><b>Muscolo:</b> ${esc(ex.main)} · <b>Secondari:</b> ${esc(ex.secondary)}</p>
       <details><summary style="cursor:pointer;font-weight:700;margin:8px 0">📖 Come si esegue · Tecnica e regolazioni</summary><p class="small">${esc(ex.how)}</p><p class="small"><b>Preparazione:</b> ${esc(ex.setup)}</p><p class="small"><b>Errori da evitare:</b> ${esc(ex.mistakes)}</p></details>
       ${lastWeightCardHtml}
       <div class="section-head" style="margin-top:14px">
         <div>
-          <h3 style="margin:0">${isCardio ? 'Durata & Intensità' : 'Serie e Ripetizioni'}</h3>
-          <span class="small muted">${isCardio ? 'Registra resistenza/velocità e minuti effettivi' : 'Premi + / − per aumentare il peso in qualsiasi momento'}</span>
+          <h3 style="margin:0">${isCardio ? 'Durata & Intensità' : `Serie (${cur.sets.length}) × Ripetizioni (${esc(targetRepsDisplay)})`}</h3>
+          <span class="small muted">${isCardio ? 'Registra resistenza/velocità e minuti effettivi' : 'Premi + / − per modificare peso o ripetizioni in qualsiasi momento'}</span>
         </div>
         <div class="row">
           ${cur.sets.length>1?`<button class="btn-light btn-small" onclick="removeSet()">－ Serie</button>`:''}
@@ -2485,10 +2925,12 @@ function renderWorkout(){
         ${cur.sets.map((s,i)=>{
           const prevS = lastLog?.sets?.[i];
           const prevHint = (!isCardio && prevS && +prevS.kg > 0) ? `<span class="set-prev-hint">Prec: ${fmtKg(prevS.kg)}${unit}×${esc(prevS.reps||'-')}</span>` : '';
+          const repTargetVal = cleanNumber(s.targetReps || targetRepsDisplay, 10);
           return `
           <div class="setline ${s.started&&!s.done?'active-set':''} ${s.done?'done-set':''}">
             <div class="setnum">${i+1}</div>
             <div>
+              <span class="set-field-lbl">${isCardio?'Liv. / km/h':`Peso (${unit})`}</span>
               <div class="kg-stepper">
                 ${!isCardio ? `<button type="button" onclick="adjustWorkoutWeight(-${stepPerSet},${i})" title="Riduci ${stepPerSet} ${unit}">−</button>` : ''}
                 <input type="number" min="0" step=".5" placeholder="${isCardio?'liv':'kg'}" value="${esc(s.kg)}" oninput="updateSet(${i},'kg',this.value)" title="${isCardio?'Livello/Velocità':'Peso serie '+(i+1)}">
@@ -2496,11 +2938,21 @@ function renderWorkout(){
               </div>
               ${prevHint}
             </div>
-            <input type="number" min="1" placeholder="${isCardio?'min':'rip.'}" value="${esc(s.reps)}" oninput="updateSet(${i},'reps',this.value)" title="${isCardio?'Minuti':'Ripetizioni serie '+(i+1)}">
-            ${s.done
-              ? `<span class="pill green" style="justify-content:center;padding:8px 10px">✓ Serie ${i+1} fatta</span>`
-              : `<button class="${s.started?'btn-orange':'btn-green'} btn-small" onclick="${s.started?`completeSet(${i})`:`startSetManually(${i})`}">${s.started?`⏹ FINE SERIE ${i+1}`:`▶ INIZIA SERIE ${i+1}`}</button>`
-            }
+            <div>
+              <span class="set-field-lbl">${isCardio?'Minuti':'Ripetizioni'}</span>
+              <div class="kg-stepper">
+                <button type="button" onclick="adjustWorkoutReps(-1,${i})" title="Riduci di 1">−</button>
+                <input type="number" min="1" placeholder="${isCardio?'min':'rip.'}" value="${esc(s.reps)}" oninput="updateSet(${i},'reps',this.value)" title="${isCardio?'Minuti':'Ripetizioni serie '+(i+1)}">
+                <button type="button" onclick="adjustWorkoutReps(1,${i})" title="Aumenta di 1">＋</button>
+              </div>
+              <span class="set-prev-hint">${isCardio ? `Target: ${repTargetVal} min` : `Target: ${repTargetVal} rip.`}</span>
+            </div>
+            <div class="set-action-cell">
+              ${s.done
+                ? `<span class="pill green" style="justify-content:center;padding:8px 10px">✓ Serie ${i+1} fatta</span>`
+                : `<button class="${s.started?'btn-orange':'btn-green'} btn-small" onclick="${s.started?`completeSet(${i})`:`startSetManually(${i})`}">${s.started?`⏹ FINE SERIE ${i+1}`:`▶ INIZIA SERIE ${i+1}`}</button>`
+              }
+            </div>
           </div>`;
         }).join('')}
       </div>
@@ -2777,12 +3229,17 @@ function finishWorkout(){
     sets:e.sets.map(s=>({...s}))
   }));
   db.history.push({id:'hist-'+Date.now(),date:new Date().toISOString(),planId:workState.planId||'',plan:planObj?.name||'Allenamento',minutes:duration,items});
-  // Se era un giorno della Scheda Imperium 3 Giorni, prepara automaticamente il giorno successivo come attivo!
-  const cycle = ['plan-imperium-g1','plan-imperium-g2','plan-imperium-g3'];
-  const cIdx = cycle.indexOf(workState.planId);
-  if(cIdx >= 0){
-    const nextPlanId = cycle[(cIdx + 1) % cycle.length];
-    if(db.plans.some(p => p.id === nextPlanId)) db.activePlan = nextPlanId;
+  // Se fa parte di un programma multi-giorno (Imperium 3gg o programma personalizzato 2-6gg), prepara automaticamente il giorno successivo!
+  const progId = planProgramId(planObj);
+  if(progId){
+    const pr = getPrograms().find(x => x.id === progId);
+    if(pr && pr.days.length){
+      const cIdx = pr.days.findIndex(d => d.plan.id === workState.planId);
+      if(cIdx >= 0){
+        db.activeProgram = progId;
+        db.activePlan = pr.days[(cIdx + 1) % pr.days.length].plan.id;
+      }
+    }
   }
   workState=null;persistWorkState();persist();
   modal('Allenamento completato!',`<div class="empty"><b>${olympIco('laurel','olymp-gold')} Vittoria nell'Arena!</b>Hai registrato il tuo allenamento in ${duration} minuti (salvato anche in Cloud insieme agli ultimi carichi, allo sforzo RPE e agli eventuali nuovi Massimali 1RM).</div><br><div class="row"><button onclick="closeModal();go('progress')">Visualizza progressi</button><button class="btn-soft" onclick="closeModal();go('maxes')">${olympIco('poseidon')} Vedi Massimali 1RM</button><button class="btn-light" onclick="closeModal();go('home')">Torna alla Home</button></div>`);
